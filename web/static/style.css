@@ -1,0 +1,789 @@
+/* =====================================================================
+   An LLM-Based Benchmark Generation and Evaluation Framework -- stylesheet.
+
+   One file, no framework, no build step, no CDN. The container serves this
+   directly and the interface works offline.
+
+   Layout: a fixed-width left sidebar holding navigation and configuration,
+   and a fluid main column for output. Tables are the primary content, so most
+   of the work here is making dense numeric tables readable.
+
+   Colour is used semantically and sparingly:
+     green   a correct verdict, an available tool, a healthy service
+     red     a wrong verdict, a dropped sample, an unavailable tool
+     amber   a warning that does not stop the run
+   ===================================================================== */
+
+:root {
+  --bg:          #10131a;
+  --bg-panel:    #171b24;
+  --bg-card:     #1b2029;
+  --bg-input:    #11141b;
+  --border:      #2a3140;
+  --text:        #dfe4ec;
+  --text-muted:  #8d97a8;
+  --accent:      #5aa9ff;
+  --accent-dim:  #2b5f9e;
+  --ok:          #4ec98a;
+  --bad:         #ef6b6b;
+  --warn:        #e0b050;
+  --vuln:        #ff9a6a;
+
+  --radius: 7px;
+  --mono: "Cascadia Mono", "SF Mono", Consolas, "Liberation Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+code, .mono, pre { font-family: var(--mono); }
+code { font-size: 0.9em; color: var(--accent); }
+
+h1 { font-size: 1.5rem; margin: 0 0 .3rem; font-weight: 600; }
+h2 { font-size: 1.1rem; margin: 0 0 .9rem; font-weight: 600; }
+h3 { font-size: .95rem; margin: 1.6rem 0 .6rem; font-weight: 600;
+     color: var(--text-muted); text-transform: uppercase;
+     letter-spacing: .05em; }
+
+/* ---------------------------------------------------------------------
+   Layout
+   --------------------------------------------------------------------- */
+
+.layout { display: flex; min-height: 100vh; align-items: flex-start; }
+
+.sidebar {
+  width: 310px;
+  flex: 0 0 310px;
+  background: var(--bg-panel);
+  border-right: 1px solid var(--border);
+  padding: 1.1rem 1rem 3rem;
+  /* The sidebar holds the whole configuration form, which is taller than the
+     viewport; it scrolls independently so the main column is not dragged
+     along with it. */
+  position: sticky;
+  top: 0;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.main {
+  flex: 1;
+  padding: 1.6rem 2rem 4rem;
+  min-width: 0;          /* lets wide tables scroll instead of stretching */
+}
+
+/* ---------------------------------------------------------------------
+   Sidebar: brand and navigation
+   --------------------------------------------------------------------- */
+
+.brand { margin-bottom: 1.2rem; }
+/* The project name is a full sentence, so it wraps in the 310px sidebar.
+   Sized and spaced to read as a title over three lines rather than as a
+   one-word wordmark that happens to be too long. */
+.brand-name { display: block; font-weight: 650; font-size: .92rem;
+              line-height: 1.3; }
+.brand-sub  { display: block; font-size: .74rem; color: var(--text-muted); }
+
+.nav { display: flex; flex-direction: column; gap: 2px; }
+
+.nav-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .45rem .6rem;
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: .9rem;
+}
+.nav-item:hover { background: #1f2532; text-decoration: none; }
+.nav-item.active { background: var(--accent-dim); color: #fff; }
+
+.count {
+  background: #2a3140;
+  border-radius: 10px;
+  padding: 0 .45rem;
+  font-size: .72rem;
+  color: var(--text-muted);
+}
+
+.nav-section { margin-top: 1rem; }
+.nav-group { margin: .3rem 0 .5rem .5rem; }
+.nav-group-title {
+  font-size: .68rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--text-muted);
+  margin: .5rem 0 .2rem;
+}
+.nav-sub {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .8rem;
+  color: var(--text-muted);
+  padding: .12rem 0 .12rem .3rem;
+}
+
+/* Availability indicator, reused in the tool catalogue. */
+.dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  flex: 0 0 7px;
+  background: var(--text-muted);
+}
+.dot.up   { background: var(--ok); }
+.dot.down { background: var(--bad); }
+
+.status-panel {
+  margin-top: 1.4rem;
+  padding: .7rem .6rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.status-title {
+  font-size: .68rem; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--text-muted); margin-bottom: .45rem;
+}
+.status-row {
+  display: flex; align-items: center; gap: .45rem;
+  font-size: .78rem; color: var(--text-muted); padding: .1rem 0;
+}
+
+/* ---------------------------------------------------------------------
+   Sidebar: configuration form
+   --------------------------------------------------------------------- */
+
+.config-panel { margin-top: 1.4rem; }
+
+.config-title {
+  font-size: .7rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--accent); font-weight: 600;
+  padding-bottom: .3rem; margin-bottom: .6rem;
+  border-bottom: 1px solid var(--border);
+}
+.config-title.spaced { margin-top: 1.5rem; }
+
+.field { display: block; margin-bottom: .8rem; }
+.field-label {
+  display: block; font-size: .78rem; color: var(--text-muted);
+  margin-bottom: .22rem;
+}
+.field small {
+  display: block; font-size: .7rem; color: var(--text-muted);
+  margin-top: .22rem; line-height: 1.35;
+}
+
+.field input[type="text"],
+.field input[type="number"],
+.field select {
+  width: 100%;
+  padding: .38rem .5rem;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--text);
+  font-size: .85rem;
+  font-family: inherit;
+}
+.field select[multiple] { padding: .25rem; }
+.field input:focus, .field select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.field.checkbox {
+  display: flex; align-items: center; gap: .45rem;
+  font-size: .82rem; margin-bottom: .35rem; cursor: pointer;
+}
+.field.checkbox input { margin: 0; }
+
+.tool-group { margin-bottom: .8rem; }
+.tool-group-title {
+  font-size: .68rem; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--text-muted); margin-bottom: .3rem;
+}
+
+/* Explains which backend serves the dropdown above it. Ollama is a model
+   server rather than a model, so there is no "use Ollama" option to tick --
+   this note is what makes that relationship visible in the interface instead
+   of only in the documentation. */
+.backend-note {
+  display: flex;
+  align-items: flex-start;
+  gap: .4rem;
+  font-size: .72rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: .4rem .5rem;
+  margin-top: .3rem;
+}
+.backend-note .dot { margin-top: .34rem; }
+.backend-note strong { color: var(--text); }
+.backend-note code { font-size: .95em; }
+
+/* The CWE catalogue, as OWASP Top 10 categories with their CWEs under a
+   disclosure. The row carries both the code and the category name, so the
+   list can be read without hovering anything. The name is set in the body
+   font rather than the row's mono, because the longest of them --
+   "Software or Data Integrity Failures" -- does not fit the sidebar in a
+   monospace face and would wrap every time. */
+.owasp-list { margin-top: .2rem; }
+.owasp-group {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg-input);
+  margin-bottom: 3px;
+}
+.owasp-summary {
+  display: flex;
+  align-items: center;
+  gap: .3rem;
+  padding: .22rem .35rem;
+  font-size: .72rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+  cursor: pointer;
+  /* Same reason as .fold: the native marker is placed differently in every
+     browser, so it is suppressed and redrawn below. Here it also has to sit
+     at the far end of the row rather than at the start, because the start is
+     where the checkbox goes. */
+  list-style: none;
+}
+.owasp-summary::-webkit-details-marker { display: none; }
+.owasp-summary::after {
+  content: "\25B8";                                     /* closed */
+  margin-left: auto;
+  padding-left: .3rem;
+  flex: 0 0 auto;        /* never squeezed out by a long category name */
+  font-size: .9em;
+}
+.owasp-group[open] > .owasp-summary::after { content: "\25BE"; }
+.owasp-summary:hover { color: var(--text); }
+.owasp-check { margin: 0; flex: 0 0 auto; cursor: pointer; }
+.owasp-code {
+  font-family: var(--mono);
+  color: var(--text);
+  flex: 0 0 auto;
+}
+/* A shade smaller than the code beside it, which buys enough room for the
+   longest category to stay on one line in a sidebar this narrow. It wraps
+   rather than truncating if it ever does not fit: the name is the only place
+   the category is spelled out now, so none of it may be hidden behind an
+   ellipsis. */
+.owasp-name { min-width: 0; font-size: .95em; }
+/* Indented to the depth of the code above, so a chip reads as belonging to
+   the category rather than to the panel. */
+.owasp-group > .chips { padding: 0 .35rem .35rem 1.5rem; margin-top: 0; }
+
+/* CWE catalogue toggles. */
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: .2rem; }
+.chip {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 4px;
+  padding: .16rem .38rem;
+  font: .7rem var(--mono);
+  cursor: pointer;
+}
+.chip.selected {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* Pick lists: judges, tools, LLM detector models. One click to select, one
+   to deselect. Wider than a .chip because these carry a model's display
+   name rather than a CWE id, so they stack rather than flow. */
+.picklist { margin-top: .2rem; }
+.pick-group { margin: .45rem 0; }
+.pick-group-title {
+  display: block;
+  font-size: .68rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: .2rem;
+}
+.picks { display: flex; flex-wrap: wrap; gap: 4px; }
+.pick {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 4px;
+  padding: .22rem .45rem;
+  font: .72rem var(--mono);
+  cursor: pointer;
+  text-align: left;
+}
+.pick:hover:not(:disabled) { border-color: var(--accent); }
+.pick.selected {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  color: #fff;
+}
+/* An unavailable entry stays visible and says why, rather than vanishing:
+   a model that is absent because of a missing key reads as "not configured"
+   instead of as a model this framework does not have. */
+.pick.disabled, .pick:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+.pick-count {
+  font: .68rem var(--mono);
+  color: var(--text-muted);
+  text-transform: none;
+  letter-spacing: 0;
+}
+.pick-count.warn { color: var(--warn); }
+
+.actions { margin-top: 1.1rem; }
+
+button.primary {
+  width: 100%;
+  padding: .55rem;
+  background: var(--accent);
+  color: #06121f;
+  border: none;
+  border-radius: var(--radius);
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.primary:hover:not(:disabled) { background: #78baff; }
+button.primary:disabled { background: #33445c; color: #7f8ea3; cursor: default; }
+
+/* The same button as .primary, in its stopping mode. Identical geometry so
+   the control does not move or resize when it changes meaning mid-run -- only
+   its colour and label change, which is what makes it read as the same
+   button rather than a new one appearing under the cursor. */
+button.danger {
+  width: 100%;
+  padding: .55rem;
+  background: var(--bad);
+  color: #1b0d0d;
+  border: none;
+  border-radius: var(--radius);
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.danger:hover:not(:disabled) { background: #f58a8a; }
+button.danger:disabled { background: #5c3333; color: #a38787; cursor: default; }
+
+/* ---------------------------------------------------------------------
+   Main column
+   --------------------------------------------------------------------- */
+
+.page-header { margin-bottom: 1.3rem; }
+.page-header .sub { margin: 0; color: var(--text-muted); font-size: .88rem;
+                    max-width: 70ch; }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1.1rem;
+}
+
+.hint  { color: var(--text-muted); font-size: .84rem; margin: .3rem 0 .8rem;
+         max-width: 82ch; }
+.note  { color: var(--text-muted); font-size: .83rem; margin: .4rem 0; }
+.muted { color: var(--text-muted); }
+.small { font-size: .78rem; }
+.strong { font-weight: 600; }
+
+/* Whether a run's samples were rewritten, named in both directions so an
+   original dataset is marked rather than identified by the absence of a mark.
+   Amber, not red: perturbing is a deliberate choice and not a fault, but it
+   decides whether two runs' numbers can be compared, so it should catch the
+   eye. */
+.state-perturbed { color: var(--warn); font-weight: 600; }
+.state-original  { color: var(--text-muted); }
+
+.warn {
+  color: var(--warn);
+  font-size: .78rem;
+  background: rgba(224, 176, 80, .08);
+  border-left: 2px solid var(--warn);
+  padding: .45rem .6rem;
+  border-radius: 3px;
+  margin: .5rem 0;
+}
+
+.notes { margin: .4rem 0; padding-left: 1.1rem; color: var(--text-muted);
+         font-size: .85rem; max-width: 88ch; }
+.notes li { margin-bottom: .5rem; }
+.notes strong { color: var(--text); }
+
+.formula {
+  font-family: var(--mono);
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: .6rem .8rem;
+  font-size: .86rem;
+}
+
+/* Tabs on the run detail page. */
+.tabs { display: flex; gap: 4px; margin-bottom: 1rem; }
+.tab {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: .4rem .9rem;
+  border-radius: var(--radius);
+  font-size: .85rem;
+  cursor: pointer;
+}
+.tab.active { background: var(--accent-dim); color: #fff;
+              border-color: var(--accent); }
+
+/* ---------------------------------------------------------------------
+   Stats, logs and code
+   --------------------------------------------------------------------- */
+
+.stats { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1rem; }
+.stat {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: .45rem .7rem;
+  min-width: 110px;
+}
+.stat-label { display: block; font-size: .68rem; color: var(--text-muted);
+              text-transform: uppercase; letter-spacing: .05em; }
+.stat-value { display: block; font-size: .95rem; font-weight: 600;
+              margin-top: .1rem; }
+
+.log, .code {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: .7rem .8rem;
+  font-family: var(--mono);
+  font-size: .8rem;
+  line-height: 1.5;
+  overflow-x: auto;
+  white-space: pre;
+  margin: 0;
+}
+.log { max-height: 380px; overflow-y: auto; }
+.code { max-height: 620px; overflow-y: auto; }
+
+/* Live per-sample counter, shown under the Progress heading while a judge or
+   a detector works through the manifest. Deliberately plain: it sits directly
+   above the log and must not compete with it for attention. */
+.progress { margin: 0 0 .7rem; }
+
+.progress-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .8rem;
+  margin-bottom: .3rem;
+  font-size: .78rem;
+}
+
+.progress-label {
+  font-family: var(--mono);
+  color: var(--text);
+}
+
+.progress-count {
+  font-family: var(--mono);
+  white-space: nowrap;
+}
+
+.progress-track {
+  height: 5px;
+  border-radius: 3px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  /* Matches the one-second poll, so the bar glides between readings instead
+     of stepping. Any longer and it would lag behind the number beside it. */
+  transition: width 1s linear;
+}
+
+.badge {
+  display: inline-block;
+  padding: .1rem .45rem;
+  border-radius: 4px;
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  background: #2a3140;
+  color: var(--text-muted);
+  vertical-align: middle;
+}
+.badge.done, .badge.evaluated, .badge.detected { background: rgba(78,201,138,.16);
+                                                 color: var(--ok); }
+.badge.error, .badge.failed { background: rgba(239,107,107,.16); color: var(--bad); }
+.badge.generating, .badge.judging, .badge.detecting, .badge.evaluating,
+.badge.ingesting, .badge.starting { background: rgba(90,169,255,.16);
+                                    color: var(--accent); }
+
+/* ---------------------------------------------------------------------
+   Tables
+   --------------------------------------------------------------------- */
+
+.scroll { overflow-x: auto; }
+
+table { border-collapse: collapse; width: 100%; font-size: .82rem; }
+
+th {
+  text-align: left;
+  padding: .42rem .55rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+
+td {
+  padding: .38rem .55rem;
+  border-bottom: 1px solid #232936;
+  white-space: nowrap;
+}
+
+tbody tr:hover { background: #1f2532; }
+
+tr.clickable { cursor: pointer; }
+
+/* A sample the judges rejected. Dimmed rather than hidden: the dropped rows
+   are evidence about the generator, and hiding them would hide that. */
+tr.dropped td { opacity: .55; }
+tr.dropped td:first-child { border-left: 2px solid var(--bad); }
+
+td.ok   { color: var(--ok); }
+td.bad  { color: var(--bad); }
+td.vuln { color: var(--vuln); font-weight: 600; }
+td.safe { color: var(--ok); }
+
+/* ---------------------------------------------------------------------
+   Tool catalogue
+   --------------------------------------------------------------------- */
+
+.tool-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: .7rem .85rem;
+  margin-bottom: .7rem;
+  background: var(--bg-input);
+}
+.tool-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.tool-name { font-weight: 600; }
+.tool-key  { font-size: .74rem; color: var(--text-muted); }
+.tool-blurb { margin: .4rem 0 .2rem; font-size: .85rem; color: var(--text-muted);
+              max-width: 88ch; }
+.tool-needs { margin: 0; }
+
+.run-block { margin-bottom: 1.6rem; }
+.run-block h3 { margin-top: 0; text-transform: none; letter-spacing: 0;
+                font-size: .9rem; color: var(--text); }
+
+/* ---------------------------------------------------------------------
+   Collapsible sections
+
+   A results page carries the current table, one table per earlier detection
+   pass, and the baseline run a perturbed run came from. Expanded all at once
+   that is several screens of near-identical numbers and the one being read
+   gets lost, so each section folds and only the current results start open.
+
+   Built on <details>/<summary>: the open state is the browser's, so it
+   survives a re-render and needs no script.
+   --------------------------------------------------------------------- */
+
+.fold {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-input);
+  margin: .7rem 0;
+}
+
+.fold > summary {
+  cursor: pointer;
+  padding: .5rem .7rem;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;          /* a long note wraps instead of overflowing */
+  gap: .5rem;
+  font-size: .9rem;
+  font-weight: 600;
+  /* The native marker is positioned differently in every browser, so it is
+     suppressed and replaced by a ::before that sits on the text baseline. */
+  list-style: none;
+}
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::before {
+  content: "\25B8";                                   /* closed */
+  color: var(--text-muted);
+  font-size: .78em;
+}
+.fold[open] > summary::before { content: "\25BE"; }   /* open */
+.fold > summary:hover { background: #1f2532; }
+.fold[open] > summary { border-bottom: 1px solid var(--border); }
+
+/* Secondary text on the summary line -- timestamp, sample count, the reason
+   a block is not comparable. It has to read while the section is closed,
+   since that is the state most sections are in. */
+.fold-note { font-weight: 400; font-size: .8rem; color: var(--text-muted); }
+
+.fold-body { padding: .1rem .7rem .7rem; }
+.fold-body > h3:first-child,
+.fold-body > p:first-child { margin-top: .7rem; }
+
+/* ---------------------------------------------------------------------
+   Manual sample review
+
+   Shown between generation and judging. Reuses .fold for the per-sample
+   disclosure, so a sample row looks like every other collapsible block in
+   the app; the additions here are the checkbox, the label pill and the
+   bulk-action buttons.
+   --------------------------------------------------------------------- */
+
+.selection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: .8rem 0;
+}
+
+button.ghost {
+  padding: .3rem .6rem;
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: .78rem;
+  cursor: pointer;
+}
+button.ghost:hover { background: #1f2532; color: var(--text); }
+
+/* Capped and scrolled: sixty rows would otherwise push the Continue button
+   below the fold, and the button is the whole point of the screen. */
+.selection-list {
+  max-height: 60vh;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: .3rem;
+}
+
+.sample-row { margin: .2rem 0; }
+.sample-row > summary { gap: .5rem; }
+.sample-check { margin: 0 .1rem 0 0; cursor: pointer; flex: none; }
+.sample-id { font-size: .8rem; flex: none; }
+
+/* The label is the one thing being decided, so it reads as a coloured pill
+   rather than more grey text. */
+.pill {
+  display: inline-block;
+  padding: .05rem .4rem;
+  border-radius: 3px;
+  font-size: .68rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  flex: none;
+}
+.pill-vuln { background: rgba(239,107,107,.16); color: var(--bad); }
+.pill-safe { background: rgba(78,201,138,.16); color: var(--ok); }
+/* The judges' decision, shown beside the label so an override is visible
+   as an override. Deliberately dimmer than the label pills: it is context
+   for the choice, not the thing being decided. */
+.pill-ok   { background: rgba(90,169,255,.14); color: var(--accent); }
+.pill-no   { background: #2a3140; color: var(--text-muted); }
+
+.verdict-line { margin: .3rem 0 .1rem; font-size: .8rem; }
+.verdict-line .ok  { color: var(--ok); }
+.verdict-line .bad { color: var(--bad); }
+
+/* Stage 2c, inside the review panel rather than the sidebar: the choice is
+   about the set the reviewer has just settled on, so it belongs beside it.
+   Inset and dimmer than the list above, because it is a follow-up question
+   and not part of keeping or dropping samples. */
+.balance-panel {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: .7rem .9rem .3rem;
+  margin: .9rem 0;
+  background: rgba(255, 255, 255, .015);
+}
+.balance-panel legend {
+  padding: 0 .4rem;
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--text-muted);
+}
+.balance-panel .checkbox {
+  display: flex; align-items: center; gap: .45rem;
+  font-size: .85rem; margin: .1rem 0 .35rem; cursor: pointer;
+}
+.balance-panel .checkbox input { margin: 0; }
+#balance-composition { font-size: .82rem; margin: 0 0 .7rem; }
+
+.selection-submit { display: flex; align-items: center; gap: .6rem; }
+.selection-submit button.primary { width: auto; padding: .45rem 1.1rem; }
+.selection-submit .note { margin: 0; }
+
+.field-hint {
+  display: block;
+  margin: -.3rem 0 .9rem;
+  color: var(--text-muted);
+  font-size: .78rem;
+}
+
+.badge.selecting { background: rgba(240,180,90,.16); color: #f0b45a; }
+/* Terminal, like done and error, but neither success nor failure: the run did
+   what it was asked and then was asked to stop. */
+.badge.stopped { background: rgba(224,176,80,.14); color: var(--warn); }
+
+/* Sits in the Progress heading, so it is wherever the user is already looking
+   when they decide a run is too long. Deliberately not a primary button: it
+   is the exit, not the action. */
+.stop-btn {
+  float: right;
+  width: auto;
+  padding: .3rem .8rem;
+  font-size: .78rem;
+}
+.stop-btn:disabled { opacity: .5; cursor: default; }
+
+/* ---------------------------------------------------------------------
+   Narrow screens
+   --------------------------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .layout { flex-direction: column; }
+  .sidebar {
+    width: 100%; flex: none; position: static; max-height: none;
+    border-right: none; border-bottom: 1px solid var(--border);
+  }
+  .main { padding: 1.2rem; }
+}
