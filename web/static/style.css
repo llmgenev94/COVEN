@@ -584,6 +584,9 @@ td.ok   { color: var(--ok); }
 td.bad  { color: var(--bad); }
 td.vuln { color: var(--vuln); font-weight: 600; }
 td.safe { color: var(--ok); }
+/* A detector that could not answer. Deliberately drab: it carries no verdict,
+   so it should not read as either a hit or a miss in a scan down the column. */
+td.muted { color: var(--text-muted); font-style: italic; }
 
 /* ---------------------------------------------------------------------
    Tool catalogue

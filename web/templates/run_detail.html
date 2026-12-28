@@ -393,6 +393,14 @@ async function loadResults() {
     ];
     for (const verdict of sample.verdicts) {
       if (!verdict) { row.push('-'); continue; }
+      /* A failed call has no predicted_label. Falling through to the
+         ternary below would render it as 'safe', which is the same
+         invented verdict the scoring used to record. '-' means the
+         detector was never asked; 'error' means it could not answer. */
+      if (!verdict.predicted_label || verdict.call_failed) {
+        row.push({text: 'error', className: 'muted'});
+        continue;
+      }
       const guess = verdict.predicted_label === 'vulnerable' ? 'vuln' : 'safe';
       row.push({
         text: verdict.correct === null ? guess

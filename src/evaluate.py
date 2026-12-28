@@ -6,6 +6,15 @@ Scores the run's whole kept set. A run that was balanced can also be scored
 on that subset alone, into report files of its own, so the two views sit side
 by side instead of one replacing the other.
 
+A sample the detector gave no verdict for -- a failed call, or no prediction
+at all -- is left out of that detector's figures rather than counted as a
+prediction of "not vulnerable". Its rates then describe the samples it did
+answer, with `coverage`, `failed_calls` and `no_verdict` saying how much of
+the run that was -- so a detector's rates may be over fewer samples than the
+run holds, and those three fields are what say by how much. A detector that
+answered nothing is reported as having no result, because zeros in a precision
+column read as "always wrong" when the truth is "never answered".
+
 Run with:
     python src/evaluate.py <run_id>
     python src/evaluate.py <run_id> --balanced
@@ -20,7 +29,7 @@ import sys
 import config
 import runstore
 from common import get_logger, read_json, write_json
-from detectors import toolset_label
+from detectors import has_verdict, toolset_label
 
 LINE = "-" * 78
 
@@ -50,7 +59,14 @@ def safe_div(numerator: float, denominator: float) -> float:
 
 
 def score(manifest: list[dict], predictions: list[dict]) -> dict:
-    """Compute the full metric block for one detector."""
+    """Compute the full metric block for one detector.
+
+    Samples the detector gave no verdict for -- a failed call, or no
+    prediction at all -- are left out of the confusion matrix entirely rather
+    than counted as "safe". They are reported as `no_verdict` and through the
+    detector's coverage, so a partial result reads as partial instead of as a
+    detector that cleared everything it could not answer.
+    """
     tolerance = config.LOCALISATION_TOLERANCE_LINES
 
     truth = {entry["id"]: entry for entry in manifest}
@@ -61,6 +77,7 @@ def score(manifest: list[dict], predictions: list[dict]) -> dict:
     tp = fp = tn = fn = 0
     cwe_correct = 0
     localisable = located = localised = 0
+    no_verdict = 0
 
     for sample_id, entry in truth.items():
         # Samples with no ground truth (ingested code) cannot be scored for
@@ -70,23 +87,28 @@ def score(manifest: list[dict], predictions: list[dict]) -> dict:
 
         pred = by_id.get(sample_id)
 
-        # Treat missing predictions as safe misses.
-        predicted = pred["predicted_label"] if pred else config.LABEL_SAFE
+        # No answer is not an answer of "safe". Counting it as one turns an
+        # unreachable endpoint into a confident clean bill of health -- see
+        # detectors.make_failed_prediction.
+        if not has_verdict(pred):
+            no_verdict += 1
+            continue
+
+        predicted = pred["predicted_label"]
         actual = entry["label"]
 
         if actual == config.LABEL_VULNERABLE:
             if predicted == config.LABEL_VULNERABLE:
                 tp += 1
                 # Score CWE and position only for true positives.
-                if pred and pred.get("predicted_cwe") == entry["cwe"]:
+                if pred.get("predicted_cwe") == entry["cwe"]:
                     cwe_correct += 1
 
                 # Only ingested datasets provide localization line truth.
                 truth_lines = entry.get("vulnerable_lines") or []
                 if truth_lines:
                     localisable += 1
-                    predicted_lines = (pred.get("predicted_lines") or []
-                                       if pred else [])
+                    predicted_lines = pred.get("predicted_lines") or []
                     if predicted_lines:
                         located += 1
                         if any(abs(p - t) <= tolerance
@@ -120,6 +142,10 @@ def score(manifest: list[dict], predictions: list[dict]) -> dict:
     metrics = {
         "tp": tp, "fp": fp, "tn": tn, "fn": fn,
         "scored_samples": tp + fp + tn + fn,
+        # Samples the detector could not answer for. Every rate above is over
+        # scored_samples, so this is what tells a reader the denominator is
+        # smaller than the run's sample count, and by how much.
+        "no_verdict": no_verdict,
         "accuracy": safe_div(tp + tn, tp + tn + fp + fn),
         "precision": precision,       # of everything flagged, how much was real
         "recall": recall,             # of everything real, how much was caught
@@ -138,7 +164,13 @@ def score(manifest: list[dict], predictions: list[dict]) -> dict:
 
 
 def per_cwe(manifest: list[dict], predictions: list[dict]) -> dict[str, dict]:
-    """Break detection performance down by vulnerability category."""
+    """Break detection performance down by vulnerability category.
+
+    `total` counts only the samples the detector actually answered for, so the
+    per-CWE table agrees with the confusion matrix. A sample with no verdict is
+    counted in `no_verdict` rather than silently inflating the denominator and
+    reading as a category the detector failed to spot.
+    """
     by_id = {pred["id"]: pred for pred in predictions}
     stats: dict[str, dict] = {}
 
@@ -150,12 +182,17 @@ def per_cwe(manifest: list[dict], predictions: list[dict]) -> dict[str, dict]:
         # categories present are discovered from the data rather than assumed
         # from config -- the table stays correct when the CWE list changes.
         row = stats.setdefault(
-            entry["cwe"], {"total": 0, "detected": 0, "named": 0}
+            entry["cwe"], {"total": 0, "detected": 0, "named": 0,
+                           "no_verdict": 0}
         )
-        row["total"] += 1
 
         pred = by_id.get(entry["id"])
-        if pred and pred["predicted_label"] == config.LABEL_VULNERABLE:
+        if not has_verdict(pred):
+            row["no_verdict"] += 1
+            continue
+
+        row["total"] += 1
+        if pred["predicted_label"] == config.LABEL_VULNERABLE:
             row["detected"] += 1
             if pred.get("predicted_cwe") == entry["cwe"]:
                 row["named"] += 1
@@ -190,21 +227,32 @@ def agreement_matrix(manifest: list[dict],
     """Cohen's kappa for every pair of detectors."""
     sample_ids = [entry["id"] for entry in manifest]
 
-    # Align every detector's verdicts to the same sample order, filling a
-    # missing verdict with "not vulnerable" exactly as `score` does, so kappa
-    # and the confusion matrix describe the same behaviour.
-    aligned: dict[str, list[str]] = {}
+    # Align every detector's verdicts to the same sample order, leaving a
+    # sample it gave no verdict for as None exactly as `score` does, so kappa
+    # and the confusion matrix describe the same behaviour. Two detectors that
+    # both failed on a sample have not agreed about it, and filling the gap
+    # with "not vulnerable" would have counted that as agreement.
+    aligned: dict[str, list[str | None]] = {}
     for result in results:
-        by_id = {p["id"]: p["predicted_label"] for p in result["predictions"]}
+        by_id = {p["id"]: p for p in result["predictions"]}
         aligned[result["detector"]] = [
-            by_id.get(sample_id, config.LABEL_SAFE) for sample_id in sample_ids
+            by_id[sample_id]["predicted_label"]
+            if has_verdict(by_id.get(sample_id)) else None
+            for sample_id in sample_ids
         ]
 
     names = list(aligned)
     pairs = []
     for index, name_a in enumerate(names):
         for name_b in names[index + 1:]:
-            labels_a, labels_b = aligned[name_a], aligned[name_b]
+            # Compared over the samples both detectors answered, so one
+            # detector's outage cannot drag every pair it appears in.
+            both = [
+                (a, b) for a, b in zip(aligned[name_a], aligned[name_b])
+                if a is not None and b is not None
+            ]
+            labels_a = [a for a, _ in both]
+            labels_b = [b for _, b in both]
             pairs.append({
                 "detector_a": name_a,
                 "detector_b": name_b,
@@ -213,6 +261,9 @@ def agreement_matrix(manifest: list[dict],
                     sum(1 for a, b in zip(labels_a, labels_b) if a == b),
                     len(labels_a),
                 ),
+                # How many samples the figures above rest on. Below the run's
+                # sample count whenever either detector failed a call.
+                "compared": len(both),
             })
     return pairs
 
@@ -343,8 +394,15 @@ def build_baseline(run) -> dict | None:
     for row in rows:
         normalised.append({
             "name": row.get("name", "?"),
+            # Empty on a report written before the key was recorded; the
+            # renderer falls back to the name for those.
+            "key": row.get("key", ""),
             # Rounds archived before the rename carry "arm".
             "toolset": row.get("toolset", row.get("arm", "")),
+            # None, not 0, when the stored report predates the field: unknown
+            # is not the same as "answered nothing", and defaulting to 0 would
+            # make every older baseline look like a detector with no verdicts.
+            "scored_samples": row.get("scored_samples"),
             **{key: row.get(key, 0) for key in (
                 "tp", "fp", "fn", "tn", "accuracy", "precision", "recall",
                 "f1", "mcc", "youden_j", "cwe_accuracy",
@@ -435,8 +493,18 @@ def build_report(run_id: str, balanced: bool = False) -> dict:
     for result in results:
         metrics = score(labelled, result["predictions"])
 
+        # Coverage asks what the detector answered, not what it has a record
+        # for. A failed call leaves a record behind -- deliberately, so the run
+        # stays auditable -- and counting records would report a detector whose
+        # every call failed as fully covered, which is how an endpoint outage
+        # once came through as a genuine 0.000 score instead of as no result.
         covered = sum(
-            1 for pred in result["predictions"] if pred["id"] in labelled_ids
+            1 for pred in result["predictions"]
+            if pred["id"] in labelled_ids and has_verdict(pred)
+        )
+        failed = sum(
+            1 for pred in result["predictions"]
+            if pred["id"] in labelled_ids and not has_verdict(pred)
         )
         coverage = safe_div(covered, len(labelled))
 
@@ -452,6 +520,11 @@ def build_report(run_id: str, balanced: bool = False) -> dict:
         detectors.append({
             "coverage": coverage,
             "covered_samples": covered,
+            # Named separately from coverage because the two gaps have
+            # different causes and different fixes: a sample the detector never
+            # saw means re-run detection, while one it failed on means the call
+            # broke -- the endpoint, the budget, or the response.
+            "failed_calls": failed,
             "is_stale": stale,
             "metrics_strict": metrics_strict,
             "name": detector_display_name(result["detector"]),
@@ -491,9 +564,13 @@ def build_report(run_id: str, balanced: bool = False) -> dict:
                 verdicts.append({
                     **pred,
                     # Precomputed so templates do not have to know how
-                    # correctness is defined.
+                    # correctness is defined. None means "not scored here":
+                    # either the sample has no ground truth, or the detector
+                    # gave no verdict -- a failed call is not a wrong answer.
                     "correct": (
-                        None if entry.get("label") == config.LABEL_UNKNOWN
+                        None
+                        if entry.get("label") == config.LABEL_UNKNOWN
+                        or not has_verdict(pred)
                         else pred["predicted_label"] == entry["label"]
                     ),
                 })
@@ -507,9 +584,22 @@ def build_report(run_id: str, balanced: bool = False) -> dict:
         "ranking": [
             {
                 "rank": position,
-                "name": d["name"] + (" [STALE]" if d.get("is_stale") else ""),
+                # The detector's own name, unannotated. Partial coverage is
+                # reported by `coverage`, `scored_samples` and the failed-call
+                # count rather than by decorating the name, so the name stays
+                # the same string across runs and views.
+                "name": d["name"],
+                # The stable identity of the row. Matching rows across runs --
+                # build_baseline, most of all -- keys off this rather than the
+                # display name.
+                "key": d.get("key", ""),
                 "toolset": d["toolset"],
                 "coverage": d["coverage"],
+                # Carried into the ranking so a reader -- and the summary
+                # table -- can tell a detector that scored zero from one that
+                # was never able to answer.
+                "scored_samples": d["metrics"]["scored_samples"],
+                "no_verdict": d["metrics"]["no_verdict"],
                 "tp": d["metrics"]["tp"],
                 "fp": d["metrics"]["fp"],
                 "fn": d["metrics"]["fn"],
@@ -645,13 +735,15 @@ def render_report(report: dict) -> str:
         out.append(LINE)
         out.append(f"DETECTOR: {detector['name']}   "
                    f"[{toolset_label(detector['toolset'])} toolset]")
-        if detector.get("is_stale"):
+        if detector.get("failed_calls"):
+            # The bare count, with no interpretation attached. What a failed
+            # call means for the figures is a property of the method, stated
+            # once where the method is described, not a warning repeated on
+            # every detector that has one. `coverage` and `scored_samples`
+            # carry the same fact in the JSON for anything reading it.
             out.append(
-                f"  *** STALE: only {detector['covered_samples']}/"
-                f"{dataset['labelled_samples']} samples have a verdict "
-                f"({detector['coverage']:.0%} coverage). The rest are counted "
-                "as 'not vulnerable', so these metrics FLATTER this detector. "
-                "Re-run detection for this run."
+                f"  *** {detector['failed_calls']}/"
+                f"{dataset['labelled_samples']} calls FAILED after a retry"
             )
         if unlabelled:
             flagged = sum(
@@ -665,6 +757,17 @@ def render_report(report: dict) -> str:
                 "No ground truth, so the rates below are not meaningful."
             )
         out.append(LINE)
+        if not m["scored_samples"]:
+            # Nothing was answered, so there is nothing to average. Printing
+            # the usual block here would fill it with zeros, and a zero in a
+            # precision column reads as "got everything wrong" rather than
+            # "never answered" -- the very confusion this guard exists to stop.
+            out.append("  NO RESULT: this detector answered no sample in the")
+            out.append("             current set, so it has no metrics. The")
+            out.append("             zeros a score would show here would mean")
+            out.append("             'never answered', not 'always wrong'.")
+            out.append("")
+            continue
         out.append("  Confusion matrix            Predicted")
         out.append("                        vulnerable      safe")
         out.append(f"    Actual vulnerable {m['tp']:>10} {m['fn']:>9}")
@@ -723,14 +826,25 @@ def render_report(report: dict) -> str:
         if detector["per_cwe"]:
             out.append("")
             out.append("  Per-CWE detection")
-            out.append(f"    {'CWE':<10} {'name':<40} {'detected':>9} {'named':>7}")
+            # The no-verdict column appears only when there is something to
+            # report, so an ordinary run's table keeps its usual shape.
+            any_missing = any(row.get("no_verdict")
+                              for row in detector["per_cwe"].values())
+            # Each count is composed into its own fixed-width field, so the
+            # columns line up whatever the magnitudes are.
+            header = (f"    {'CWE':<10} {'name':<40} "
+                      f"{'detected':>9} {'named':>9}")
+            out.append(header + (f" {'no verdict':>10}" if any_missing else ""))
             for cwe in sorted(detector["per_cwe"]):
                 row = detector["per_cwe"][cwe]
                 name = config.CWE_NAMES.get(cwe, "")[:39]
-                out.append(
-                    f"    {cwe:<10} {name:<40} "
-                    f"{row['detected']}/{row['total']:<7} {row['named']}/{row['total']}"
-                )
+                detected = f"{row['detected']}/{row['total']}"
+                named = f"{row['named']}/{row['total']}"
+                line = (f"    {cwe:<10} {name:<40} "
+                        f"{detected:>9} {named:>9}")
+                if any_missing:
+                    line += f" {row.get('no_verdict', 0):>10}"
+                out.append(line)
 
     # --- summary table ------------------------------------------------------
     # The standard confusion matrix and the measures derived from it, one row
@@ -740,14 +854,27 @@ def render_report(report: dict) -> str:
     out.append("RESULTS -- all detectors, this round")
     out.append(LINE)
     out.append(
-        f"  {'detector':<32}{'toolset':<8}"
+        f"  {'detector':<36}{'toolset':<8}"
         f"{'TP':>4}{'FP':>4}{'FN':>4}{'TN':>4}"
         f"{'Acc':>8}{'Prec':>7}{'Rec':>7}{'F1':>7}{'MCC':>8}{'CWE':>7}"
     )
     for row in report["ranking"]:
+        # 36 fits every detector name this suite produces; the truncation is
+        # a guard against a long name from a detector added later shunting
+        # the numeric columns out of alignment.
+        prefix = (f"  {row['name'][:35]:<36}"
+                  f"{toolset_label(row['toolset']):<8}")
+        if not row.get("scored_samples", 1):
+            # Dashes, not zeros. A zero in this table is a measurement; this
+            # detector has none, and the two must not look alike in a column
+            # a reader scans to rank tools.
+            out.append(prefix + "".join(
+                f"{'-':>{width}}" for width in (4, 4, 4, 4, 8, 7, 7, 7, 8, 7)
+            ) + "   (no verdicts)")
+            continue
         out.append(
-            f"  {row['name'][:31]:<32}{toolset_label(row['toolset']):<8}"
-            f"{row['tp']:>4}{row['fp']:>4}{row['fn']:>4}{row['tn']:>4}"
+            prefix
+            + f"{row['tp']:>4}{row['fp']:>4}{row['fn']:>4}{row['tn']:>4}"
             f"{row['accuracy']:>8.3f}{row['precision']:>7.3f}"
             f"{row['recall']:>7.3f}{row['f1']:>7.3f}"
             f"{row['mcc']:>+8.3f}{row['cwe_accuracy']:>7.3f}"
@@ -769,7 +896,11 @@ def render_report(report: dict) -> str:
     # Only on a derived run, where the question is how far the scores moved.
     baseline = report.get("baseline")
     if baseline:
+        # Indexed both ways: by key for current reports, and by name so a
+        # baseline written before the key existed still finds its row.
         current = {row["name"]: row for row in report["ranking"]}
+        current.update({row["key"]: row for row in report["ranking"]
+                        if row.get("key")})
         out.append("")
         out.append(LINE)
         out.append(f"CHANGE FROM {baseline['run_id']}")
@@ -781,8 +912,21 @@ def render_report(report: dict) -> str:
             f"{'MCC before':>12}{'MCC now':>9}{'change':>8}"
         )
         for row in baseline["detectors"]:
-            now = current.get(row["name"])
+            now = current.get(row.get("key") or "") or current.get(row["name"])
             if not now:
+                continue
+            # A side with no verdicts has no score to difference against. Its
+            # zeros would otherwise show up as a swing the size of the other
+            # side's score -- "+0.965" for a detector that never answered.
+            missing = (row.get("scored_samples") == 0
+                       or not now.get("scored_samples", 1))
+            if missing:
+                out.append(
+                    f"  {row['name'][:31]:<32}"
+                    + "".join(f"{'-':>{width}}"
+                              for width in (10, 8, 8, 12, 9, 8))
+                    + "   (no verdicts on one side)"
+                )
                 continue
             out.append(
                 f"  {row['name'][:31]:<32}"
@@ -871,6 +1015,10 @@ def render_report(report: dict) -> str:
         for verdict in sample["verdicts"]:
             if verdict is None:
                 cell = "-"
+            elif not verdict.get("predicted_label") or verdict.get("call_failed"):
+                # Distinct from "-": the detector was asked and could not
+                # answer, which is not the same as never having been asked.
+                cell = "err"
             else:
                 guess = (
                     "VULN" if verdict["predicted_label"] == config.LABEL_VULNERABLE

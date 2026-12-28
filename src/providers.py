@@ -656,11 +656,15 @@ def answer_confidence(answer: dict) -> float:
 def chat_json(provider: str, model: str, system: str, user: str,
               schema: dict, max_tokens: int = 4000) -> ChatResult:
     """Send one prompt to one model and get a schema-conforming object back."""
-    # A registered per-model budget overrides the stage default: one constant
-    # cannot fit a model that answers in ~610 output tokens and one that spends
-    # 6,200-8,000 reasoning first.
+    # A per-model budget overrides the stage default: one constant cannot fit a
+    # model that answers in ~610 output tokens and one that spends 6,200-8,000
+    # reasoning first. Most specific wins -- this installation's registry, then
+    # the shipped budget for a known reasoning model, then the stage default.
+    # The registry comes first because models.local.json is not version
+    # controlled: it describes one machine's endpoints and must be able to
+    # correct a shipped figure without editing shipped code.
     wire_name, budget = _registry_overrides(model)
-    max_tokens = budget or max_tokens
+    max_tokens = budget or config.MODEL_RESPONSE_BUDGETS.get(model) or max_tokens
 
     sent = token_budgets.budget_for(model, max_tokens)
     result = _dispatch(provider, wire_name, system, user, schema, sent)

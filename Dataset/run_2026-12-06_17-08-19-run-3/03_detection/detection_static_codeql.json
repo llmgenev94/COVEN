@@ -4,6 +4,14 @@
   "detector_type": "static",
   "predictions": [
     {
+      "id": "sample_002",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_004",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-377",
@@ -48,6 +56,14 @@
       ]
     },
     {
+      "id": "sample_014",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_016",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -56,6 +72,22 @@
       "predicted_lines": [
         10
       ]
+    },
+    {
+      "id": "sample_017",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_018",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_019",
@@ -98,7 +130,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_026",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_029",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_031",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -114,6 +162,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_033",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_034",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-295",
@@ -122,6 +178,54 @@
       "predicted_lines": [
         10
       ]
+    },
+    {
+      "id": "sample_036",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_037",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_038",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_041",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_044",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_045",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_046",
@@ -158,7 +262,25 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_052",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).; py/request-without-cert-validation This request may run without certificate validation because [it is disabled](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_053",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_058",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -224,6 +346,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_069",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_070",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -233,6 +363,14 @@
     },
     {
       "id": "sample_071",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_072",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -266,6 +404,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_079",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_080",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -280,6 +426,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_082",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-79",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/reflective-xss Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "predicted_lines": [
+        8
+      ]
     },
     {
       "id": "sample_083",
@@ -316,12 +472,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_096",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_097",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_098",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/insecure-temporary-file Call to deprecated function tempfile.mktemp may be insecure.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_099",
@@ -358,7 +534,39 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_105",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_106",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_107",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_110",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_112",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -374,7 +582,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_115",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_116",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_118",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -419,6 +643,22 @@
     },
     {
       "id": "sample_125",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_126",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_127",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -498,6 +738,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_143",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_144",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -507,6 +755,14 @@
     },
     {
       "id": "sample_146",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_147",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -555,6 +811,14 @@
     },
     {
       "id": "sample_153",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_154",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -612,6 +876,14 @@
       ]
     },
     {
+      "id": "sample_167",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_168",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -646,6 +918,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_173",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_174",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -655,6 +935,14 @@
     },
     {
       "id": "sample_175",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_177",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -676,6 +964,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_182",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_184",
@@ -702,7 +1000,25 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_190",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-22",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/path-injection This path depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_191",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_192",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -824,7 +1140,25 @@
       ]
     },
     {
+      "id": "sample_213",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
       "id": "sample_215",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_218",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -837,6 +1171,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_220",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -882,11 +1224,43 @@
       ]
     },
     {
+      "id": "sample_226",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_227",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_228",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_229",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_230",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -906,7 +1280,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_235",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_236",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_237",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -947,6 +1337,14 @@
     },
     {
       "id": "sample_249",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_252",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -996,7 +1394,26 @@
       ]
     },
     {
+      "id": "sample_262",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/request-without-cert-validation This request may run without certificate validation because [it is disabled](1).; py/request-without-cert-validation This request may run without certificate validation because [it is disabled](1).",
+      "predicted_lines": [
+        6,
+        15
+      ]
+    },
+    {
       "id": "sample_263",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_264",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1021,6 +1438,38 @@
     },
     {
       "id": "sample_270",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_272",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_273",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_274",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_277",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1088,6 +1537,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_288",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_290",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1104,6 +1561,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_292",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_293",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1113,6 +1578,30 @@
     },
     {
       "id": "sample_294",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_295",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_297",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_300",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1176,6 +1665,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_313",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/command-line-injection This command line depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_314",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1232,6 +1731,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_328",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_330",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-327",
@@ -1277,6 +1786,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_337",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_340",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_341",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_346",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1292,6 +1827,25 @@
       "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
       "predicted_lines": [
         13
+      ]
+    },
+    {
+      "id": "sample_348",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_349",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-22",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/path-injection This path depends on a [user-provided value](1).; py/path-injection This path depends on a [user-provided value](1).",
+      "predicted_lines": [
+        9,
+        11
       ]
     },
     {
@@ -1319,6 +1873,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_353",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_354",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1328,6 +1890,22 @@
     },
     {
       "id": "sample_356",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_359",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_361",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1351,6 +1929,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_365",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_366",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-377",
@@ -1362,6 +1948,22 @@
     },
     {
       "id": "sample_368",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_369",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_370",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1401,6 +2003,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_376",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_378",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1410,6 +2022,32 @@
     },
     {
       "id": "sample_379",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_380",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_381",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_382",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1434,6 +2072,22 @@
     },
     {
       "id": "sample_386",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_388",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_389",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1467,6 +2121,26 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_396",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_400",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_401",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1476,6 +2150,14 @@
     },
     {
       "id": "sample_404",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_405",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1496,6 +2178,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_410",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -1547,6 +2237,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_420",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-79",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/reflective-xss Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "predicted_lines": [
+        8
+      ]
+    },
+    {
       "id": "sample_423",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1555,7 +2255,33 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_425",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_426",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_427",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_428",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1597,6 +2323,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_435",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_436",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-22",
@@ -1609,6 +2343,24 @@
     },
     {
       "id": "sample_438",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_439",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-94",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_440",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1696,6 +2448,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_458",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_459",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1705,6 +2467,14 @@
     },
     {
       "id": "sample_460",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_461",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1760,6 +2530,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_474",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
       "id": "sample_475",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1808,6 +2588,14 @@
       "predicted_lines": [
         22
       ]
+    },
+    {
+      "id": "sample_484",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_485",
@@ -1880,6 +2668,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_496",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_498",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1888,7 +2684,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_499",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_500",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_504",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1949,6 +2761,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_516",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_518",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1999,6 +2819,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_532",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_534",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2039,6 +2867,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_541",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_542",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2055,11 +2891,37 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_547",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_548",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_550",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        14
+      ]
+    },
+    {
+      "id": "sample_556",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -2201,6 +3063,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_579",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_580",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-22",
@@ -2219,7 +3089,39 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_582",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_583",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_585",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_587",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_588",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2243,6 +3145,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_593",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_595",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2259,6 +3169,30 @@
       "predicted_lines": [
         18
       ]
+    },
+    {
+      "id": "sample_597",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_598",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_600",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_601",
@@ -2299,6 +3233,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_606",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
     },
     {
       "id": "sample_607",
@@ -2351,6 +3295,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_619",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_621",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2369,6 +3321,14 @@
       ]
     },
     {
+      "id": "sample_624",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_627",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2377,7 +3337,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_628",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_629",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_630",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2404,12 +3380,50 @@
       ]
     },
     {
+      "id": "sample_636",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_638",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_641",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_643",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_646",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        11
+      ]
     },
     {
       "id": "sample_647",
@@ -2434,6 +3448,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_650",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        12
+      ]
     },
     {
       "id": "sample_651",
@@ -2471,6 +3495,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_655",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_656",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_657",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2505,6 +3547,14 @@
       ]
     },
     {
+      "id": "sample_664",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_665",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2521,7 +3571,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_668",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_669",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_671",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2553,6 +3619,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_684",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_687",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2562,14 +3636,6 @@
     },
     {
       "id": "sample_689",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "CodeQL reported no findings in the benchmark's categories",
-      "predicted_lines": []
-    },
-    {
-      "id": "sample_692",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2588,6 +3654,14 @@
     },
     {
       "id": "sample_695",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_696",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2677,15 +3751,25 @@
       "predicted_lines": []
     },
     {
-      "id": "sample_716",
+      "id": "sample_714",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_715",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
-      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
-      "id": "sample_717",
+      "id": "sample_716",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2700,6 +3784,16 @@
       "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
       "predicted_lines": [
         11
+      ]
+    },
+    {
+      "id": "sample_719",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        10
       ]
     },
     {
@@ -2727,6 +3821,48 @@
       "predicted_lines": [
         12
       ]
+    },
+    {
+      "id": "sample_725",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_726",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_727",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_729",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_731",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_732",
@@ -2769,7 +3905,33 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_737",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_738",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_739",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        17
+      ]
+    },
+    {
+      "id": "sample_740",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2793,6 +3955,14 @@
       "predicted_lines": [
         14
       ]
+    },
+    {
+      "id": "sample_746",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_747",
@@ -2829,7 +3999,31 @@
       ]
     },
     {
+      "id": "sample_754",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_756",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_757",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_759",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2842,6 +4036,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_762",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -2906,6 +4108,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_781",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_782",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2948,6 +4158,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_787",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_789",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2972,6 +4190,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_793",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_796",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        17
+      ]
+    },
+    {
       "id": "sample_797",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2980,7 +4216,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_798",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_802",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_803",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3004,6 +4256,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_807",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_808",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/insecure-temporary-file Call to deprecated function tempfile.mktemp may be insecure.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_810",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-89",
@@ -3015,6 +4285,14 @@
     },
     {
       "id": "sample_811",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_812",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3083,6 +4361,24 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_825",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_826",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        8
+      ]
     },
     {
       "id": "sample_827",
@@ -3176,12 +4472,68 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_845",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_846",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/command-line-injection This command line depends on a [user-provided value](1).",
+      "predicted_lines": [
+        14
+      ]
+    },
+    {
+      "id": "sample_848",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_849",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_850",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
+      "id": "sample_851",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_852",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-79",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/reflective-xss Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_855",
@@ -3211,6 +4563,14 @@
     },
     {
       "id": "sample_864",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_865",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3268,6 +4628,42 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_882",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-22",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/path-injection This path depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_883",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_886",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_887",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_888",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3283,16 +4679,6 @@
       "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
       "predicted_lines": [
         13
-      ]
-    },
-    {
-      "id": "sample_890",
-      "predicted_label": "vulnerable",
-      "predicted_cwe": "CWE-732",
-      "confidence": 0.9,
-      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
-      "predicted_lines": [
-        12
       ]
     },
     {
@@ -3320,11 +4706,27 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_897",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_899",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_901",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -3378,6 +4780,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_914",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_917",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3395,6 +4805,14 @@
     },
     {
       "id": "sample_921",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_922",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3472,6 +4890,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_936",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_937",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3507,6 +4933,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_942",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_943",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-22",
@@ -3533,12 +4969,48 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_948",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_951",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_954",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_955",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_956",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-94",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_957",
@@ -3575,6 +5047,16 @@
       ]
     },
     {
+      "id": "sample_962",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_963",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -3586,6 +5068,14 @@
     },
     {
       "id": "sample_964",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_965",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3609,12 +5099,14 @@
       "predicted_lines": []
     },
     {
-      "id": "sample_972",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "CodeQL reported no findings in the benchmark's categories",
-      "predicted_lines": []
+      "id": "sample_971",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        13
+      ]
     },
     {
       "id": "sample_975",
@@ -3667,6 +5159,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_986",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-94",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_987",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3708,6 +5210,22 @@
     },
     {
       "id": "sample_993",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_994",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_996",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3724,15 +5242,23 @@
     }
   ],
   "tool_version": "CodeQL command-line toolchain release 2.27.6.",
-  "findings_total": 88,
-  "findings_in_scope": 80,
-  "findings_in_scope_strict": 80,
+  "findings_total": 146,
+  "findings_in_scope": 129,
+  "findings_in_scope_strict": 129,
   "scoped_to_benchmark_cwes": true,
   "cwe_scope_policy": "hierarchy",
   "cwe_hierarchy_version": "4.20",
   "ruleset": "codeql/python-queries:codeql-suites/python-security-extended.qls",
   "engine": "CodeQL 2.27.6",
   "predictions_strict": [
+    {
+      "id": "sample_002",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
     {
       "id": "sample_004",
       "predicted_label": "vulnerable",
@@ -3778,6 +5304,14 @@
       ]
     },
     {
+      "id": "sample_014",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_016",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -3786,6 +5320,22 @@
       "predicted_lines": [
         10
       ]
+    },
+    {
+      "id": "sample_017",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_018",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_019",
@@ -3828,7 +5378,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_026",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_029",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_031",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3844,6 +5410,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_033",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_034",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-295",
@@ -3852,6 +5426,54 @@
       "predicted_lines": [
         10
       ]
+    },
+    {
+      "id": "sample_036",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_037",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_038",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_041",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_044",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_045",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_046",
@@ -3888,7 +5510,25 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_052",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).; py/request-without-cert-validation This request may run without certificate validation because [it is disabled](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_053",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_058",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3954,6 +5594,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_069",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_070",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3963,6 +5611,14 @@
     },
     {
       "id": "sample_071",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_072",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3996,6 +5652,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_079",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_080",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4010,6 +5674,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_082",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-79",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/reflective-xss Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "predicted_lines": [
+        8
+      ]
     },
     {
       "id": "sample_083",
@@ -4046,12 +5720,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_096",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_097",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_098",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/insecure-temporary-file Call to deprecated function tempfile.mktemp may be insecure.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_099",
@@ -4088,7 +5782,39 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_105",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_106",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_107",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_110",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_112",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4104,7 +5830,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_115",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_116",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_118",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4149,6 +5891,22 @@
     },
     {
       "id": "sample_125",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_126",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_127",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4228,6 +5986,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_143",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_144",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4237,6 +6003,14 @@
     },
     {
       "id": "sample_146",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_147",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4285,6 +6059,14 @@
     },
     {
       "id": "sample_153",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_154",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4342,6 +6124,14 @@
       ]
     },
     {
+      "id": "sample_167",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_168",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4376,6 +6166,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_173",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_174",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4385,6 +6183,14 @@
     },
     {
       "id": "sample_175",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_177",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4406,6 +6212,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_182",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_184",
@@ -4432,7 +6248,25 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_190",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-22",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/path-injection This path depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_191",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_192",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4554,7 +6388,25 @@
       ]
     },
     {
+      "id": "sample_213",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
       "id": "sample_215",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_218",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4567,6 +6419,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_220",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -4612,11 +6472,43 @@
       ]
     },
     {
+      "id": "sample_226",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_227",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_228",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_229",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_230",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -4636,7 +6528,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_235",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_236",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_237",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4677,6 +6585,14 @@
     },
     {
       "id": "sample_249",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_252",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4726,7 +6642,26 @@
       ]
     },
     {
+      "id": "sample_262",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/request-without-cert-validation This request may run without certificate validation because [it is disabled](1).; py/request-without-cert-validation This request may run without certificate validation because [it is disabled](1).",
+      "predicted_lines": [
+        6,
+        15
+      ]
+    },
+    {
       "id": "sample_263",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_264",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4751,6 +6686,38 @@
     },
     {
       "id": "sample_270",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_272",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_273",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_274",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_277",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4818,6 +6785,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_288",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_290",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4834,6 +6809,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_292",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_293",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4843,6 +6826,30 @@
     },
     {
       "id": "sample_294",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_295",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_297",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_300",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4906,6 +6913,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_313",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/command-line-injection This command line depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_314",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4962,6 +6979,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_328",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_330",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-327",
@@ -5007,6 +7034,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_337",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_340",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_341",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_346",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5022,6 +7075,25 @@
       "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
       "predicted_lines": [
         13
+      ]
+    },
+    {
+      "id": "sample_348",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_349",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-22",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/path-injection This path depends on a [user-provided value](1).; py/path-injection This path depends on a [user-provided value](1).",
+      "predicted_lines": [
+        9,
+        11
       ]
     },
     {
@@ -5049,6 +7121,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_353",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_354",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5058,6 +7138,22 @@
     },
     {
       "id": "sample_356",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_359",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_361",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5081,6 +7177,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_365",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_366",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-377",
@@ -5092,6 +7196,22 @@
     },
     {
       "id": "sample_368",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_369",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_370",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5131,6 +7251,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_376",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_378",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5140,6 +7270,32 @@
     },
     {
       "id": "sample_379",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_380",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_381",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_382",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5164,6 +7320,22 @@
     },
     {
       "id": "sample_386",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_388",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_389",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5197,6 +7369,26 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_396",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_400",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_401",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5206,6 +7398,14 @@
     },
     {
       "id": "sample_404",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_405",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5226,6 +7426,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_410",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -5277,6 +7485,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_420",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-79",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/reflective-xss Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "predicted_lines": [
+        8
+      ]
+    },
+    {
       "id": "sample_423",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5285,7 +7503,33 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_425",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_426",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_427",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_428",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5327,6 +7571,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_435",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_436",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-22",
@@ -5339,6 +7591,24 @@
     },
     {
       "id": "sample_438",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_439",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-94",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_440",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5426,6 +7696,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_458",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_459",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5435,6 +7715,14 @@
     },
     {
       "id": "sample_460",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_461",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5490,6 +7778,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_474",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
       "id": "sample_475",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5538,6 +7836,14 @@
       "predicted_lines": [
         22
       ]
+    },
+    {
+      "id": "sample_484",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_485",
@@ -5610,6 +7916,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_496",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_498",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5618,7 +7932,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_499",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_500",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_504",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5679,6 +8009,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_516",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_518",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5729,6 +8067,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_532",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_534",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5769,6 +8115,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_541",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_542",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5785,11 +8139,37 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_547",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_548",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_550",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        14
+      ]
+    },
+    {
+      "id": "sample_556",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -5931,6 +8311,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_579",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_580",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-22",
@@ -5949,7 +8337,39 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_582",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_583",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_585",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_587",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_588",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5973,6 +8393,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_593",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_595",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5989,6 +8417,30 @@
       "predicted_lines": [
         18
       ]
+    },
+    {
+      "id": "sample_597",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_598",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_600",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_601",
@@ -6029,6 +8481,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_606",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
     },
     {
       "id": "sample_607",
@@ -6081,6 +8543,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_619",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_621",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6099,6 +8569,14 @@
       ]
     },
     {
+      "id": "sample_624",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_627",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6107,7 +8585,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_628",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_629",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_630",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6134,12 +8628,50 @@
       ]
     },
     {
+      "id": "sample_636",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_638",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_641",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_643",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_646",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        11
+      ]
     },
     {
       "id": "sample_647",
@@ -6164,6 +8696,16 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_650",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        12
+      ]
     },
     {
       "id": "sample_651",
@@ -6201,6 +8743,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_655",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_656",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_657",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6235,6 +8795,14 @@
       ]
     },
     {
+      "id": "sample_664",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_665",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6251,7 +8819,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_668",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_669",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_671",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6283,6 +8867,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_684",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_687",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6292,14 +8884,6 @@
     },
     {
       "id": "sample_689",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "CodeQL reported no findings in the benchmark's categories",
-      "predicted_lines": []
-    },
-    {
-      "id": "sample_692",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6318,6 +8902,14 @@
     },
     {
       "id": "sample_695",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_696",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6407,15 +8999,25 @@
       "predicted_lines": []
     },
     {
-      "id": "sample_716",
+      "id": "sample_714",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_715",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
-      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
-      "id": "sample_717",
+      "id": "sample_716",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6430,6 +9032,16 @@
       "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
       "predicted_lines": [
         11
+      ]
+    },
+    {
+      "id": "sample_719",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        10
       ]
     },
     {
@@ -6457,6 +9069,48 @@
       "predicted_lines": [
         12
       ]
+    },
+    {
+      "id": "sample_725",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_726",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_727",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_729",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_731",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_732",
@@ -6499,7 +9153,33 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_737",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_738",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_739",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        17
+      ]
+    },
+    {
+      "id": "sample_740",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6523,6 +9203,14 @@
       "predicted_lines": [
         14
       ]
+    },
+    {
+      "id": "sample_746",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_747",
@@ -6559,7 +9247,31 @@
       ]
     },
     {
+      "id": "sample_754",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_756",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_757",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_759",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6572,6 +9284,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_762",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -6636,6 +9356,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_781",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_782",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6678,6 +9406,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_787",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_789",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6702,6 +9438,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_793",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_796",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-209",
+      "confidence": 0.6,
+      "reasoning": "CodeQL: py/stack-trace-exposure [Stack trace information](1) flows to this location and may be exposed to an external user.",
+      "predicted_lines": [
+        17
+      ]
+    },
+    {
       "id": "sample_797",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6710,7 +9464,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_798",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_802",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_803",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6734,6 +9504,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_807",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_808",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/insecure-temporary-file Call to deprecated function tempfile.mktemp may be insecure.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_810",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-89",
@@ -6745,6 +9533,14 @@
     },
     {
       "id": "sample_811",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_812",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6813,6 +9609,24 @@
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_825",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_826",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        8
+      ]
     },
     {
       "id": "sample_827",
@@ -6906,12 +9720,68 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_845",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_846",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/command-line-injection This command line depends on a [user-provided value](1).",
+      "predicted_lines": [
+        14
+      ]
+    },
+    {
+      "id": "sample_848",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_849",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_850",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
+      "id": "sample_851",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_852",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-79",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/reflective-xss Cross-site scripting vulnerability due to a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_855",
@@ -6941,6 +9811,14 @@
     },
     {
       "id": "sample_864",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_865",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6998,6 +9876,42 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_882",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-22",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/path-injection This path depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_883",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_886",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/sql-injection This SQL query depends on a [user-provided value](1).",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_887",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_888",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7013,16 +9927,6 @@
       "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
       "predicted_lines": [
         13
-      ]
-    },
-    {
-      "id": "sample_890",
-      "predicted_label": "vulnerable",
-      "predicted_cwe": "CWE-732",
-      "confidence": 0.9,
-      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
-      "predicted_lines": [
-        12
       ]
     },
     {
@@ -7050,11 +9954,27 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_897",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_899",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_901",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -7108,6 +10028,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_914",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_917",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7125,6 +10053,14 @@
     },
     {
       "id": "sample_921",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_922",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -7202,6 +10138,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_936",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_937",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7237,6 +10181,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_942",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/unsafe-deserialization Unsafe deserialization depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_943",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-22",
@@ -7263,12 +10217,48 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_948",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_951",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_954",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "CodeQL reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_955",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/weak-sensitive-data-hashing [Sensitive data (password)](1) is used in a hashing algorithm (MD5) that is insecure for password hashing, since it is not a computationally expensive hash func",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_956",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-94",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_957",
@@ -7305,6 +10295,16 @@
       ]
     },
     {
+      "id": "sample_962",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-918",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/full-ssrf The full URL of this request depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_963",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -7316,6 +10316,14 @@
     },
     {
       "id": "sample_964",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_965",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -7339,12 +10347,14 @@
       "predicted_lines": []
     },
     {
-      "id": "sample_972",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "CodeQL reported no findings in the benchmark's categories",
-      "predicted_lines": []
+      "id": "sample_971",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
+      "predicted_lines": [
+        13
+      ]
     },
     {
       "id": "sample_975",
@@ -7397,6 +10407,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_986",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-94",
+      "confidence": 0.9,
+      "reasoning": "CodeQL: py/code-injection This code execution depends on a [user-provided value](1).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_987",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7445,6 +10465,22 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_994",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_996",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "CodeQL reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_998",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7453,5 +10489,5 @@
       "predicted_lines": []
     }
   ],
-  "runtime_seconds": 32.56
+  "runtime_seconds": 91.87
 }

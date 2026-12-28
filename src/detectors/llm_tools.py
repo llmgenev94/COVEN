@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 import config
 import token_budgets
 from common import Progress
-from detectors import build_result, make_prediction
+from detectors import build_result, make_failed_prediction, make_prediction
 from providers import (
     ProviderError,
     answer_confidence,
@@ -166,12 +166,9 @@ def _detect_one_typed(model: str, code: str, questions: dict,
         except ProviderError as exc:
             last_error = str(exc)
     else:
-        prediction = make_prediction(
-            sample_id, False, None, 0.0,
-            f"detector call failed: {last_error}"[:400],
+        return make_failed_prediction(
+            sample_id, f"detector call failed: {last_error}"[:400],
         )
-        prediction["call_failed"] = True
-        return prediction
 
     label_answer = result.answers.get("label") or {}
     cwe_answer = result.answers.get("cwe") or {}
@@ -180,13 +177,11 @@ def _detect_one_typed(model: str, code: str, questions: dict,
     # else it returned. Treated as a failed call for the same reason: scoring
     # it as "clean" would invent a verdict the model never gave.
     if not label_answer.get("choice"):
-        prediction = make_prediction(
-            sample_id, False, None, 0.0,
+        return make_failed_prediction(
+            sample_id,
             f"{model} returned no label answer; "
             f"answers: {sorted(result.answers)}",
         )
-        prediction["call_failed"] = True
-        return prediction
 
     is_vulnerable = label_answer.get("choice") == config.LABEL_VULNERABLE
 
@@ -308,12 +303,9 @@ def _detect_one(provider: str, model: str, code: str,
         except ProviderError as exc:
             last_error = str(exc)
     else:
-        prediction = make_prediction(
-            sample_id, False, None, 0.0,
-            f"detector call failed: {last_error}"[:400],
+        return make_failed_prediction(
+            sample_id, f"detector call failed: {last_error}"[:400],
         )
-        prediction["call_failed"] = True
-        return prediction
 
     data = result.data
     is_vulnerable = data.get("predicted_label") == config.LABEL_VULNERABLE
@@ -417,12 +409,12 @@ def run_llm_detector(run, manifest: list[dict], log,
                 "the source and score as unlocalised"
             )
     if failed:
-        # Loud, because these predictions are scored: a run with many failures
-        # is measuring the endpoint, not the model.
+        # Still a warning, because a run with many failures is measuring the
+        # endpoint rather than the model -- but only the count. The old
+        # wording said these were "recorded as 'not vulnerable'", which stopped
+        # being true when make_failed_prediction replaced the safe-label stub.
         log.warning(
-            f"    {failed}/{len(predictions)} calls FAILED after a retry and "
-            "were recorded as 'not vulnerable'. This detector's metrics are "
-            "unreliable for this run."
+            f"    {failed}/{len(predictions)} calls FAILED after a retry"
         )
 
     token_budgets.flush()

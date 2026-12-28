@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import config
 from common import MODELS_DIR, Progress
-from detectors import build_result, make_prediction
+from detectors import build_result, make_failed_prediction, make_prediction
 from detectors.lstm_pipeline import PretrainedDetector, tensorflow_report
 
 # --- The published model family ---
@@ -173,10 +173,13 @@ def _run_family(detector_key: str, run, manifest: list[dict], log,
 
         if not scores:
             # Too short to fill a single context window. The model has not
-            # looked at this file, so record that rather than inventing a
-            # verdict; evaluate.py treats a missing verdict as a miss.
-            predictions.append(make_prediction(
-                sample_id, False, None, 0.0,
+            # looked at this file, so there is no verdict to record -- writing
+            # "not vulnerable" here would credit the detector with clearing a
+            # file it never read, and evaluate.py would score it as a true
+            # negative or a miss. It is excluded from the metrics and counted
+            # against coverage instead.
+            predictions.append(make_failed_prediction(
+                sample_id,
                 f"{spec['label']}: file too short to form a context window",
             ))
             continue

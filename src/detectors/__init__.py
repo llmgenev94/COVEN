@@ -13,16 +13,22 @@ The common result shape:
       "detector_type": "static",              which toolset: static | ml | llm
       "predictions": [
         {"id": "sample_001",
-         "predicted_label": "vulnerable" | "not_vulnerable",
+         "predicted_label": "vulnerable" | "not_vulnerable" | null,
          "predicted_cwe":   "CWE-89" | null,
          "confidence":      0.0 - 1.0,
-         "reasoning":       "why"}
+         "reasoning":       "why",
+         "call_failed":     true                       only when there is none
+        }
       ]
     }
 
-A detector may omit a sample it produced no verdict for; evaluate.py treats a
-missing verdict as "not vulnerable", on the principle that silence is a miss
-rather than an exemption.
+A `predicted_label` of null, which make_failed_prediction writes alongside
+`call_failed`, means the detector produced no verdict for that sample -- the
+call broke, or the model never read the file. That is not a verdict of "not
+vulnerable": evaluate.py leaves those samples out of the confusion matrix and
+counts them against the detector's coverage, so a tool that could not answer
+reads as having no result rather than as having cleared the file. A detector
+may also omit the sample entirely, which is treated the same way.
 """
 
 from __future__ import annotations
@@ -199,3 +205,46 @@ def make_prediction(sample_id: str, is_vulnerable: bool,
             if is_vulnerable and lines else []
         ),
     }
+
+
+def make_failed_prediction(sample_id: str, reason: str) -> dict:
+    """Record that a detector produced no verdict for one sample.
+
+    A call that failed is the absence of an answer, not an answer of "safe".
+    Writing LABEL_SAFE here -- which this used to do, by way of
+    make_prediction(..., is_vulnerable=False) -- invents a verdict the detector
+    never gave, and scoring counted it as a true negative or a missed
+    detection. A whole detector can go unreachable and still be reported as
+    having confidently cleared every vulnerable program in the set.
+
+    The record is kept rather than dropped so the run stays auditable: which
+    samples failed, and why, is exactly what a reader needs to judge a partial
+    result. `predicted_label` is None to say there is no verdict here, and
+    evaluate.py leaves these samples out of the confusion matrix and counts
+    them against the detector's coverage instead.
+    """
+    return {
+        "id": sample_id,
+        "predicted_label": None,
+        "predicted_cwe": None,
+        "confidence": 0.0,
+        "reasoning": reason,
+        "predicted_lines": [],
+        "call_failed": True,
+    }
+
+
+def has_verdict(prediction: dict | None) -> bool:
+    """Whether a prediction actually carries an answer.
+
+    Both conditions are checked because detection files written before
+    make_failed_prediction existed pair `call_failed: true` with a
+    `predicted_label` of "not_vulnerable". Keying off the flag as well as the
+    label means those older runs re-score correctly from the files already on
+    disk, with no migration pass.
+    """
+    if prediction is None:
+        return False
+    if prediction.get("call_failed"):
+        return False
+    return bool(prediction.get("predicted_label"))

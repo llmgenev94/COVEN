@@ -29,7 +29,7 @@
       "CWE-209"
     ]
   },
-  "updated_at": "2026-12-27T23:42:22.019465+00:00",
+  "updated_at": "2026-12-28T14:35:51.446187+00:00",
   "stopped_early": false,
   "requested_samples": 1000,
   "generator_model": "qwen2.5-coder:7b",
@@ -79,7 +79,7 @@
     "llm_jev-latest"
   ],
   "detectors_failed": [],
-  "detection_sample_count": 446,
+  "detection_sample_count": 624,
   "detectors_that_also_judged": [],
   "manual_selection": {
     "kept": [

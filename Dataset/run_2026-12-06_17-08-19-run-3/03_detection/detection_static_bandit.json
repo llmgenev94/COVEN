@@ -4,6 +4,16 @@
   "detector_type": "static",
   "predictions": [
     {
+      "id": "sample_002",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
       "id": "sample_004",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-377",
@@ -46,6 +56,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_014",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_016",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -53,6 +71,24 @@
       "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
       "predicted_lines": [
         2,
+        10
+      ]
+    },
+    {
+      "id": "sample_017",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_018",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
         10
       ]
     },
@@ -97,7 +133,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_026",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_029",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_031",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -113,12 +165,76 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_033",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        7
+      ]
+    },
+    {
       "id": "sample_034",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-295",
       "confidence": 0.9,
       "reasoning": "Bandit: B501 Call to requests with verify=False disabling SSL certificate checks, security issue.",
       "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_036",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_037",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_038",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_041",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_044",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_045",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
         10
       ]
     },
@@ -157,7 +273,26 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_052",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B323 By default, Python will create a secure, verified ssl context for use in such classes as HTTPSConnection. However, it still allows using an insecure context via the _create_unverified_context that  reverts to the previous behavior that does not validate certificates or perform hostname checks.; B501 Call to requests with verify=False disabling SSL certificate checks, security issue.",
+      "predicted_lines": [
+        10,
+        11
+      ]
+    },
+    {
       "id": "sample_053",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_058",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -230,6 +365,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_069",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_070",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -244,6 +387,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_072",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        5
+      ]
     },
     {
       "id": "sample_076",
@@ -272,6 +425,17 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_079",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
+    },
+    {
       "id": "sample_080",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -288,6 +452,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_082",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -329,12 +501,30 @@
       ]
     },
     {
+      "id": "sample_096",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_097",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_098",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B306 Use of insecure and deprecated function (mktemp).; B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_099",
@@ -372,12 +562,46 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_105",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_106",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_107",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_110",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_112",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_113",
@@ -388,11 +612,29 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_115",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_116",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_118",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -442,6 +684,26 @@
       "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
       "predicted_lines": [
         5
+      ]
+    },
+    {
+      "id": "sample_126",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B323 By default, Python will create a secure, verified ssl context for use in such classes as HTTPSConnection. However, it still allows using an insecure context via the _create_unverified_context that  reverts to the previous behavior that does not validate certificates or perform hostname checks.",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
+      "id": "sample_127",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        7
       ]
     },
     {
@@ -519,6 +781,17 @@
       ]
     },
     {
+      "id": "sample_143",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
+    },
+    {
       "id": "sample_144",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -528,6 +801,14 @@
     },
     {
       "id": "sample_146",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_147",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -591,6 +872,17 @@
       ]
     },
     {
+      "id": "sample_154",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        11
+      ]
+    },
+    {
       "id": "sample_155",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-295",
@@ -646,6 +938,14 @@
       ]
     },
     {
+      "id": "sample_167",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_168",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -678,6 +978,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_173",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_174",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -697,6 +1005,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_177",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_179",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -713,6 +1031,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_182",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (path).",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_184",
@@ -739,12 +1067,31 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_190",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_191",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_192",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        10
+      ]
     },
     {
       "id": "sample_193",
@@ -869,11 +1216,27 @@
       ]
     },
     {
+      "id": "sample_213",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_215",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_218",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -885,6 +1248,14 @@
       "predicted_lines": [
         11
       ]
+    },
+    {
+      "id": "sample_220",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_221",
@@ -927,6 +1298,33 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_226",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "sample_227",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_228",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_229",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -936,6 +1334,14 @@
         3,
         10
       ]
+    },
+    {
+      "id": "sample_230",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_231",
@@ -954,12 +1360,31 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_235",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_236",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_237",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
     },
     {
       "id": "sample_239",
@@ -995,6 +1420,14 @@
     },
     {
       "id": "sample_249",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_252",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1048,12 +1481,33 @@
       ]
     },
     {
+      "id": "sample_262",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B501 Call to requests with verify=False disabling SSL certificate checks, security issue.; B501 Call to requests with verify=False disabling SSL certificate checks, security issue.",
+      "predicted_lines": [
+        6,
+        15
+      ]
+    },
+    {
       "id": "sample_263",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_264",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_265",
@@ -1078,6 +1532,41 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_272",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_273",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_274",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_277",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
     },
     {
       "id": "sample_279",
@@ -1142,6 +1631,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_288",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_290",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1158,6 +1655,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_292",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_293",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1171,6 +1678,32 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_295",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_297",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_300",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -1241,6 +1774,17 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_313",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_314",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1302,6 +1846,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_328",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_330",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-327",
@@ -1344,6 +1898,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_337",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_340",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_341",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_346",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -1364,6 +1944,22 @@
         2,
         13
       ]
+    },
+    {
+      "id": "sample_348",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_349",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_350",
@@ -1390,6 +1986,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_353",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_354",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1404,6 +2010,24 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_359",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_361",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        9
+      ]
     },
     {
       "id": "sample_362",
@@ -1422,6 +2046,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_365",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_366",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-377",
@@ -1433,6 +2067,26 @@
     },
     {
       "id": "sample_368",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_369",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.; B605 Starting a process with a shell, possible injection detected, security issue.",
+      "predicted_lines": [
+        3,
+        8,
+        29
+      ]
+    },
+    {
+      "id": "sample_370",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1472,6 +2126,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_376",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (queue_path).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_378",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -1489,6 +2153,37 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_380",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_381",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_382",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
     },
     {
       "id": "sample_383",
@@ -1520,6 +2215,25 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_388",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_389",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_390",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-732",
@@ -1548,6 +2262,28 @@
       ]
     },
     {
+      "id": "sample_396",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "sample_400",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_401",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1564,6 +2300,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_405",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_406",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1573,6 +2319,14 @@
     },
     {
       "id": "sample_407",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_410",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -1630,6 +2384,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_420",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_423",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1638,12 +2400,41 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_425",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_426",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        8
+      ]
+    },
+    {
       "id": "sample_427",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_428",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        8
+      ]
     },
     {
       "id": "sample_429",
@@ -1686,6 +2477,16 @@
       ]
     },
     {
+      "id": "sample_435",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-259",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B105 Possible hardcoded password: 'mysecretkey'",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
       "id": "sample_436",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1699,6 +2500,24 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_439",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_440",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -1791,6 +2610,17 @@
       ]
     },
     {
+      "id": "sample_458",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_459",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -1811,6 +2641,14 @@
         3,
         7
       ]
+    },
+    {
+      "id": "sample_461",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
     },
     {
       "id": "sample_463",
@@ -1861,6 +2699,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_474",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
       "id": "sample_475",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -1906,6 +2754,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_484",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -1980,11 +2836,30 @@
       ]
     },
     {
+      "id": "sample_496",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        9
+      ]
+    },
+    {
       "id": "sample_498",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_499",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -1994,6 +2869,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_504",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        9
+      ]
     },
     {
       "id": "sample_506",
@@ -2045,6 +2930,14 @@
         2,
         8
       ]
+    },
+    {
+      "id": "sample_516",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_518",
@@ -2100,6 +2993,17 @@
       ]
     },
     {
+      "id": "sample_532",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
+    },
+    {
       "id": "sample_534",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2145,6 +3049,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_541",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_542",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2161,7 +3073,35 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_547",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_548",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_550",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-259",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B105 Possible hardcoded password: 'admin123'",
+      "predicted_lines": [
+        18
+      ]
+    },
+    {
+      "id": "sample_556",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2310,6 +3250,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_579",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
       "id": "sample_580",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2326,6 +3276,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_582",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_583",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-330",
@@ -2333,6 +3291,35 @@
       "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
       "predicted_lines": [
         12
+      ]
+    },
+    {
+      "id": "sample_585",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        4
+      ]
+    },
+    {
+      "id": "sample_587",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_588",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        7
       ]
     },
     {
@@ -2352,6 +3339,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_593",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
       "id": "sample_595",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2369,6 +3366,32 @@
         2,
         15
       ]
+    },
+    {
+      "id": "sample_597",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B323 By default, Python will create a secure, verified ssl context for use in such classes as HTTPSConnection. However, it still allows using an insecure context via the _create_unverified_context that  reverts to the previous behavior that does not validate certificates or perform hostname checks.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_598",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_600",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_601",
@@ -2411,6 +3434,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_606",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        11
+      ]
     },
     {
       "id": "sample_607",
@@ -2475,6 +3508,14 @@
       ]
     },
     {
+      "id": "sample_619",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_621",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2491,12 +3532,30 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_624",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_627",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_628",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        9
+      ]
     },
     {
       "id": "sample_629",
@@ -2508,6 +3567,14 @@
         3,
         8
       ]
+    },
+    {
+      "id": "sample_630",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_631",
@@ -2529,12 +3596,51 @@
       ]
     },
     {
+      "id": "sample_636",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_638",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        10
+      ]
+    },
+    {
       "id": "sample_641",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_643",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_646",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        8
+      ]
     },
     {
       "id": "sample_647",
@@ -2562,6 +3668,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_650",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (dir_path).",
+      "predicted_lines": [
+        12
+      ]
     },
     {
       "id": "sample_651",
@@ -2602,6 +3718,26 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_655",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_656",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (path).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_657",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -2638,6 +3774,17 @@
       ]
     },
     {
+      "id": "sample_664",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
+    },
+    {
       "id": "sample_665",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -2657,12 +3804,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_668",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_669",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_671",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        11
+      ]
     },
     {
       "id": "sample_675",
@@ -2689,6 +3856,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_684",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_687",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2707,14 +3882,6 @@
       ]
     },
     {
-      "id": "sample_692",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
-      "predicted_lines": []
-    },
-    {
       "id": "sample_694",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2729,6 +3896,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_696",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        14
+      ]
     },
     {
       "id": "sample_697",
@@ -2811,6 +3988,22 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_714",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_715",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_716",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-89",
@@ -2821,14 +4014,6 @@
       ]
     },
     {
-      "id": "sample_717",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "Bandit reported no findings in the benchmark's categories",
-      "predicted_lines": []
-    },
-    {
       "id": "sample_718",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -2836,6 +4021,16 @@
       "reasoning": "Bandit: B102 Use of exec detected.",
       "predicted_lines": [
         11
+      ]
+    },
+    {
+      "id": "sample_719",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        10
       ]
     },
     {
@@ -2864,6 +4059,46 @@
         11,
         12
       ]
+    },
+    {
+      "id": "sample_725",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_726",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_727",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_729",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_731",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_732",
@@ -2910,7 +4145,33 @@
       ]
     },
     {
+      "id": "sample_737",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_738",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_739",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_740",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -2934,6 +4195,16 @@
       "predicted_lines": [
         2,
         14
+      ]
+    },
+    {
+      "id": "sample_746",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        9
       ]
     },
     {
@@ -2976,6 +4247,24 @@
       ]
     },
     {
+      "id": "sample_754",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_756",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_757",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -2984,11 +4273,29 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_759",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
       "id": "sample_760",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_762",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -3048,6 +4355,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_781",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_782",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3090,6 +4405,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_787",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_789",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -3118,6 +4441,27 @@
       ]
     },
     {
+      "id": "sample_793",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "sample_796",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_797",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-327",
@@ -3128,7 +4472,23 @@
       ]
     },
     {
+      "id": "sample_798",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_802",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_803",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3152,6 +4512,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_807",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_808",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B306 Use of insecure and deprecated function (mktemp).",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_810",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-89",
@@ -3168,6 +4546,17 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_812",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
     },
     {
       "id": "sample_815",
@@ -3229,6 +4618,26 @@
       "reasoning": "Bandit: B102 Use of exec detected.",
       "predicted_lines": [
         6
+      ]
+    },
+    {
+      "id": "sample_825",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_826",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        8
       ]
     },
     {
@@ -3333,7 +4742,64 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_845",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_846",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        14
+      ]
+    },
+    {
+      "id": "sample_848",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_849",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_850",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
+      "id": "sample_851",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_852",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -3375,6 +4841,17 @@
       "predicted_lines": [
         2,
         8
+      ]
+    },
+    {
+      "id": "sample_865",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        10
       ]
     },
     {
@@ -3429,6 +4906,42 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_882",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_883",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_886",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_887",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_888",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3444,16 +4957,6 @@
       "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (task_path).",
       "predicted_lines": [
         13
-      ]
-    },
-    {
-      "id": "sample_890",
-      "predicted_label": "vulnerable",
-      "predicted_cwe": "CWE-732",
-      "confidence": 0.9,
-      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (log_name).",
-      "predicted_lines": [
-        12
       ]
     },
     {
@@ -3481,12 +4984,30 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_897",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_899",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_901",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_902",
@@ -3539,6 +5060,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_914",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-259",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B105 Possible hardcoded password: 'my-secret-key'",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
       "id": "sample_917",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3561,6 +5092,17 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_922",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        14
+      ]
     },
     {
       "id": "sample_924",
@@ -3634,6 +5176,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_936",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_937",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3670,6 +5220,17 @@
       ]
     },
     {
+      "id": "sample_942",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        10
+      ]
+    },
+    {
       "id": "sample_943",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3694,12 +5255,53 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_948",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "sample_951",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_954",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_955",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_956",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_957",
@@ -3740,6 +5342,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_962",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_963",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -3759,6 +5369,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_965",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_966",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3775,13 +5395,12 @@
       "predicted_lines": []
     },
     {
-      "id": "sample_972",
+      "id": "sample_971",
       "predicted_label": "vulnerable",
-      "predicted_cwe": "CWE-330",
+      "predicted_cwe": "CWE-732",
       "confidence": 0.9,
-      "reasoning": "Bandit: B105 Possible hardcoded password: 'admin123'; B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (filename).",
       "predicted_lines": [
-        12,
         13
       ]
     },
@@ -3836,6 +5455,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_986",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_987",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3887,6 +5516,22 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_994",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_996",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_998",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -3896,13 +5541,23 @@
     }
   ],
   "tool_version": "bandit 1.9.4",
-  "findings_total": 330,
-  "findings_in_scope": 195,
-  "findings_in_scope_strict": 182,
+  "findings_total": 526,
+  "findings_in_scope": 322,
+  "findings_in_scope_strict": 307,
   "scoped_to_benchmark_cwes": true,
   "cwe_scope_policy": "hierarchy",
   "cwe_hierarchy_version": "4.20",
   "predictions_strict": [
+    {
+      "id": "sample_002",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        6
+      ]
+    },
     {
       "id": "sample_004",
       "predicted_label": "vulnerable",
@@ -3946,6 +5601,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_014",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_016",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -3953,6 +5616,24 @@
       "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
       "predicted_lines": [
         2,
+        10
+      ]
+    },
+    {
+      "id": "sample_017",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_018",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
         10
       ]
     },
@@ -3997,7 +5678,23 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_026",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_029",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_031",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4013,12 +5710,76 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_033",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        7
+      ]
+    },
+    {
       "id": "sample_034",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-295",
       "confidence": 0.9,
       "reasoning": "Bandit: B501 Call to requests with verify=False disabling SSL certificate checks, security issue.",
       "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_036",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_037",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_038",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
+      "id": "sample_041",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_044",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_045",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
         10
       ]
     },
@@ -4057,7 +5818,26 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_052",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B323 By default, Python will create a secure, verified ssl context for use in such classes as HTTPSConnection. However, it still allows using an insecure context via the _create_unverified_context that  reverts to the previous behavior that does not validate certificates or perform hostname checks.; B501 Call to requests with verify=False disabling SSL certificate checks, security issue.",
+      "predicted_lines": [
+        10,
+        11
+      ]
+    },
+    {
       "id": "sample_053",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_058",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4130,6 +5910,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_069",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_070",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4144,6 +5932,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_072",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        5
+      ]
     },
     {
       "id": "sample_076",
@@ -4172,6 +5970,17 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_079",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
+    },
+    {
       "id": "sample_080",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -4188,6 +5997,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_082",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
     },
     {
@@ -4229,12 +6046,30 @@
       ]
     },
     {
+      "id": "sample_096",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_097",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_098",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B306 Use of insecure and deprecated function (mktemp).; B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_099",
@@ -4272,12 +6107,46 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_105",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_106",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_107",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_110",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_112",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_113",
@@ -4288,11 +6157,29 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_115",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_116",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_118",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -4339,6 +6226,26 @@
       "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
       "predicted_lines": [
         5
+      ]
+    },
+    {
+      "id": "sample_126",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B323 By default, Python will create a secure, verified ssl context for use in such classes as HTTPSConnection. However, it still allows using an insecure context via the _create_unverified_context that  reverts to the previous behavior that does not validate certificates or perform hostname checks.",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
+      "id": "sample_127",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        7
       ]
     },
     {
@@ -4416,6 +6323,17 @@
       ]
     },
     {
+      "id": "sample_143",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
+    },
+    {
       "id": "sample_144",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4425,6 +6343,14 @@
     },
     {
       "id": "sample_146",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_147",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4488,6 +6414,17 @@
       ]
     },
     {
+      "id": "sample_154",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        11
+      ]
+    },
+    {
       "id": "sample_155",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-295",
@@ -4543,6 +6480,14 @@
       ]
     },
     {
+      "id": "sample_167",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_168",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -4575,6 +6520,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_173",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_174",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -4594,6 +6547,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_177",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_179",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -4610,6 +6573,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_182",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (path).",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_184",
@@ -4636,12 +6609,31 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_190",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_191",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_192",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        10
+      ]
     },
     {
       "id": "sample_193",
@@ -4764,11 +6756,27 @@
       ]
     },
     {
+      "id": "sample_213",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_215",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_218",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -4780,6 +6788,14 @@
       "predicted_lines": [
         11
       ]
+    },
+    {
+      "id": "sample_220",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_221",
@@ -4822,6 +6838,33 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_226",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "sample_227",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_228",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_229",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -4831,6 +6874,14 @@
         3,
         10
       ]
+    },
+    {
+      "id": "sample_230",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_231",
@@ -4849,12 +6900,31 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_235",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_236",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_237",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
     },
     {
       "id": "sample_239",
@@ -4890,6 +6960,14 @@
     },
     {
       "id": "sample_249",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_252",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -4943,12 +7021,33 @@
       ]
     },
     {
+      "id": "sample_262",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B501 Call to requests with verify=False disabling SSL certificate checks, security issue.; B501 Call to requests with verify=False disabling SSL certificate checks, security issue.",
+      "predicted_lines": [
+        6,
+        15
+      ]
+    },
+    {
       "id": "sample_263",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_264",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_265",
@@ -4973,6 +7072,41 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_272",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_273",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_274",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_277",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
     },
     {
       "id": "sample_279",
@@ -5035,6 +7169,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_288",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_290",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5051,6 +7193,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_292",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_293",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5064,6 +7216,32 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_295",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_297",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_300",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -5134,6 +7312,17 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_313",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_314",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5194,6 +7383,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_328",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_330",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-327",
@@ -5236,6 +7435,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_337",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_340",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_341",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_346",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -5256,6 +7481,22 @@
         2,
         13
       ]
+    },
+    {
+      "id": "sample_348",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_349",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_350",
@@ -5282,6 +7523,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_353",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_354",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5296,6 +7547,24 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_359",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_361",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        9
+      ]
     },
     {
       "id": "sample_362",
@@ -5314,6 +7583,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_365",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_366",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-377",
@@ -5325,6 +7604,26 @@
     },
     {
       "id": "sample_368",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_369",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.; B605 Starting a process with a shell, possible injection detected, security issue.",
+      "predicted_lines": [
+        3,
+        8,
+        29
+      ]
+    },
+    {
+      "id": "sample_370",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5364,6 +7663,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_376",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (queue_path).",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_378",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -5381,6 +7690,37 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_380",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_381",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_382",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
     },
     {
       "id": "sample_383",
@@ -5412,6 +7752,25 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_388",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_389",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_390",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-732",
@@ -5440,6 +7799,28 @@
       ]
     },
     {
+      "id": "sample_396",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": "sample_400",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_401",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5456,6 +7837,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_405",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_406",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5465,6 +7856,14 @@
     },
     {
       "id": "sample_407",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_410",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -5520,6 +7919,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_420",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_423",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5528,12 +7935,41 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_425",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_426",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        8
+      ]
+    },
+    {
       "id": "sample_427",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_428",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        8
+      ]
     },
     {
       "id": "sample_429",
@@ -5576,6 +8012,14 @@
       ]
     },
     {
+      "id": "sample_435",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_436",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5589,6 +8033,24 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_439",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_440",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -5681,6 +8143,17 @@
       ]
     },
     {
+      "id": "sample_458",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        11
+      ]
+    },
+    {
       "id": "sample_459",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -5701,6 +8174,14 @@
         3,
         7
       ]
+    },
+    {
+      "id": "sample_461",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
     },
     {
       "id": "sample_463",
@@ -5751,6 +8232,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_474",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
       "id": "sample_475",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5796,6 +8287,14 @@
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_484",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -5870,11 +8369,30 @@
       ]
     },
     {
+      "id": "sample_496",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        9
+      ]
+    },
+    {
       "id": "sample_498",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_499",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -5884,6 +8402,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_504",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        9
+      ]
     },
     {
       "id": "sample_506",
@@ -5937,6 +8465,14 @@
       ]
     },
     {
+      "id": "sample_516",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_518",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -5988,6 +8524,17 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_532",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
+    },
+    {
       "id": "sample_534",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6033,6 +8580,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_541",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_542",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6049,7 +8604,33 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_547",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
       "id": "sample_548",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_550",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_556",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6198,6 +8779,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_579",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
       "id": "sample_580",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6214,6 +8805,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_582",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_583",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-330",
@@ -6221,6 +8820,35 @@
       "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
       "predicted_lines": [
         12
+      ]
+    },
+    {
+      "id": "sample_585",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        4
+      ]
+    },
+    {
+      "id": "sample_587",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_588",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        7
       ]
     },
     {
@@ -6240,6 +8868,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_593",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        6
+      ]
+    },
+    {
       "id": "sample_595",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6257,6 +8895,32 @@
         2,
         15
       ]
+    },
+    {
+      "id": "sample_597",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-295",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B323 By default, Python will create a secure, verified ssl context for use in such classes as HTTPSConnection. However, it still allows using an insecure context via the _create_unverified_context that  reverts to the previous behavior that does not validate certificates or perform hostname checks.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
+      "id": "sample_598",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_600",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_601",
@@ -6299,6 +8963,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_606",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        11
+      ]
     },
     {
       "id": "sample_607",
@@ -6360,6 +9034,14 @@
       ]
     },
     {
+      "id": "sample_619",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_621",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6376,12 +9058,30 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_624",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_627",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_628",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        9
+      ]
     },
     {
       "id": "sample_629",
@@ -6393,6 +9093,14 @@
         3,
         8
       ]
+    },
+    {
+      "id": "sample_630",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_631",
@@ -6414,12 +9122,51 @@
       ]
     },
     {
+      "id": "sample_636",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_638",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        10
+      ]
+    },
+    {
       "id": "sample_641",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_643",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_646",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        8
+      ]
     },
     {
       "id": "sample_647",
@@ -6447,6 +9194,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_650",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (dir_path).",
+      "predicted_lines": [
+        12
+      ]
     },
     {
       "id": "sample_651",
@@ -6487,6 +9244,26 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_655",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_656",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-732",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (path).",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_657",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-502",
@@ -6523,6 +9300,17 @@
       ]
     },
     {
+      "id": "sample_664",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        6
+      ]
+    },
+    {
       "id": "sample_665",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -6542,12 +9330,32 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_668",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_669",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_671",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-330",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "predicted_lines": [
+        11
+      ]
     },
     {
       "id": "sample_675",
@@ -6574,6 +9382,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_684",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_687",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6592,14 +9408,6 @@
       ]
     },
     {
-      "id": "sample_692",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
-      "predicted_lines": []
-    },
-    {
       "id": "sample_694",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6614,6 +9422,16 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_696",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        14
+      ]
     },
     {
       "id": "sample_697",
@@ -6696,6 +9514,22 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_714",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_715",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_716",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-89",
@@ -6706,14 +9540,6 @@
       ]
     },
     {
-      "id": "sample_717",
-      "predicted_label": "not_vulnerable",
-      "predicted_cwe": null,
-      "confidence": 0.6,
-      "reasoning": "Bandit reported no findings in the benchmark's categories",
-      "predicted_lines": []
-    },
-    {
       "id": "sample_718",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -6721,6 +9547,16 @@
       "reasoning": "Bandit: B102 Use of exec detected.",
       "predicted_lines": [
         11
+      ]
+    },
+    {
+      "id": "sample_719",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        10
       ]
     },
     {
@@ -6749,6 +9585,46 @@
         11,
         12
       ]
+    },
+    {
+      "id": "sample_725",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_726",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_727",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_729",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_731",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
     },
     {
       "id": "sample_732",
@@ -6795,7 +9671,33 @@
       ]
     },
     {
+      "id": "sample_737",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_738",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_739",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_740",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -6819,6 +9721,16 @@
       "predicted_lines": [
         2,
         14
+      ]
+    },
+    {
+      "id": "sample_746",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        9
       ]
     },
     {
@@ -6861,6 +9773,24 @@
       ]
     },
     {
+      "id": "sample_754",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_756",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_757",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6869,11 +9799,29 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_759",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        12
+      ]
+    },
+    {
       "id": "sample_760",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_762",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
       "predicted_lines": []
     },
     {
@@ -6933,6 +9881,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_781",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_782",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -6975,6 +9931,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_787",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_789",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -7003,6 +9967,27 @@
       ]
     },
     {
+      "id": "sample_793",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "sample_796",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_797",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-327",
@@ -7013,7 +9998,23 @@
       ]
     },
     {
+      "id": "sample_798",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_802",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_803",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -7037,6 +10038,24 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_807",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_808",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B306 Use of insecure and deprecated function (mktemp).",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_810",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-89",
@@ -7053,6 +10072,17 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_812",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        3,
+        8
+      ]
     },
     {
       "id": "sample_815",
@@ -7114,6 +10144,26 @@
       "reasoning": "Bandit: B102 Use of exec detected.",
       "predicted_lines": [
         6
+      ]
+    },
+    {
+      "id": "sample_825",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_826",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        8
       ]
     },
     {
@@ -7218,7 +10268,64 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_845",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        13
+      ]
+    },
+    {
+      "id": "sample_846",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        14
+      ]
+    },
+    {
+      "id": "sample_848",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
       "id": "sample_849",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_850",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        5
+      ]
+    },
+    {
+      "id": "sample_851",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_852",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
@@ -7260,6 +10367,17 @@
       "predicted_lines": [
         2,
         8
+      ]
+    },
+    {
+      "id": "sample_865",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        2,
+        10
       ]
     },
     {
@@ -7314,6 +10432,42 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_882",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_883",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        11
+      ]
+    },
+    {
+      "id": "sample_886",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
+      "id": "sample_887",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (2 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_888",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7329,16 +10483,6 @@
       "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (task_path).",
       "predicted_lines": [
         13
-      ]
-    },
-    {
-      "id": "sample_890",
-      "predicted_label": "vulnerable",
-      "predicted_cwe": "CWE-732",
-      "confidence": 0.9,
-      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (log_name).",
-      "predicted_lines": [
-        12
       ]
     },
     {
@@ -7366,12 +10510,30 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_897",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_899",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_901",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-377",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B108 Probable insecure usage of temp file/directory.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_902",
@@ -7422,6 +10584,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_914",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_917",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7444,6 +10614,17 @@
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_922",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        14
+      ]
     },
     {
       "id": "sample_924",
@@ -7517,6 +10698,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_936",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_937",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7553,6 +10742,17 @@
       ]
     },
     {
+      "id": "sample_942",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-502",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B403 Consider possible security implications associated with pickle module.; B301 Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "predicted_lines": [
+        2,
+        10
+      ]
+    },
+    {
       "id": "sample_943",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7577,12 +10777,53 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_948",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B404 Consider possible security implications associated with the subprocess module.; B602 subprocess call with shell=True identified, security issue.",
+      "predicted_lines": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "sample_951",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.6,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        9
+      ]
+    },
+    {
       "id": "sample_954",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
       "confidence": 0.6,
       "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
       "predicted_lines": []
+    },
+    {
+      "id": "sample_955",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-327",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B324 Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "predicted_lines": [
+        7
+      ]
+    },
+    {
+      "id": "sample_956",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
     },
     {
       "id": "sample_957",
@@ -7623,6 +10864,14 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_962",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_963",
       "predicted_label": "vulnerable",
       "predicted_cwe": "CWE-78",
@@ -7642,6 +10891,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_965",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-89",
+      "confidence": 0.35,
+      "reasoning": "Bandit: B608 Possible SQL injection vector through string-based query construction.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_966",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7658,11 +10917,11 @@
       "predicted_lines": []
     },
     {
-      "id": "sample_972",
+      "id": "sample_971",
       "predicted_label": "vulnerable",
-      "predicted_cwe": "CWE-330",
+      "predicted_cwe": "CWE-732",
       "confidence": 0.9,
-      "reasoning": "Bandit: B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (filename).",
       "predicted_lines": [
         13
       ]
@@ -7718,6 +10977,16 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_986",
+      "predicted_label": "vulnerable",
+      "predicted_cwe": "CWE-78",
+      "confidence": 0.9,
+      "reasoning": "Bandit: B307 Use of possibly insecure function - consider using safer ast.literal_eval.",
+      "predicted_lines": [
+        10
+      ]
+    },
+    {
       "id": "sample_987",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7766,6 +11035,22 @@
       "predicted_lines": []
     },
     {
+      "id": "sample_994",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
+      "id": "sample_996",
+      "predicted_label": "not_vulnerable",
+      "predicted_cwe": null,
+      "confidence": 0.6,
+      "reasoning": "Bandit reported no findings in the benchmark's categories",
+      "predicted_lines": []
+    },
+    {
       "id": "sample_998",
       "predicted_label": "not_vulnerable",
       "predicted_cwe": null,
@@ -7774,5 +11059,5 @@
       "predicted_lines": []
     }
   ],
-  "runtime_seconds": 4.56
+  "runtime_seconds": 22.76
 }
