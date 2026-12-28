@@ -177,6 +177,20 @@ class Run:
         """Human-readable form of the comparison report."""
         return self.evaluation_dir / "comparison_report.txt"
 
+    # The balanced subset is scored into files of its own so that neither view
+    # overwrites the other, and so that the cross-run comparison page -- which
+    # reads comparison_report.json by name -- never mixes a subset of one run
+    # with the full set of another.
+    @property
+    def balanced_evaluation_report_file(self) -> Path:
+        """Evaluation of the balanced subset, kept apart from the full one."""
+        return self.evaluation_dir / "evaluation_report.balanced.json"
+
+    @property
+    def balanced_comparison_text_file(self) -> Path:
+        """Human-readable form of the balanced subset's evaluation."""
+        return self.evaluation_dir / "comparison_report.balanced.txt"
+
     # --- metadata ----------------------------------------------------------
 
     def metadata(self) -> dict:
@@ -209,14 +223,32 @@ class Run:
         return kept
 
     def read_verified_manifest(self) -> list[dict]:
-        """What the detectors are scored on, in order of authority."""
-        if self.balanced_manifest_file.exists():
-            return read_json(self.balanced_manifest_file)
+        """Every sample this run keeps, in order of authority.
+
+        The balanced manifest is deliberately NOT consulted here. Balancing
+        drops samples that are perfectly good but surplus for one particular
+        measurement, so letting it answer this question would turn a one-off
+        view into the run's permanent state: the next detection pass would
+        see only the subset, a second balance would balance an already
+        balanced set, and two runs balanced to different sizes would stop
+        being comparable. A manual review is the opposite case -- a sample
+        dropped there was judged unfit -- so the selection does answer here.
+        Ask for the balanced subset by name, with read_balanced_manifest.
+        """
         if self.selected_manifest_file.exists():
             return read_json(self.selected_manifest_file)
         if self.verified_manifest_file.exists():
             return read_json(self.verified_manifest_file)
         return self.read_generation_manifest()
+
+    def read_balanced_manifest(self) -> list[dict] | None:
+        """The balanced subset, or None when this run was never balanced.
+
+        A view over read_verified_manifest's set, never a replacement for it.
+        """
+        if not self.balanced_manifest_file.exists():
+            return None
+        return read_json(self.balanced_manifest_file)
 
     def read_sample_code(self, entry: dict) -> str:
         """Read one sample's Python source."""

@@ -1,4 +1,4 @@
-"""Central configuration for An LLM-Based Benchmark Generation and Evaluation Framework.
+"""Central configuration for COVEN.
 
 Holds the axes of the experiment -- which CWE categories, contexts and
 difficulty levels exist, how many samples to produce, which models play which

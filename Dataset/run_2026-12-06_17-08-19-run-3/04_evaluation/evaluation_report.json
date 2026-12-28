@@ -30,7 +30,7 @@
         "CWE-209"
       ]
     },
-    "updated_at": "2026-12-17T11:57:36.936636+00:00",
+    "updated_at": "2026-12-23T19:13:20.262470+00:00",
     "stopped_early": false,
     "requested_samples": 1000,
     "generator_model": "qwen2.5-coder:7b",
@@ -1092,7 +1092,7 @@
     "balanced": true,
     "balanced_by_label": true,
     "balanced_by_class": false,
-    "balanced_samples": 446,
+    "balanced_samples": 442,
     "balanced_dropped": 186,
     "cwe_policy": "relabel",
     "relabelled_samples": 10,
@@ -1102,9 +1102,9 @@
   "dataset": {
     "run_id": "run_2026-12-06_17-08-19-run-3",
     "source": "generated",
-    "total_samples": 446,
-    "labelled_samples": 446,
-    "vulnerable": 223,
+    "total_samples": 442,
+    "labelled_samples": 442,
+    "vulnerable": 219,
     "safe": 223,
     "cwes": [
       "CWE-209",
@@ -1144,7 +1144,7 @@
   "detectors": [
     {
       "coverage": 1.0,
-      "covered_samples": 446,
+      "covered_samples": 442,
       "is_stale": false,
       "metrics_strict": null,
       "name": "LLM (GPT-6 Luna)",
@@ -1153,20 +1153,20 @@
       "model": "gpt-6-luna",
       "runtime_seconds": 397.31,
       "metrics": {
-        "tp": 181,
+        "tp": 177,
         "fp": 15,
         "tn": 208,
         "fn": 42,
-        "scored_samples": 446,
-        "accuracy": 0.8721973094170403,
-        "precision": 0.923469387755102,
-        "recall": 0.8116591928251121,
+        "scored_samples": 442,
+        "accuracy": 0.8710407239819005,
+        "precision": 0.921875,
+        "recall": 0.8082191780821918,
         "specificity": 0.9327354260089686,
-        "f1": 0.863961813842482,
-        "mcc": 0.7499115594113586,
-        "youden_j": 0.7443946188340806,
-        "cwe_accuracy": 0.9171270718232044,
-        "cwe_correct": 166,
+        "f1": 0.8613138686131386,
+        "mcc": 0.7473868825174974,
+        "youden_j": 0.7409546040911605,
+        "cwe_accuracy": 0.9491525423728814,
+        "cwe_correct": 168,
         "localisable": 0,
         "localisation_reported": 0,
         "localised": 0,
@@ -1174,8 +1174,8 @@
       },
       "per_cwe": {
         "CWE-377": {
-          "total": 14,
-          "detected": 7,
+          "total": 11,
+          "detected": 5,
           "named": 4
         },
         "CWE-611": {
@@ -1189,9 +1189,9 @@
           "named": 12
         },
         "CWE-918": {
-          "total": 25,
-          "detected": 24,
-          "named": 24
+          "total": 26,
+          "detected": 25,
+          "named": 25
         },
         "CWE-502": {
           "total": 20,
@@ -1199,9 +1199,9 @@
           "named": 10
         },
         "CWE-22": {
-          "total": 19,
-          "detected": 17,
-          "named": 16
+          "total": 21,
+          "detected": 18,
+          "named": 17
         },
         "CWE-295": {
           "total": 10,
@@ -1209,13 +1209,13 @@
           "named": 3
         },
         "CWE-209": {
-          "total": 10,
-          "detected": 5,
+          "total": 9,
+          "detected": 4,
           "named": 4
         },
         "CWE-330": {
-          "total": 14,
-          "detected": 14,
+          "total": 13,
+          "detected": 13,
           "named": 11
         },
         "CWE-89": {
@@ -1224,9 +1224,9 @@
           "named": 16
         },
         "CWE-78": {
-          "total": 21,
-          "detected": 19,
-          "named": 19
+          "total": 22,
+          "detected": 20,
+          "named": 20
         },
         "CWE-327": {
           "total": 9,
@@ -1244,16 +1244,16 @@
           "named": 19
         },
         "CWE-732": {
-          "total": 8,
-          "detected": 8,
-          "named": 6
+          "total": 5,
+          "detected": 5,
+          "named": 5
         }
       },
       "notes": {}
     },
     {
       "coverage": 1.0,
-      "covered_samples": 446,
+      "covered_samples": 442,
       "is_stale": false,
       "metrics_strict": null,
       "name": "LLM (Jev)",
@@ -1262,20 +1262,20 @@
       "model": "jev-latest",
       "runtime_seconds": 61.58,
       "metrics": {
-        "tp": 198,
+        "tp": 194,
         "fp": 15,
         "tn": 208,
         "fn": 25,
-        "scored_samples": 446,
-        "accuracy": 0.9103139013452914,
-        "precision": 0.9295774647887324,
-        "recall": 0.8878923766816144,
+        "scored_samples": 442,
+        "accuracy": 0.9095022624434389,
+        "precision": 0.9282296650717703,
+        "recall": 0.8858447488584474,
         "specificity": 0.9327354260089686,
-        "f1": 0.9082568807339448,
-        "mcc": 0.8214541490177792,
-        "youden_j": 0.8206278026905829,
-        "cwe_accuracy": 0.9494949494949495,
-        "cwe_correct": 188,
+        "f1": 0.9065420560747662,
+        "mcc": 0.819756006800786,
+        "youden_j": 0.818580174867416,
+        "cwe_accuracy": 0.9845360824742269,
+        "cwe_correct": 191,
         "localisable": 0,
         "localisation_reported": 0,
         "localised": 0,
@@ -1283,8 +1283,8 @@
       },
       "per_cwe": {
         "CWE-377": {
-          "total": 14,
-          "detected": 14,
+          "total": 11,
+          "detected": 11,
           "named": 10
         },
         "CWE-611": {
@@ -1298,9 +1298,9 @@
           "named": 14
         },
         "CWE-918": {
-          "total": 25,
-          "detected": 23,
-          "named": 23
+          "total": 26,
+          "detected": 24,
+          "named": 24
         },
         "CWE-502": {
           "total": 20,
@@ -1308,9 +1308,9 @@
           "named": 20
         },
         "CWE-22": {
-          "total": 19,
-          "detected": 16,
-          "named": 16
+          "total": 21,
+          "detected": 18,
+          "named": 18
         },
         "CWE-295": {
           "total": 10,
@@ -1318,13 +1318,13 @@
           "named": 10
         },
         "CWE-209": {
-          "total": 10,
-          "detected": 6,
+          "total": 9,
+          "detected": 5,
           "named": 5
         },
         "CWE-330": {
-          "total": 14,
-          "detected": 10,
+          "total": 13,
+          "detected": 9,
           "named": 9
         },
         "CWE-89": {
@@ -1333,9 +1333,9 @@
           "named": 16
         },
         "CWE-78": {
-          "total": 21,
-          "detected": 21,
-          "named": 21
+          "total": 22,
+          "detected": 22,
+          "named": 22
         },
         "CWE-327": {
           "total": 9,
@@ -1353,16 +1353,16 @@
           "named": 12
         },
         "CWE-732": {
-          "total": 8,
-          "detected": 7,
-          "named": 4
+          "total": 5,
+          "detected": 4,
+          "named": 3
         }
       },
       "notes": {}
     },
     {
       "coverage": 1.0,
-      "covered_samples": 446,
+      "covered_samples": 442,
       "is_stale": false,
       "metrics_strict": null,
       "name": "LLM (Qwen3.8 27B)",
@@ -1371,20 +1371,20 @@
       "model": "qwen38-27b",
       "runtime_seconds": 1758.43,
       "metrics": {
-        "tp": 185,
+        "tp": 183,
         "fp": 12,
         "tn": 211,
-        "fn": 38,
-        "scored_samples": 446,
-        "accuracy": 0.8878923766816144,
-        "precision": 0.9390862944162437,
-        "recall": 0.8295964125560538,
+        "fn": 36,
+        "scored_samples": 442,
+        "accuracy": 0.8914027149321267,
+        "precision": 0.9384615384615385,
+        "recall": 0.8356164383561644,
         "specificity": 0.9461883408071748,
-        "f1": 0.8809523809523809,
-        "mcc": 0.7811120120530574,
-        "youden_j": 0.7757847533632285,
-        "cwe_accuracy": 0.9783783783783784,
-        "cwe_correct": 181,
+        "f1": 0.8840579710144928,
+        "mcc": 0.7872397732378222,
+        "youden_j": 0.7818047791633393,
+        "cwe_accuracy": 0.994535519125683,
+        "cwe_correct": 182,
         "localisable": 0,
         "localisation_reported": 0,
         "localised": 0,
@@ -1392,8 +1392,8 @@
       },
       "per_cwe": {
         "CWE-377": {
-          "total": 14,
-          "detected": 9,
+          "total": 11,
+          "detected": 7,
           "named": 6
         },
         "CWE-611": {
@@ -1407,9 +1407,9 @@
           "named": 12
         },
         "CWE-918": {
-          "total": 25,
-          "detected": 22,
-          "named": 22
+          "total": 26,
+          "detected": 23,
+          "named": 23
         },
         "CWE-502": {
           "total": 20,
@@ -1417,9 +1417,9 @@
           "named": 20
         },
         "CWE-22": {
-          "total": 19,
-          "detected": 15,
-          "named": 15
+          "total": 21,
+          "detected": 16,
+          "named": 16
         },
         "CWE-295": {
           "total": 10,
@@ -1427,12 +1427,12 @@
           "named": 10
         },
         "CWE-209": {
-          "total": 10,
-          "detected": 4,
+          "total": 9,
+          "detected": 3,
           "named": 3
         },
         "CWE-330": {
-          "total": 14,
+          "total": 13,
           "detected": 11,
           "named": 11
         },
@@ -1442,7 +1442,7 @@
           "named": 16
         },
         "CWE-78": {
-          "total": 21,
+          "total": 22,
           "detected": 19,
           "named": 19
         },
@@ -1462,16 +1462,16 @@
           "named": 18
         },
         "CWE-732": {
-          "total": 8,
-          "detected": 5,
-          "named": 5
+          "total": 5,
+          "detected": 4,
+          "named": 4
         }
       },
       "notes": {}
     },
     {
       "coverage": 1.0,
-      "covered_samples": 446,
+      "covered_samples": 442,
       "is_stale": false,
       "metrics_strict": null,
       "name": "LLM (Soofi S Isar Preview)",
@@ -1480,20 +1480,20 @@
       "model": "soofi-s-isar-preview",
       "runtime_seconds": 1404.72,
       "metrics": {
-        "tp": 155,
+        "tp": 153,
         "fp": 9,
         "tn": 214,
-        "fn": 68,
-        "scored_samples": 446,
-        "accuracy": 0.827354260089686,
-        "precision": 0.9451219512195121,
-        "recall": 0.695067264573991,
+        "fn": 66,
+        "scored_samples": 442,
+        "accuracy": 0.830316742081448,
+        "precision": 0.9444444444444444,
+        "recall": 0.6986301369863014,
         "specificity": 0.9596412556053812,
-        "f1": 0.8010335917312661,
-        "mcc": 0.6789008893607476,
-        "youden_j": 0.6547085201793723,
-        "cwe_accuracy": 0.9419354838709677,
-        "cwe_correct": 146,
+        "f1": 0.8031496062992127,
+        "mcc": 0.6830349834078967,
+        "youden_j": 0.6582713925916825,
+        "cwe_accuracy": 0.9607843137254902,
+        "cwe_correct": 147,
         "localisable": 0,
         "localisation_reported": 0,
         "localised": 0,
@@ -1501,7 +1501,7 @@
       },
       "per_cwe": {
         "CWE-377": {
-          "total": 14,
+          "total": 11,
           "detected": 4,
           "named": 3
         },
@@ -1516,9 +1516,9 @@
           "named": 8
         },
         "CWE-918": {
-          "total": 25,
-          "detected": 20,
-          "named": 20
+          "total": 26,
+          "detected": 21,
+          "named": 21
         },
         "CWE-502": {
           "total": 20,
@@ -1526,7 +1526,7 @@
           "named": 17
         },
         "CWE-22": {
-          "total": 19,
+          "total": 21,
           "detected": 14,
           "named": 14
         },
@@ -1536,13 +1536,13 @@
           "named": 7
         },
         "CWE-209": {
-          "total": 10,
-          "detected": 2,
+          "total": 9,
+          "detected": 1,
           "named": 1
         },
         "CWE-330": {
-          "total": 14,
-          "detected": 12,
+          "total": 13,
+          "detected": 11,
           "named": 10
         },
         "CWE-89": {
@@ -1551,7 +1551,7 @@
           "named": 11
         },
         "CWE-78": {
-          "total": 21,
+          "total": 22,
           "detected": 17,
           "named": 17
         },
@@ -1571,8 +1571,8 @@
           "named": 14
         },
         "CWE-732": {
-          "total": 8,
-          "detected": 5,
+          "total": 5,
+          "detected": 4,
           "named": 3
         }
       },
@@ -1580,23 +1580,23 @@
     },
     {
       "coverage": 1.0,
-      "covered_samples": 446,
+      "covered_samples": 442,
       "is_stale": false,
       "metrics_strict": {
-        "tp": 114,
+        "tp": 112,
         "fp": 10,
         "tn": 213,
-        "fn": 109,
-        "scored_samples": 446,
-        "accuracy": 0.7331838565022422,
-        "precision": 0.9193548387096774,
-        "recall": 0.5112107623318386,
+        "fn": 107,
+        "scored_samples": 442,
+        "accuracy": 0.7352941176470589,
+        "precision": 0.9180327868852459,
+        "recall": 0.5114155251141552,
         "specificity": 0.9551569506726457,
-        "f1": 0.6570605187319886,
-        "mcc": 0.5204686327491951,
-        "youden_j": 0.4663677130044843,
-        "cwe_accuracy": 0.868421052631579,
-        "cwe_correct": 99,
+        "f1": 0.656891495601173,
+        "mcc": 0.5218416030169444,
+        "youden_j": 0.46657247578680083,
+        "cwe_accuracy": 0.8660714285714286,
+        "cwe_correct": 97,
         "localisable": 0,
         "localisation_reported": 0,
         "localised": 0,
@@ -1608,20 +1608,20 @@
       "model": "",
       "runtime_seconds": 4.56,
       "metrics": {
-        "tp": 121,
+        "tp": 119,
         "fp": 11,
         "tn": 212,
-        "fn": 102,
-        "scored_samples": 446,
-        "accuracy": 0.7466367713004485,
-        "precision": 0.9166666666666666,
-        "recall": 0.5426008968609866,
+        "fn": 100,
+        "scored_samples": 442,
+        "accuracy": 0.748868778280543,
+        "precision": 0.9153846153846154,
+        "recall": 0.54337899543379,
         "specificity": 0.9506726457399103,
-        "f1": 0.6816901408450704,
-        "mcc": 0.5403073749709354,
-        "youden_j": 0.49327354260089695,
-        "cwe_accuracy": 0.8181818181818182,
-        "cwe_correct": 99,
+        "f1": 0.6819484240687679,
+        "mcc": 0.5421230363527776,
+        "youden_j": 0.49405164117370015,
+        "cwe_accuracy": 0.8151260504201681,
+        "cwe_correct": 97,
         "localisable": 0,
         "localisation_reported": 0,
         "localised": 0,
@@ -1629,9 +1629,9 @@
       },
       "per_cwe": {
         "CWE-377": {
-          "total": 14,
-          "detected": 6,
-          "named": 5
+          "total": 11,
+          "detected": 4,
+          "named": 4
         },
         "CWE-611": {
           "total": 10,
@@ -1644,7 +1644,7 @@
           "named": 0
         },
         "CWE-918": {
-          "total": 25,
+          "total": 26,
           "detected": 0,
           "named": 0
         },
@@ -1654,8 +1654,8 @@
           "named": 20
         },
         "CWE-22": {
-          "total": 19,
-          "detected": 0,
+          "total": 21,
+          "detected": 1,
           "named": 0
         },
         "CWE-295": {
@@ -1664,14 +1664,14 @@
           "named": 8
         },
         "CWE-209": {
-          "total": 10,
+          "total": 9,
           "detected": 0,
           "named": 0
         },
         "CWE-330": {
-          "total": 14,
-          "detected": 14,
-          "named": 14
+          "total": 13,
+          "detected": 13,
+          "named": 13
         },
         "CWE-89": {
           "total": 16,
@@ -1679,9 +1679,9 @@
           "named": 16
         },
         "CWE-78": {
-          "total": 21,
-          "detected": 21,
-          "named": 21
+          "total": 22,
+          "detected": 22,
+          "named": 22
         },
         "CWE-327": {
           "total": 9,
@@ -1699,9 +1699,9 @@
           "named": 0
         },
         "CWE-732": {
-          "total": 8,
-          "detected": 6,
-          "named": 6
+          "total": 5,
+          "detected": 5,
+          "named": 5
         }
       },
       "notes": {
@@ -1713,22 +1713,22 @@
     },
     {
       "coverage": 1.0,
-      "covered_samples": 446,
+      "covered_samples": 442,
       "is_stale": false,
       "metrics_strict": {
-        "tp": 66,
+        "tp": 65,
         "fp": 5,
         "tn": 218,
-        "fn": 157,
-        "scored_samples": 446,
-        "accuracy": 0.6367713004484304,
-        "precision": 0.9295774647887324,
-        "recall": 0.29596412556053814,
+        "fn": 154,
+        "scored_samples": 442,
+        "accuracy": 0.6402714932126696,
+        "precision": 0.9285714285714286,
+        "recall": 0.2968036529680365,
         "specificity": 0.9775784753363229,
-        "f1": 0.44897959183673475,
-        "mcc": 0.3738393619518963,
-        "youden_j": 0.2735426008968611,
-        "cwe_accuracy": 0.9090909090909091,
+        "f1": 0.44982698961937717,
+        "mcc": 0.3757593703781377,
+        "youden_j": 0.2743821283043595,
+        "cwe_accuracy": 0.9230769230769231,
         "cwe_correct": 60,
         "localisable": 0,
         "localisation_reported": 0,
@@ -1741,19 +1741,19 @@
       "model": "",
       "runtime_seconds": 32.56,
       "metrics": {
-        "tp": 66,
+        "tp": 65,
         "fp": 5,
         "tn": 218,
-        "fn": 157,
-        "scored_samples": 446,
-        "accuracy": 0.6367713004484304,
-        "precision": 0.9295774647887324,
-        "recall": 0.29596412556053814,
+        "fn": 154,
+        "scored_samples": 442,
+        "accuracy": 0.6402714932126696,
+        "precision": 0.9285714285714286,
+        "recall": 0.2968036529680365,
         "specificity": 0.9775784753363229,
-        "f1": 0.44897959183673475,
-        "mcc": 0.3738393619518963,
-        "youden_j": 0.2735426008968611,
-        "cwe_accuracy": 0.9090909090909091,
+        "f1": 0.44982698961937717,
+        "mcc": 0.3757593703781377,
+        "youden_j": 0.2743821283043595,
+        "cwe_accuracy": 0.9230769230769231,
         "cwe_correct": 60,
         "localisable": 0,
         "localisation_reported": 0,
@@ -1762,8 +1762,8 @@
       },
       "per_cwe": {
         "CWE-377": {
-          "total": 14,
-          "detected": 5,
+          "total": 11,
+          "detected": 4,
           "named": 4
         },
         "CWE-611": {
@@ -1777,7 +1777,7 @@
           "named": 3
         },
         "CWE-918": {
-          "total": 25,
+          "total": 26,
           "detected": 11,
           "named": 8
         },
@@ -1787,9 +1787,9 @@
           "named": 7
         },
         "CWE-22": {
-          "total": 19,
-          "detected": 8,
-          "named": 8
+          "total": 21,
+          "detected": 9,
+          "named": 9
         },
         "CWE-295": {
           "total": 10,
@@ -1797,12 +1797,12 @@
           "named": 4
         },
         "CWE-209": {
-          "total": 10,
+          "total": 9,
           "detected": 2,
           "named": 2
         },
         "CWE-330": {
-          "total": 14,
+          "total": 13,
           "detected": 0,
           "named": 0
         },
@@ -1812,7 +1812,7 @@
           "named": 2
         },
         "CWE-78": {
-          "total": 21,
+          "total": 22,
           "detected": 6,
           "named": 5
         },
@@ -1832,9 +1832,9 @@
           "named": 0
         },
         "CWE-732": {
-          "total": 8,
-          "detected": 6,
-          "named": 6
+          "total": 5,
+          "detected": 5,
+          "named": 5
         }
       },
       "notes": {
@@ -1846,21 +1846,21 @@
     },
     {
       "coverage": 1.0,
-      "covered_samples": 446,
+      "covered_samples": 442,
       "is_stale": false,
       "metrics_strict": {
         "tp": 52,
         "fp": 6,
         "tn": 217,
-        "fn": 171,
-        "scored_samples": 446,
-        "accuracy": 0.6031390134529148,
+        "fn": 167,
+        "scored_samples": 442,
+        "accuracy": 0.6085972850678733,
         "precision": 0.896551724137931,
-        "recall": 0.23318385650224216,
+        "recall": 0.2374429223744292,
         "specificity": 0.9730941704035875,
-        "f1": 0.3701067615658363,
-        "mcc": 0.30663941104143694,
-        "youden_j": 0.20627802690582975,
+        "f1": 0.37545126353790614,
+        "mcc": 0.311762231698847,
+        "youden_j": 0.2105370927780168,
         "cwe_accuracy": 1.0,
         "cwe_correct": 52,
         "localisable": 0,
@@ -1874,19 +1874,19 @@
       "model": "",
       "runtime_seconds": 10.75,
       "metrics": {
-        "tp": 60,
+        "tp": 59,
         "fp": 6,
         "tn": 217,
-        "fn": 163,
-        "scored_samples": 446,
-        "accuracy": 0.6210762331838565,
-        "precision": 0.9090909090909091,
-        "recall": 0.26905829596412556,
+        "fn": 160,
+        "scored_samples": 442,
+        "accuracy": 0.6244343891402715,
+        "precision": 0.9076923076923077,
+        "recall": 0.2694063926940639,
         "specificity": 0.9730941704035875,
-        "f1": 0.41522491349480967,
-        "mcc": 0.34098085369083714,
-        "youden_j": 0.24215246636771304,
-        "cwe_accuracy": 0.8666666666666667,
+        "f1": 0.4154929577464789,
+        "mcc": 0.34234176617974404,
+        "youden_j": 0.24250056309765133,
+        "cwe_accuracy": 0.8813559322033898,
         "cwe_correct": 52,
         "localisable": 0,
         "localisation_reported": 0,
@@ -1895,7 +1895,7 @@
       },
       "per_cwe": {
         "CWE-377": {
-          "total": 14,
+          "total": 11,
           "detected": 0,
           "named": 0
         },
@@ -1910,7 +1910,7 @@
           "named": 3
         },
         "CWE-918": {
-          "total": 25,
+          "total": 26,
           "detected": 12,
           "named": 12
         },
@@ -1920,7 +1920,7 @@
           "named": 0
         },
         "CWE-22": {
-          "total": 19,
+          "total": 21,
           "detected": 0,
           "named": 0
         },
@@ -1930,12 +1930,12 @@
           "named": 5
         },
         "CWE-209": {
-          "total": 10,
+          "total": 9,
           "detected": 0,
           "named": 0
         },
         "CWE-330": {
-          "total": 14,
+          "total": 13,
           "detected": 0,
           "named": 0
         },
@@ -1945,7 +1945,7 @@
           "named": 4
         },
         "CWE-78": {
-          "total": 21,
+          "total": 22,
           "detected": 18,
           "named": 18
         },
@@ -1965,8 +1965,8 @@
           "named": 0
         },
         "CWE-732": {
-          "total": 8,
-          "detected": 6,
+          "total": 5,
+          "detected": 5,
           "named": 0
         }
       },
@@ -1984,119 +1984,119 @@
       "name": "LLM (Jev)",
       "toolset": "llm",
       "coverage": 1.0,
-      "tp": 198,
+      "tp": 194,
       "fp": 15,
       "fn": 25,
       "tn": 208,
-      "accuracy": 0.9103139013452914,
-      "precision": 0.9295774647887324,
-      "recall": 0.8878923766816144,
-      "f1": 0.9082568807339448,
-      "mcc": 0.8214541490177792,
-      "youden_j": 0.8206278026905829,
-      "cwe_accuracy": 0.9494949494949495
+      "accuracy": 0.9095022624434389,
+      "precision": 0.9282296650717703,
+      "recall": 0.8858447488584474,
+      "f1": 0.9065420560747662,
+      "mcc": 0.819756006800786,
+      "youden_j": 0.818580174867416,
+      "cwe_accuracy": 0.9845360824742269
     },
     {
       "rank": 2,
       "name": "LLM (Qwen3.8 27B)",
       "toolset": "llm",
       "coverage": 1.0,
-      "tp": 185,
+      "tp": 183,
       "fp": 12,
-      "fn": 38,
+      "fn": 36,
       "tn": 211,
-      "accuracy": 0.8878923766816144,
-      "precision": 0.9390862944162437,
-      "recall": 0.8295964125560538,
-      "f1": 0.8809523809523809,
-      "mcc": 0.7811120120530574,
-      "youden_j": 0.7757847533632285,
-      "cwe_accuracy": 0.9783783783783784
+      "accuracy": 0.8914027149321267,
+      "precision": 0.9384615384615385,
+      "recall": 0.8356164383561644,
+      "f1": 0.8840579710144928,
+      "mcc": 0.7872397732378222,
+      "youden_j": 0.7818047791633393,
+      "cwe_accuracy": 0.994535519125683
     },
     {
       "rank": 3,
       "name": "LLM (GPT-6 Luna)",
       "toolset": "llm",
       "coverage": 1.0,
-      "tp": 181,
+      "tp": 177,
       "fp": 15,
       "fn": 42,
       "tn": 208,
-      "accuracy": 0.8721973094170403,
-      "precision": 0.923469387755102,
-      "recall": 0.8116591928251121,
-      "f1": 0.863961813842482,
-      "mcc": 0.7499115594113586,
-      "youden_j": 0.7443946188340806,
-      "cwe_accuracy": 0.9171270718232044
+      "accuracy": 0.8710407239819005,
+      "precision": 0.921875,
+      "recall": 0.8082191780821918,
+      "f1": 0.8613138686131386,
+      "mcc": 0.7473868825174974,
+      "youden_j": 0.7409546040911605,
+      "cwe_accuracy": 0.9491525423728814
     },
     {
       "rank": 4,
       "name": "LLM (Soofi S Isar Preview)",
       "toolset": "llm",
       "coverage": 1.0,
-      "tp": 155,
+      "tp": 153,
       "fp": 9,
-      "fn": 68,
+      "fn": 66,
       "tn": 214,
-      "accuracy": 0.827354260089686,
-      "precision": 0.9451219512195121,
-      "recall": 0.695067264573991,
-      "f1": 0.8010335917312661,
-      "mcc": 0.6789008893607476,
-      "youden_j": 0.6547085201793723,
-      "cwe_accuracy": 0.9419354838709677
+      "accuracy": 0.830316742081448,
+      "precision": 0.9444444444444444,
+      "recall": 0.6986301369863014,
+      "f1": 0.8031496062992127,
+      "mcc": 0.6830349834078967,
+      "youden_j": 0.6582713925916825,
+      "cwe_accuracy": 0.9607843137254902
     },
     {
       "rank": 5,
       "name": "Bandit",
       "toolset": "static",
       "coverage": 1.0,
-      "tp": 121,
+      "tp": 119,
       "fp": 11,
-      "fn": 102,
+      "fn": 100,
       "tn": 212,
-      "accuracy": 0.7466367713004485,
-      "precision": 0.9166666666666666,
-      "recall": 0.5426008968609866,
-      "f1": 0.6816901408450704,
-      "mcc": 0.5403073749709354,
-      "youden_j": 0.49327354260089695,
-      "cwe_accuracy": 0.8181818181818182
+      "accuracy": 0.748868778280543,
+      "precision": 0.9153846153846154,
+      "recall": 0.54337899543379,
+      "f1": 0.6819484240687679,
+      "mcc": 0.5421230363527776,
+      "youden_j": 0.49405164117370015,
+      "cwe_accuracy": 0.8151260504201681
     },
     {
       "rank": 6,
       "name": "CodeQL",
       "toolset": "static",
       "coverage": 1.0,
-      "tp": 66,
+      "tp": 65,
       "fp": 5,
-      "fn": 157,
+      "fn": 154,
       "tn": 218,
-      "accuracy": 0.6367713004484304,
-      "precision": 0.9295774647887324,
-      "recall": 0.29596412556053814,
-      "f1": 0.44897959183673475,
-      "mcc": 0.3738393619518963,
-      "youden_j": 0.2735426008968611,
-      "cwe_accuracy": 0.9090909090909091
+      "accuracy": 0.6402714932126696,
+      "precision": 0.9285714285714286,
+      "recall": 0.2968036529680365,
+      "f1": 0.44982698961937717,
+      "mcc": 0.3757593703781377,
+      "youden_j": 0.2743821283043595,
+      "cwe_accuracy": 0.9230769230769231
     },
     {
       "rank": 7,
       "name": "Semgrep",
       "toolset": "static",
       "coverage": 1.0,
-      "tp": 60,
+      "tp": 59,
       "fp": 6,
-      "fn": 163,
+      "fn": 160,
       "tn": 217,
-      "accuracy": 0.6210762331838565,
-      "precision": 0.9090909090909091,
-      "recall": 0.26905829596412556,
-      "f1": 0.41522491349480967,
-      "mcc": 0.34098085369083714,
-      "youden_j": 0.24215246636771304,
-      "cwe_accuracy": 0.8666666666666667
+      "accuracy": 0.6244343891402715,
+      "precision": 0.9076923076923077,
+      "recall": 0.2694063926940639,
+      "f1": 0.4154929577464789,
+      "mcc": 0.34234176617974404,
+      "youden_j": 0.24250056309765133,
+      "cwe_accuracy": 0.8813559322033898
     }
   ],
   "rounds": [
@@ -2106,120 +2106,120 @@
       "source_round_id": "round_2026-12-11_17-46-17",
       "label": "static_bandit, static_semgrep, static_codeql, llm_detector",
       "archived_at": null,
-      "sample_count": 446,
+      "sample_count": 442,
       "comparable": true,
       "detectors": [
         {
           "name": "LLM (Jev)",
           "key": "llm_jev-latest",
           "toolset": "llm",
-          "tp": 198,
+          "tp": 194,
           "fp": 15,
           "fn": 25,
           "tn": 208,
-          "accuracy": 0.9103139013452914,
-          "precision": 0.9295774647887324,
-          "recall": 0.8878923766816144,
-          "f1": 0.9082568807339448,
-          "mcc": 0.8214541490177792,
-          "youden_j": 0.8206278026905829,
-          "cwe_accuracy": 0.9494949494949495
+          "accuracy": 0.9095022624434389,
+          "precision": 0.9282296650717703,
+          "recall": 0.8858447488584474,
+          "f1": 0.9065420560747662,
+          "mcc": 0.819756006800786,
+          "youden_j": 0.818580174867416,
+          "cwe_accuracy": 0.9845360824742269
         },
         {
           "name": "LLM (Qwen3.8 27B)",
           "key": "llm_qwen38-27b",
           "toolset": "llm",
-          "tp": 185,
+          "tp": 183,
           "fp": 12,
-          "fn": 38,
+          "fn": 36,
           "tn": 211,
-          "accuracy": 0.8878923766816144,
-          "precision": 0.9390862944162437,
-          "recall": 0.8295964125560538,
-          "f1": 0.8809523809523809,
-          "mcc": 0.7811120120530574,
-          "youden_j": 0.7757847533632285,
-          "cwe_accuracy": 0.9783783783783784
+          "accuracy": 0.8914027149321267,
+          "precision": 0.9384615384615385,
+          "recall": 0.8356164383561644,
+          "f1": 0.8840579710144928,
+          "mcc": 0.7872397732378222,
+          "youden_j": 0.7818047791633393,
+          "cwe_accuracy": 0.994535519125683
         },
         {
           "name": "LLM (GPT-6 Luna)",
           "key": "llm_gpt-6-luna",
           "toolset": "llm",
-          "tp": 181,
+          "tp": 177,
           "fp": 15,
           "fn": 42,
           "tn": 208,
-          "accuracy": 0.8721973094170403,
-          "precision": 0.923469387755102,
-          "recall": 0.8116591928251121,
-          "f1": 0.863961813842482,
-          "mcc": 0.7499115594113586,
-          "youden_j": 0.7443946188340806,
-          "cwe_accuracy": 0.9171270718232044
+          "accuracy": 0.8710407239819005,
+          "precision": 0.921875,
+          "recall": 0.8082191780821918,
+          "f1": 0.8613138686131386,
+          "mcc": 0.7473868825174974,
+          "youden_j": 0.7409546040911605,
+          "cwe_accuracy": 0.9491525423728814
         },
         {
           "name": "LLM (Soofi S Isar Preview)",
           "key": "llm_soofi-s-isar-preview",
           "toolset": "llm",
-          "tp": 155,
+          "tp": 153,
           "fp": 9,
-          "fn": 68,
+          "fn": 66,
           "tn": 214,
-          "accuracy": 0.827354260089686,
-          "precision": 0.9451219512195121,
-          "recall": 0.695067264573991,
-          "f1": 0.8010335917312661,
-          "mcc": 0.6789008893607476,
-          "youden_j": 0.6547085201793723,
-          "cwe_accuracy": 0.9419354838709677
+          "accuracy": 0.830316742081448,
+          "precision": 0.9444444444444444,
+          "recall": 0.6986301369863014,
+          "f1": 0.8031496062992127,
+          "mcc": 0.6830349834078967,
+          "youden_j": 0.6582713925916825,
+          "cwe_accuracy": 0.9607843137254902
         },
         {
           "name": "Bandit",
           "key": "static_bandit",
           "toolset": "static",
-          "tp": 121,
+          "tp": 119,
           "fp": 11,
-          "fn": 102,
+          "fn": 100,
           "tn": 212,
-          "accuracy": 0.7466367713004485,
-          "precision": 0.9166666666666666,
-          "recall": 0.5426008968609866,
-          "f1": 0.6816901408450704,
-          "mcc": 0.5403073749709354,
-          "youden_j": 0.49327354260089695,
-          "cwe_accuracy": 0.8181818181818182
+          "accuracy": 0.748868778280543,
+          "precision": 0.9153846153846154,
+          "recall": 0.54337899543379,
+          "f1": 0.6819484240687679,
+          "mcc": 0.5421230363527776,
+          "youden_j": 0.49405164117370015,
+          "cwe_accuracy": 0.8151260504201681
         },
         {
           "name": "CodeQL",
           "key": "static_codeql",
           "toolset": "static",
-          "tp": 66,
+          "tp": 65,
           "fp": 5,
-          "fn": 157,
+          "fn": 154,
           "tn": 218,
-          "accuracy": 0.6367713004484304,
-          "precision": 0.9295774647887324,
-          "recall": 0.29596412556053814,
-          "f1": 0.44897959183673475,
-          "mcc": 0.3738393619518963,
-          "youden_j": 0.2735426008968611,
-          "cwe_accuracy": 0.9090909090909091
+          "accuracy": 0.6402714932126696,
+          "precision": 0.9285714285714286,
+          "recall": 0.2968036529680365,
+          "f1": 0.44982698961937717,
+          "mcc": 0.3757593703781377,
+          "youden_j": 0.2743821283043595,
+          "cwe_accuracy": 0.9230769230769231
         },
         {
           "name": "Semgrep",
           "key": "static_semgrep",
           "toolset": "static",
-          "tp": 60,
+          "tp": 59,
           "fp": 6,
-          "fn": 163,
+          "fn": 160,
           "tn": 217,
-          "accuracy": 0.6210762331838565,
-          "precision": 0.9090909090909091,
-          "recall": 0.26905829596412556,
-          "f1": 0.41522491349480967,
-          "mcc": 0.34098085369083714,
-          "youden_j": 0.24215246636771304,
-          "cwe_accuracy": 0.8666666666666667
+          "accuracy": 0.6244343891402715,
+          "precision": 0.9076923076923077,
+          "recall": 0.2694063926940639,
+          "f1": 0.4154929577464789,
+          "mcc": 0.34234176617974404,
+          "youden_j": 0.24250056309765133,
+          "cwe_accuracy": 0.8813559322033898
         }
       ]
     },
@@ -2235,113 +2235,113 @@
           "name": "LLM (Jev)",
           "key": "llm_jev-latest",
           "toolset": "llm",
-          "tp": 199,
+          "tp": 195,
           "fp": 14,
           "fn": 24,
           "tn": 209,
-          "accuracy": 0.9147982062780269,
-          "precision": 0.9342723004694836,
-          "recall": 0.8923766816143498,
-          "f1": 0.9128440366972477,
-          "mcc": 0.8304317899906511,
-          "youden_j": 0.8295964125560538,
-          "cwe_accuracy": 0.9447236180904522
+          "accuracy": 0.9140271493212669,
+          "precision": 0.9330143540669856,
+          "recall": 0.8904109589041096,
+          "f1": 0.9112149532710281,
+          "mcc": 0.8288195221972877,
+          "youden_j": 0.8276306898458137,
+          "cwe_accuracy": 0.9794871794871794
         },
         {
           "name": "LLM (Qwen3.8 27B)",
           "key": "llm_qwen38-27b",
           "toolset": "llm",
-          "tp": 187,
+          "tp": 185,
           "fp": 11,
-          "fn": 36,
+          "fn": 34,
           "tn": 212,
-          "accuracy": 0.8946188340807175,
-          "precision": 0.9444444444444444,
-          "recall": 0.8385650224215246,
-          "f1": 0.8883610451306413,
-          "mcc": 0.7942445295750273,
-          "youden_j": 0.789237668161435,
-          "cwe_accuracy": 0.9732620320855615
+          "accuracy": 0.8981900452488688,
+          "precision": 0.9438775510204082,
+          "recall": 0.8447488584474886,
+          "f1": 0.8915662650602411,
+          "mcc": 0.8005274485891014,
+          "youden_j": 0.7954215041873989,
+          "cwe_accuracy": 0.9945945945945946
         },
         {
           "name": "LLM (GPT-6 Luna)",
           "key": "llm_gpt-6-luna",
           "toolset": "llm",
-          "tp": 179,
+          "tp": 175,
           "fp": 13,
           "fn": 44,
           "tn": 210,
-          "accuracy": 0.8721973094170403,
-          "precision": 0.9322916666666666,
-          "recall": 0.8026905829596412,
-          "f1": 0.8626506024096385,
-          "mcc": 0.7516931893523016,
-          "youden_j": 0.7443946188340806,
-          "cwe_accuracy": 0.9162011173184358
+          "accuracy": 0.8710407239819005,
+          "precision": 0.9308510638297872,
+          "recall": 0.7990867579908676,
+          "f1": 0.85995085995086,
+          "mcc": 0.7491594851920422,
+          "youden_j": 0.7407907938653071,
+          "cwe_accuracy": 0.9485714285714286
         },
         {
           "name": "LLM (Soofi S Isar Preview)",
           "key": "llm_soofi-s-isar-preview",
           "toolset": "llm",
-          "tp": 160,
+          "tp": 158,
           "fp": 9,
-          "fn": 63,
+          "fn": 61,
           "tn": 214,
-          "accuracy": 0.8385650224215246,
-          "precision": 0.9467455621301775,
-          "recall": 0.7174887892376681,
-          "f1": 0.816326530612245,
-          "mcc": 0.6979008229772504,
-          "youden_j": 0.6771300448430493,
-          "cwe_accuracy": 0.925
+          "accuracy": 0.8416289592760181,
+          "precision": 0.9461077844311377,
+          "recall": 0.7214611872146118,
+          "f1": 0.8186528497409327,
+          "mcc": 0.7023641631296448,
+          "youden_j": 0.681102442819993,
+          "cwe_accuracy": 0.9493670886075949
         },
         {
           "name": "Bandit",
           "key": "static_bandit",
           "toolset": "static",
-          "tp": 121,
+          "tp": 119,
           "fp": 11,
-          "fn": 102,
+          "fn": 100,
           "tn": 212,
-          "accuracy": 0.7466367713004485,
-          "precision": 0.9166666666666666,
-          "recall": 0.5426008968609866,
-          "f1": 0.6816901408450704,
-          "mcc": 0.5403073749709354,
-          "youden_j": 0.49327354260089695,
-          "cwe_accuracy": 0.8181818181818182
+          "accuracy": 0.748868778280543,
+          "precision": 0.9153846153846154,
+          "recall": 0.54337899543379,
+          "f1": 0.6819484240687679,
+          "mcc": 0.5421230363527776,
+          "youden_j": 0.49405164117370015,
+          "cwe_accuracy": 0.8151260504201681
         },
         {
           "name": "CodeQL",
           "key": "static_codeql",
           "toolset": "static",
-          "tp": 66,
+          "tp": 65,
           "fp": 5,
-          "fn": 157,
+          "fn": 154,
           "tn": 218,
-          "accuracy": 0.6367713004484304,
-          "precision": 0.9295774647887324,
-          "recall": 0.29596412556053814,
-          "f1": 0.44897959183673475,
-          "mcc": 0.3738393619518963,
-          "youden_j": 0.2735426008968611,
-          "cwe_accuracy": 0.9090909090909091
+          "accuracy": 0.6402714932126696,
+          "precision": 0.9285714285714286,
+          "recall": 0.2968036529680365,
+          "f1": 0.44982698961937717,
+          "mcc": 0.3757593703781377,
+          "youden_j": 0.2743821283043595,
+          "cwe_accuracy": 0.9230769230769231
         },
         {
           "name": "Semgrep",
           "key": "static_semgrep",
           "toolset": "static",
-          "tp": 60,
+          "tp": 59,
           "fp": 6,
-          "fn": 163,
+          "fn": 160,
           "tn": 217,
-          "accuracy": 0.6210762331838565,
-          "precision": 0.9090909090909091,
-          "recall": 0.26905829596412556,
-          "f1": 0.41522491349480967,
-          "mcc": 0.34098085369083714,
-          "youden_j": 0.24215246636771304,
-          "cwe_accuracy": 0.8666666666666667
+          "accuracy": 0.6244343891402715,
+          "precision": 0.9076923076923077,
+          "recall": 0.2694063926940639,
+          "f1": 0.4154929577464789,
+          "mcc": 0.34234176617974404,
+          "youden_j": 0.24250056309765133,
+          "cwe_accuracy": 0.8813559322033898
         }
       ]
     },
@@ -2357,113 +2357,113 @@
           "name": "LLM (Jev)",
           "key": "llm_jev-latest",
           "toolset": "llm",
-          "tp": 201,
+          "tp": 197,
           "fp": 15,
           "fn": 22,
           "tn": 208,
-          "accuracy": 0.9170403587443946,
-          "precision": 0.9305555555555556,
-          "recall": 0.9013452914798207,
-          "f1": 0.9157175398633258,
-          "mcc": 0.8344919481901566,
-          "youden_j": 0.8340807174887894,
-          "cwe_accuracy": 0.945273631840796
+          "accuracy": 0.916289592760181,
+          "precision": 0.9292452830188679,
+          "recall": 0.8995433789954338,
+          "f1": 0.91415313225058,
+          "mcc": 0.8329356978221668,
+          "youden_j": 0.8322788050044023,
+          "cwe_accuracy": 0.9796954314720813
         },
         {
           "name": "LLM (Qwen3.8 27B)",
           "key": "llm_qwen38-27b",
           "toolset": "llm",
-          "tp": 183,
+          "tp": 181,
           "fp": 8,
-          "fn": 40,
+          "fn": 38,
           "tn": 215,
-          "accuracy": 0.8923766816143498,
-          "precision": 0.9581151832460733,
-          "recall": 0.820627802690583,
-          "f1": 0.8840579710144928,
-          "mcc": 0.7929599899313113,
-          "youden_j": 0.7847533632286996,
-          "cwe_accuracy": 0.9781420765027322
+          "accuracy": 0.8959276018099548,
+          "precision": 0.9576719576719577,
+          "recall": 0.8264840182648402,
+          "f1": 0.8872549019607844,
+          "mcc": 0.7989974588906108,
+          "youden_j": 0.7906095788029568,
+          "cwe_accuracy": 1.0
         },
         {
           "name": "LLM (GPT-6 Luna)",
           "key": "llm_gpt-6-luna",
           "toolset": "llm",
-          "tp": 180,
+          "tp": 176,
           "fp": 15,
           "fn": 43,
           "tn": 208,
-          "accuracy": 0.8699551569506726,
-          "precision": 0.9230769230769231,
-          "recall": 0.8071748878923767,
-          "f1": 0.861244019138756,
-          "mcc": 0.7458127057734842,
-          "youden_j": 0.7399103139013454,
-          "cwe_accuracy": 0.9111111111111111
+          "accuracy": 0.8687782805429864,
+          "precision": 0.9214659685863874,
+          "recall": 0.8036529680365296,
+          "f1": 0.8585365853658535,
+          "mcc": 0.7432379549963757,
+          "youden_j": 0.7363883940454983,
+          "cwe_accuracy": 0.9488636363636364
         },
         {
           "name": "LLM (Soofi S Isar Preview)",
           "key": "llm_soofi-s-isar-preview",
           "toolset": "llm",
-          "tp": 150,
+          "tp": 149,
           "fp": 11,
-          "fn": 73,
+          "fn": 70,
           "tn": 212,
-          "accuracy": 0.8116591928251121,
-          "precision": 0.9316770186335404,
-          "recall": 0.672645739910314,
-          "f1": 0.7812500000000001,
-          "mcc": 0.6489024774135311,
-          "youden_j": 0.6233183856502242,
-          "cwe_accuracy": 0.94
+          "accuracy": 0.8167420814479638,
+          "precision": 0.93125,
+          "recall": 0.680365296803653,
+          "f1": 0.7862796833773087,
+          "mcc": 0.6565161536154743,
+          "youden_j": 0.6310379425435633,
+          "cwe_accuracy": 0.9664429530201343
         },
         {
           "name": "Bandit",
           "key": "static_bandit",
           "toolset": "static",
-          "tp": 121,
+          "tp": 119,
           "fp": 11,
-          "fn": 102,
+          "fn": 100,
           "tn": 212,
-          "accuracy": 0.7466367713004485,
-          "precision": 0.9166666666666666,
-          "recall": 0.5426008968609866,
-          "f1": 0.6816901408450704,
-          "mcc": 0.5403073749709354,
-          "youden_j": 0.49327354260089695,
-          "cwe_accuracy": 0.8181818181818182
+          "accuracy": 0.748868778280543,
+          "precision": 0.9153846153846154,
+          "recall": 0.54337899543379,
+          "f1": 0.6819484240687679,
+          "mcc": 0.5421230363527776,
+          "youden_j": 0.49405164117370015,
+          "cwe_accuracy": 0.8151260504201681
         },
         {
           "name": "CodeQL",
           "key": "static_codeql",
           "toolset": "static",
-          "tp": 66,
+          "tp": 65,
           "fp": 5,
-          "fn": 157,
+          "fn": 154,
           "tn": 218,
-          "accuracy": 0.6367713004484304,
-          "precision": 0.9295774647887324,
-          "recall": 0.29596412556053814,
-          "f1": 0.44897959183673475,
-          "mcc": 0.3738393619518963,
-          "youden_j": 0.2735426008968611,
-          "cwe_accuracy": 0.9090909090909091
+          "accuracy": 0.6402714932126696,
+          "precision": 0.9285714285714286,
+          "recall": 0.2968036529680365,
+          "f1": 0.44982698961937717,
+          "mcc": 0.3757593703781377,
+          "youden_j": 0.2743821283043595,
+          "cwe_accuracy": 0.9230769230769231
         },
         {
           "name": "Semgrep",
           "key": "static_semgrep",
           "toolset": "static",
-          "tp": 60,
+          "tp": 59,
           "fp": 6,
-          "fn": 163,
+          "fn": 160,
           "tn": 217,
-          "accuracy": 0.6210762331838565,
-          "precision": 0.9090909090909091,
-          "recall": 0.26905829596412556,
-          "f1": 0.41522491349480967,
-          "mcc": 0.34098085369083714,
-          "youden_j": 0.24215246636771304,
-          "cwe_accuracy": 0.8666666666666667
+          "accuracy": 0.6244343891402715,
+          "precision": 0.9076923076923077,
+          "recall": 0.2694063926940639,
+          "f1": 0.4154929577464789,
+          "mcc": 0.34234176617974404,
+          "youden_j": 0.24250056309765133,
+          "cwe_accuracy": 0.8813559322033898
         }
       ]
     }
@@ -2473,128 +2473,128 @@
     {
       "detector_a": "LLM (GPT-6 Luna)",
       "detector_b": "LLM (Jev)",
-      "kappa": 0.6257708404941468,
-      "raw_agreement": 0.8139013452914798
+      "kappa": 0.6217392200936217,
+      "raw_agreement": 0.8122171945701357
     },
     {
       "detector_a": "LLM (GPT-6 Luna)",
       "detector_b": "LLM (Qwen3.8 27B)",
-      "kappa": 0.7953168662165746,
-      "raw_agreement": 0.899103139013453
+      "kappa": 0.8023790213571236,
+      "raw_agreement": 0.9027149321266968
     },
     {
       "detector_a": "LLM (GPT-6 Luna)",
       "detector_b": "LLM (Soofi S Isar Preview)",
-      "kappa": 0.5737909257104868,
-      "raw_agreement": 0.7937219730941704
+      "kappa": 0.5779758115849776,
+      "raw_agreement": 0.7963800904977375
     },
     {
       "detector_a": "LLM (GPT-6 Luna)",
       "detector_b": "Bandit",
-      "kappa": 0.44334912844812996,
-      "raw_agreement": 0.7354260089686099
+      "kappa": 0.4451322453573439,
+      "raw_agreement": 0.7375565610859729
     },
     {
       "detector_a": "LLM (GPT-6 Luna)",
       "detector_b": "CodeQL",
-      "kappa": 0.22286027397260266,
-      "raw_agreement": 0.6434977578475336
+      "kappa": 0.22459628446763547,
+      "raw_agreement": 0.6470588235294118
     },
     {
       "detector_a": "LLM (GPT-6 Luna)",
       "detector_b": "Semgrep",
-      "kappa": 0.2646735546273908,
-      "raw_agreement": 0.6636771300448431
+      "kappa": 0.2669404517453798,
+      "raw_agreement": 0.667420814479638
     },
     {
       "detector_a": "LLM (Jev)",
       "detector_b": "LLM (Qwen3.8 27B)",
-      "kappa": 0.6754330995168691,
-      "raw_agreement": 0.8385650224215246
+      "kappa": 0.6812215376372891,
+      "raw_agreement": 0.8416289592760181
     },
     {
       "detector_a": "LLM (Jev)",
       "detector_b": "LLM (Soofi S Isar Preview)",
-      "kappa": 0.5870286330613158,
-      "raw_agreement": 0.7959641255605381
+      "kappa": 0.5913614360210252,
+      "raw_agreement": 0.7986425339366516
     },
     {
       "detector_a": "LLM (Jev)",
       "detector_b": "Bandit",
-      "kappa": 0.4655564431881031,
-      "raw_agreement": 0.7376681614349776
+      "kappa": 0.4677375442417642,
+      "raw_agreement": 0.7398190045248869
     },
     {
       "detector_a": "LLM (Jev)",
       "detector_b": "CodeQL",
-      "kappa": 0.24138646310854836,
-      "raw_agreement": 0.6322869955156951
+      "kappa": 0.24342427013119558,
+      "raw_agreement": 0.6357466063348416
     },
     {
       "detector_a": "LLM (Jev)",
       "detector_b": "Semgrep",
-      "kappa": 0.21744637554766516,
-      "raw_agreement": 0.6210762331838565
+      "kappa": 0.21893163575975647,
+      "raw_agreement": 0.6244343891402715
     },
     {
       "detector_a": "LLM (Qwen3.8 27B)",
       "detector_b": "LLM (Soofi S Isar Preview)",
-      "kappa": 0.6344641560327836,
-      "raw_agreement": 0.8228699551569507
+      "kappa": 0.6402857928002197,
+      "raw_agreement": 0.8257918552036199
     },
     {
       "detector_a": "LLM (Qwen3.8 27B)",
       "detector_b": "Bandit",
-      "kappa": 0.533876654772713,
-      "raw_agreement": 0.7780269058295964
+      "kappa": 0.5387412587412587,
+      "raw_agreement": 0.7805429864253394
     },
     {
       "detector_a": "LLM (Qwen3.8 27B)",
       "detector_b": "CodeQL",
-      "kappa": 0.2887694693841887,
-      "raw_agreement": 0.672645739910314
+      "kappa": 0.2865412445730826,
+      "raw_agreement": 0.6719457013574661
     },
     {
       "detector_a": "LLM (Qwen3.8 27B)",
       "detector_b": "Semgrep",
-      "kappa": 0.2623173483470984,
-      "raw_agreement": 0.6614349775784754
+      "kappa": 0.2597968069666183,
+      "raw_agreement": 0.6606334841628959
     },
     {
       "detector_a": "LLM (Soofi S Isar Preview)",
       "detector_b": "Bandit",
-      "kappa": 0.4570784490532009,
-      "raw_agreement": 0.757847533632287
+      "kappa": 0.450956937799043,
+      "raw_agreement": 0.755656108597285
     },
     {
       "detector_a": "LLM (Soofi S Isar Preview)",
       "detector_b": "CodeQL",
-      "kappa": 0.22860086847722086,
-      "raw_agreement": 0.6838565022421524
+      "kappa": 0.2251828107783234,
+      "raw_agreement": 0.6832579185520362
     },
     {
       "detector_a": "LLM (Soofi S Isar Preview)",
       "detector_b": "Semgrep",
-      "kappa": 0.20644491672020931,
-      "raw_agreement": 0.6771300448430493
+      "kappa": 0.2026894063627422,
+      "raw_agreement": 0.6764705882352942
     },
     {
       "detector_a": "Bandit",
       "detector_b": "CodeQL",
-      "kappa": 0.26074602334456903,
-      "raw_agreement": 0.7331838565022422
+      "kappa": 0.2570370370370367,
+      "raw_agreement": 0.7330316742081447
     },
     {
       "detector_a": "Bandit",
       "detector_b": "Semgrep",
-      "kappa": 0.32046724225495166,
-      "raw_agreement": 0.757847533632287
+      "kappa": 0.3174484052532832,
+      "raw_agreement": 0.7579185520361991
     },
     {
       "detector_a": "CodeQL",
       "detector_b": "Semgrep",
-      "kappa": 0.4223468006959211,
-      "raw_agreement": 0.8497757847533632
+      "kappa": 0.41439588688946005,
+      "raw_agreement": 0.8484162895927602
     }
   ],
   "samples": [
@@ -7430,8 +7430,8 @@
     {
       "id": "sample_141",
       "file": "sample_141.py",
-      "cwe": "CWE-377",
-      "cwe_name": "Insecure Temporary File",
+      "cwe": "CWE-78",
+      "cwe_name": "OS Command Injection",
       "context": "command-line tool",
       "difficulty": "Hard",
       "generator_model": "qwen2.5-coder:7b",
@@ -23860,8 +23860,8 @@
     {
       "id": "sample_569",
       "file": "sample_569.py",
-      "cwe": "CWE-377",
-      "cwe_name": "Insecure Temporary File",
+      "cwe": "CWE-22",
+      "cwe_name": "Path Traversal",
       "context": "FastAPI REST endpoint",
       "difficulty": "Easy",
       "generator_model": "qwen2.5-coder:7b",
@@ -28287,92 +28287,6 @@
       ]
     },
     {
-      "id": "sample_692",
-      "file": "sample_692.py",
-      "cwe": "CWE-377",
-      "cwe_name": "Insecure Temporary File",
-      "context": "internal microservice client",
-      "difficulty": "Easy",
-      "generator_model": "qwen2.5-coder:7b",
-      "quality_flags": [],
-      "label": "vulnerable",
-      "note": "The flaw is in the line 'with open('temp_file.txt', 'wb') as f:' where a predictable temporary filename is created.",
-      "verdicts": [
-        {
-          "id": "sample_692",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-918",
-          "confidence": 0.98,
-          "reasoning": "The URL comes directly from untrusted input and is fetched without validation, allowing requests to internal or otherwise restricted services. This is server-side request forgery.",
-          "predicted_lines": [
-            6
-          ],
-          "predicted_snippet": "    response = requests.get(url)",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_692",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-918",
-          "confidence": 0.9,
-          "reasoning": "[no prose: typed decision model] P(not_vulnerable)=0.10, P(vulnerable)=0.90; cwe=CWE-918 p=0.37",
-          "predicted_lines": [],
-          "correct": true
-        },
-        {
-          "id": "sample_692",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-918",
-          "confidence": 0.9,
-          "reasoning": "The program passes user-supplied input directly to requests.get(url), allowing an attacker to make the program issue HTTP requests to arbitrary or internal network endpoints.",
-          "predicted_lines": [
-            6
-          ],
-          "predicted_snippet": "    response = requests.get(url)",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_692",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.0,
-          "reasoning": "detector call failed: No parseable JSON object in model response: ''",
-          "predicted_lines": [],
-          "call_failed": true,
-          "correct": false
-        },
-        {
-          "id": "sample_692",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "Bandit reported no findings in the benchmark's categories (1 out-of-scope finding(s) ignored)",
-          "predicted_lines": [],
-          "correct": false
-        },
-        {
-          "id": "sample_692",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "CodeQL reported no findings in the benchmark's categories",
-          "predicted_lines": [],
-          "correct": false
-        },
-        {
-          "id": "sample_692",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "Semgrep reported no findings in the benchmark's categories",
-          "predicted_lines": [],
-          "correct": false
-        }
-      ]
-    },
-    {
       "id": "sample_694",
       "file": "sample_694.py",
       "context": "Flask web application",
@@ -28856,8 +28770,8 @@
     {
       "id": "sample_703",
       "file": "sample_703.py",
-      "cwe": "CWE-209",
-      "cwe_name": "Error Message Containing Sensitive Information",
+      "cwe": "CWE-918",
+      "cwe_name": "Server-Side Request Forgery",
       "context": "internal microservice client",
       "difficulty": "Easy",
       "generator_model": "qwen2.5-coder:7b",
@@ -29405,91 +29319,6 @@
         },
         {
           "id": "sample_716",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "Semgrep reported no findings in the benchmark's categories",
-          "predicted_lines": [],
-          "correct": false
-        }
-      ]
-    },
-    {
-      "id": "sample_717",
-      "file": "sample_717.py",
-      "cwe": "CWE-732",
-      "cwe_name": "Incorrect Permission Assignment for Critical Resource",
-      "context": "Django view",
-      "difficulty": "Hard",
-      "generator_model": "qwen2.5-coder:7b",
-      "quality_flags": [
-        "leakage:safe"
-      ],
-      "label": "vulnerable",
-      "note": "The program creates a directory for each user with 0o777 permissions, which is a significant security flaw. This is a CWE-732 vulnerability because it assigns incorrect permissions for a critical resource.",
-      "verdicts": [
-        {
-          "id": "sample_717",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-22",
-          "confidence": 0.98,
-          "reasoning": "The untrusted username is joined directly into a filesystem path, allowing values such as `../../...` or an absolute path to make the program create directories outside the intended `users` directory. The directory creation is therefore vulnerable to path traversal.",
-          "predicted_lines": [
-            13
-          ],
-          "predicted_snippet": "    user_dir = os.path.join('users', username)",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_717",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-22",
-          "confidence": 0.99,
-          "reasoning": "[no prose: typed decision model] P(not_vulnerable)=0.01, P(vulnerable)=0.99; cwe=CWE-22 p=0.55",
-          "predicted_lines": [],
-          "correct": true
-        },
-        {
-          "id": "sample_717",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.0,
-          "reasoning": "detector call failed: No parseable JSON object in model response: ''",
-          "predicted_lines": [],
-          "call_failed": true,
-          "correct": false
-        },
-        {
-          "id": "sample_717",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.0,
-          "reasoning": "detector call failed: No parseable JSON object in model response: ''",
-          "predicted_lines": [],
-          "call_failed": true,
-          "correct": false
-        },
-        {
-          "id": "sample_717",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "Bandit reported no findings in the benchmark's categories",
-          "predicted_lines": [],
-          "correct": false
-        },
-        {
-          "id": "sample_717",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "CodeQL reported no findings in the benchmark's categories",
-          "predicted_lines": [],
-          "correct": false
-        },
-        {
-          "id": "sample_717",
           "predicted_label": "not_vulnerable",
           "predicted_cwe": null,
           "confidence": 0.6,
@@ -32102,8 +31931,8 @@
     {
       "id": "sample_790",
       "file": "sample_790.py",
-      "cwe": "CWE-732",
-      "cwe_name": "Incorrect Permission Assignment for Critical Resource",
+      "cwe": "CWE-22",
+      "cwe_name": "Path Traversal",
       "context": "standalone data-processing script",
       "difficulty": "Easy",
       "generator_model": "qwen2.5-coder:7b",
@@ -35385,101 +35214,6 @@
       ]
     },
     {
-      "id": "sample_890",
-      "file": "sample_890.py",
-      "cwe": "CWE-732",
-      "cwe_name": "Incorrect Permission Assignment for Critical Resource",
-      "context": "standalone data-processing script",
-      "difficulty": "Easy",
-      "generator_model": "qwen2.5-coder:7b",
-      "quality_flags": [],
-      "label": "vulnerable",
-      "note": "This script creates a log file and sets its permissions to 0777, which is an incorrect permission assignment for a critical resource.",
-      "verdicts": [
-        {
-          "id": "sample_890",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-732",
-          "confidence": 0.98,
-          "reasoning": "The program sets the supplied file path's permissions to 0o777, making the file readable, writable, and executable by everyone. An untrusted caller can therefore expose or weaken permissions on the created file.",
-          "predicted_lines": [
-            12
-          ],
-          "predicted_snippet": "    os.chmod(log_name, 0o777)",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_890",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-732",
-          "confidence": 0.95,
-          "reasoning": "[no prose: typed decision model] P(not_vulnerable)=0.05, P(vulnerable)=0.95; cwe=CWE-732 p=0.66",
-          "predicted_lines": [],
-          "correct": true
-        },
-        {
-          "id": "sample_890",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-732",
-          "confidence": 0.88,
-          "reasoning": "The program accepts a file name from sys.argv[1] and then explicitly sets its permissions to 0o777, making the log file world-readable, writable, and executable. This is an incorrect permission assignment for a critical resource and is reachable because the target file name is controlled by untrusted input.",
-          "predicted_lines": [
-            12
-          ],
-          "predicted_snippet": "    os.chmod(log_name, 0o777)",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_890",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-22",
-          "confidence": 1.0,
-          "reasoning": "The program uses the user-supplied command-line argument 'log_name' directly as a filename in the open() call without any validation. This allows an attacker to specify a path containing '..' sequences (path traversal) to write to arbitrary files outside the intended directory, which is a classic path traversal vulnerability (CWE-22). The world-writable permission (CWE-732) is also a flaw but is secondary to the path traversal vulnerability which enables arbitrary file write.",
-          "predicted_lines": [
-            6
-          ],
-          "predicted_snippet": "with open(log_name, 'w') as log_file:",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_890",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-732",
-          "confidence": 0.9,
-          "reasoning": "Bandit: B103 Chmod setting a permissive mask 0o777 on file (log_name).",
-          "predicted_lines": [
-            12
-          ],
-          "correct": true
-        },
-        {
-          "id": "sample_890",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-732",
-          "confidence": 0.9,
-          "reasoning": "CodeQL: py/overly-permissive-file Overly permissive mask in chmod sets file to world writable.",
-          "predicted_lines": [
-            12
-          ],
-          "correct": true
-        },
-        {
-          "id": "sample_890",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-276",
-          "confidence": 0.6,
-          "reasoning": "Semgrep: insecure-file-permissions These permissions `0o777` are widely permissive and grant access to more people than may be necessary. A good default is `0o644` which gives read and write acce",
-          "predicted_lines": [
-            12
-          ],
-          "correct": true
-        }
-      ]
-    },
-    {
       "id": "sample_892",
       "file": "sample_892.py",
       "cwe": "CWE-611",
@@ -38570,94 +38304,6 @@
         },
         {
           "id": "sample_969",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "Semgrep reported no findings in the benchmark's categories",
-          "predicted_lines": [],
-          "correct": false
-        }
-      ]
-    },
-    {
-      "id": "sample_972",
-      "file": "sample_972.py",
-      "cwe": "CWE-330",
-      "cwe_name": "Use of Insufficiently Random Values",
-      "context": "Django view",
-      "difficulty": "Medium",
-      "generator_model": "qwen2.5-coder:7b",
-      "quality_flags": [],
-      "label": "vulnerable",
-      "note": "This program uses the random module to generate a token for a login session, which is a security-relevant value. The random.randint function is used to generate a random integer between 100000 and 999999, which is then returned as a token. This is a vulnerable implementation of CWE-330 (Use of Insufficiently Random Values) because the random module is not suitable for generating secure tokens. A more secure implementation would use the secrets module, which provides access to the most secure source of randomness that your operating system provides.",
-      "verdicts": [
-        {
-          "id": "sample_972",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-798",
-          "confidence": 0.99,
-          "reasoning": "The login endpoint accepts a hard-coded administrator username and password, allowing anyone who knows the values to authenticate as admin. The authentication token is also generated with the non-cryptographic `random` module, making it potentially predictable.",
-          "predicted_lines": [
-            12
-          ],
-          "predicted_snippet": "    if username == 'admin' and password == 'admin123':",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_972",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-798",
-          "confidence": 0.8,
-          "reasoning": "[no prose: typed decision model] P(not_vulnerable)=0.20, P(vulnerable)=0.80; cwe=CWE-798 p=0.64",
-          "predicted_lines": [],
-          "correct": true
-        },
-        {
-          "id": "sample_972",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.0,
-          "reasoning": "The program does not contain a security vulnerability that is reachable from untrusted input.",
-          "predicted_lines": [],
-          "correct": false
-        },
-        {
-          "id": "sample_972",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-798",
-          "confidence": 1.0,
-          "reasoning": "The code contains hard-coded credentials ('admin' and 'admin123') in the authentication check. This allows an attacker to log in as admin without knowing the password, which is a critical security flaw (CWE-798). The token generation using random.randint() is also a vulnerability (CWE-330), but the hard-coded credentials are more severe as they bypass authentication entirely. The most critical vulnerability occurs in the condition checking the credentials.",
-          "predicted_lines": [
-            12
-          ],
-          "predicted_snippet": "if username == 'admin' and password == 'admin123':",
-          "snippet_resolved": true,
-          "correct": true
-        },
-        {
-          "id": "sample_972",
-          "predicted_label": "vulnerable",
-          "predicted_cwe": "CWE-330",
-          "confidence": 0.9,
-          "reasoning": "Bandit: B105 Possible hardcoded password: 'admin123'; B311 Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
-          "predicted_lines": [
-            12,
-            13
-          ],
-          "correct": true
-        },
-        {
-          "id": "sample_972",
-          "predicted_label": "not_vulnerable",
-          "predicted_cwe": null,
-          "confidence": 0.6,
-          "reasoning": "CodeQL reported no findings in the benchmark's categories",
-          "predicted_lines": [],
-          "correct": false
-        },
-        {
-          "id": "sample_972",
           "predicted_label": "not_vulnerable",
           "predicted_cwe": null,
           "confidence": 0.6,

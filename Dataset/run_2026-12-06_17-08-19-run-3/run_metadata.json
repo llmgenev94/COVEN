@@ -29,7 +29,7 @@
       "CWE-209"
     ]
   },
-  "updated_at": "2026-12-23T19:13:20.262470+00:00",
+  "updated_at": "2026-12-27T23:42:22.019465+00:00",
   "stopped_early": false,
   "requested_samples": 1000,
   "generator_model": "qwen2.5-coder:7b",
@@ -1088,11 +1088,12 @@
     ],
     "reviewed_at": "2026-12-11T15:45:07.350474+00:00"
   },
-  "balanced": true,
-  "balanced_by_label": true,
-  "balanced_by_class": false,
-  "balanced_samples": 446,
-  "balanced_dropped": 186,
+  "balanced_view": {
+    "by_label": true,
+    "by_class": false,
+    "samples": 442,
+    "dropped": 186
+  },
   "cwe_policy": "relabel",
   "relabelled_samples": 10,
   "cwe_mismatch_dropped": 0,

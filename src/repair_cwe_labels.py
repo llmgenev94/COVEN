@@ -136,6 +136,10 @@ def repair_run(run_id: str, apply: bool = False) -> dict:
         old_cwe, new_cwe = move
         if config.JUDGE_ENFORCE_CWE == "relabel":
             record["cwe"] = new_cwe
+            # The name travels with the number. Left behind, a record reads
+            # "CWE-22 Insecure Temporary File" wherever the two are shown
+            # together, which is every per-sample view.
+            record["cwe_name"] = config.CWE_NAMES.get(new_cwe, "")
             record["judgement"]["cwe_relabelled_from"] = old_cwe
             per_judge = record["judgement"]["judges"]
             record["judgement"]["cwe_agreement"] = [

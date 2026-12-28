@@ -1,4 +1,4 @@
-# An LLM-Based Benchmark Generation and Evaluation Framework
+# COVEN
 # Credentials -- every API this installation can reach.
 #
 # Copy to `api-keys.txt` and fill in what you have. `api-keys.txt` is excluded

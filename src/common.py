@@ -81,7 +81,7 @@ _BARE_ENTRY_RE = re.compile(
 )
 
 _KEYS_HEADER = """\
-# An LLM-Based Benchmark Generation and Evaluation Framework
+# COVEN
 # Credentials -- every API this installation can reach.
 #
 # One entry per line:

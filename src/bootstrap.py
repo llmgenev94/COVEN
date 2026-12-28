@@ -1,4 +1,4 @@
-"""One-command install for An LLM-Based Benchmark Generation and Evaluation Framework.
+"""One-command install for COVEN.
 
 Everything a fresh clone needs, in the order it has to happen: a virtual
 environment, the pip dependencies, the pretrained ML weights, the CodeQL CLI
@@ -228,7 +228,7 @@ def main() -> int:
 
     check_python()
 
-    print("An LLM-Based Benchmark Generation and Evaluation Framework")
+    print("COVEN")
     print("bootstrap")
     print(f"  project    {PROJECT_ROOT}")
     print(f"  python     {sys.version.split()[0]} ({sys.executable})")

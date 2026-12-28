@@ -1,4 +1,4 @@
-# Dependencies for An LLM-Based Benchmark Generation and Evaluation Framework.
+# Dependencies for COVEN.
 # Install with: pip install -r requirements.txt
 # Minimum versions rather than exact pins, so one security patch does not force
 # a lockstep upgrade of the whole set.

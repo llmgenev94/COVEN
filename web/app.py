@@ -1,4 +1,4 @@
-"""Web interface for An LLM-Based Benchmark Generation and Evaluation Framework.
+"""Web interface for COVEN.
 
 A thin Flask layer over the pipeline modules in src/, holding no benchmark
 logic of its own: the browser and the command line run the same code. Stages

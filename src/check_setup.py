@@ -1,4 +1,4 @@
-"""Verify that a machine is ready to run An LLM-Based Benchmark Generation and Evaluation Framework.
+"""Verify that a machine is ready to run COVEN.
 
 Checks the interpreter version, the installed packages, the static-analysis
 executables, the credential files and the model weights, and prints the fix for
@@ -287,7 +287,7 @@ def main() -> int:
     width = max(len(name) for _, name, _ in _results) + 2
 
     print()
-    print("An LLM-Based Benchmark Generation and Evaluation Framework")
+    print("COVEN")
     print("setup check")
     print("-" * 72)
     for status, name, detail in _results:

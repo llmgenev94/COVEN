@@ -308,12 +308,16 @@ def balance_run(run_id: str, by_label: bool = False, by_class: bool = False,
         "dropped": dropped,
     })
 
+    # Nested, not flat: a `balanced` key beside `verified_samples` reads as
+    # "this run is balanced", and the run is not -- it keeps every verified
+    # sample and has a balanced subset available alongside them.
     run.update_metadata(
-        balanced=True,
-        balanced_by_label=by_label,
-        balanced_by_class=by_class,
-        balanced_samples=len(current),
-        balanced_dropped=dropped,
+        balanced_view={
+            "by_label": by_label,
+            "by_class": by_class,
+            "samples": len(current),
+            "dropped": dropped,
+        },
     )
 
     log.info(
@@ -323,6 +327,11 @@ def balance_run(run_id: str, by_label: bool = False, by_class: bool = False,
     log.info(
         "  The generation, verified and selected manifests are unchanged, so "
         "the drop is auditable."
+    )
+    log.info(
+        "  This is a view, not the run's new state: detection and evaluation "
+        "still use every verified sample. Score the subset with "
+        "`python src/evaluate.py <run_id> --balanced`."
     )
     return {
         "run_id": run_id, "applied": True,

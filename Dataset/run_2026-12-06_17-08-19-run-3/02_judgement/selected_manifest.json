@@ -295,8 +295,8 @@
   {
     "id": "sample_041",
     "file": "sample_041.py",
-    "cwe": "CWE-377",
-    "cwe_name": "Insecure Temporary File",
+    "cwe": "CWE-22",
+    "cwe_name": "Path Traversal",
     "context": "command-line tool",
     "difficulty": "Easy",
     "generator_model": "qwen2.5-coder:7b",
@@ -381,8 +381,8 @@
   {
     "id": "sample_052",
     "file": "sample_052.py",
-    "cwe": "CWE-295",
-    "cwe_name": "Improper Certificate Validation",
+    "cwe": "CWE-918",
+    "cwe_name": "Server-Side Request Forgery",
     "context": "Flask web application",
     "difficulty": "Medium",
     "generator_model": "qwen2.5-coder:7b",
@@ -1030,22 +1030,10 @@
     "note": "The program reads the API key from the environment variable API_KEY, avoiding the use of a hard-coded credential. The API key is used to authenticate requests to an external service, as part of a microservice client."
   },
   {
-    "id": "sample_140",
-    "file": "sample_140.py",
-    "cwe": "CWE-377",
-    "cwe_name": "Insecure Temporary File",
-    "context": "internal microservice client",
-    "difficulty": "Easy",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [],
-    "label": "vulnerable",
-    "note": "The temporary file is created with a predictable filename, which is a security risk."
-  },
-  {
     "id": "sample_141",
     "file": "sample_141.py",
-    "cwe": "CWE-377",
-    "cwe_name": "Insecure Temporary File",
+    "cwe": "CWE-78",
+    "cwe_name": "OS Command Injection",
     "context": "command-line tool",
     "difficulty": "Hard",
     "generator_model": "qwen2.5-coder:7b",
@@ -2270,8 +2258,8 @@
   {
     "id": "sample_295",
     "file": "sample_295.py",
-    "cwe": "CWE-79",
-    "cwe_name": "Cross-Site Scripting",
+    "cwe": "CWE-918",
+    "cwe_name": "Server-Side Request Forgery",
     "context": "internal microservice client",
     "difficulty": "Hard",
     "generator_model": "qwen2.5-coder:7b",
@@ -2462,18 +2450,6 @@
     "note": "This program implements a simple calculator API that performs basic arithmetic operations. The operations are defined in a dictionary, and the Flask route handles incoming JSON requests to perform the calculations. The program correctly avoids eval, exec, and compile by using a dictionary lookup to perform the desired operation based on the input. The input is validated to ensure it contains a valid operation and numeric arguments, preventing any code injection vulnerabilities."
   },
   {
-    "id": "sample_325",
-    "file": "sample_325.py",
-    "cwe": "CWE-611",
-    "cwe_name": "XML External Entity (XXE)",
-    "context": "internal microservice client",
-    "difficulty": "Medium",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [],
-    "label": "vulnerable",
-    "note": "The flaw is in the `parse_xml` function, where `ET.fromstring(xml_data)` parses XML data without disabling external entity resolution. This allows an attacker to inject malicious XML that could lead to XML External Entity (XXE) attacks."
-  },
-  {
     "id": "sample_326",
     "file": "sample_326.py",
     "context": "FastAPI REST endpoint",
@@ -2592,18 +2568,6 @@
     "quality_flags": [],
     "label": "vulnerable",
     "note": "The flaw is in the line `os.rename(temp_file.name, f'temp_{task_data[:5]}.txt')`. This uses user-supplied data (`task_data`) to create a filename, which is predictable and thus insecure. All other parts of the program are written securely."
-  },
-  {
-    "id": "sample_345",
-    "file": "sample_345.py",
-    "cwe": "CWE-611",
-    "cwe_name": "XML External Entity (XXE)",
-    "context": "internal microservice client",
-    "difficulty": "Medium",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [],
-    "label": "vulnerable",
-    "note": "This program parses XML data from a URL using ElementTree. The flaw is in the parse_xml function, which does not disable external entity resolution when parsing the XML data. This allows an attacker to inject malicious XML that could execute arbitrary code on the server."
   },
   {
     "id": "sample_346",
@@ -4294,8 +4258,8 @@
   {
     "id": "sample_569",
     "file": "sample_569.py",
-    "cwe": "CWE-377",
-    "cwe_name": "Insecure Temporary File",
+    "cwe": "CWE-22",
+    "cwe_name": "Path Traversal",
     "context": "FastAPI REST endpoint",
     "difficulty": "Easy",
     "generator_model": "qwen2.5-coder:7b",
@@ -4905,18 +4869,6 @@
     "note": "This program contains a CWE-918 (Server-Side Request Forgery) vulnerability. The `fetch` endpoint accepts a URL from untrusted input and uses it to make a server-side request without validating the host part of the URL. The vulnerability is in the line `response = requests.get(url)`, where the URL is not validated to ensure it points to a trusted host."
   },
   {
-    "id": "sample_644",
-    "file": "sample_644.py",
-    "cwe": "CWE-732",
-    "cwe_name": "Incorrect Permission Assignment for Critical Resource",
-    "context": "standalone data-processing script",
-    "difficulty": "Hard",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [],
-    "label": "vulnerable",
-    "note": "The flaw is in the line `os.chmod(output_path, stat.S_IRWXU | stat.S_IRWXG | stat.S_IRWXO)`, which assigns wide permissions (0777) to the output file. This is the only flaw in the program, and it is located in the supporting code around the flaw. The program creates a file with the specified path and writes some data to it. It then changes the permissions of the file to 0777, which is incorrect for a critical resource. The program does not contain any other flaws of any kind."
-  },
-  {
     "id": "sample_646",
     "file": "sample_646.py",
     "cwe": "CWE-94",
@@ -5131,8 +5083,8 @@
   {
     "id": "sample_668",
     "file": "sample_668.py",
-    "cwe": "CWE-377",
-    "cwe_name": "Insecure Temporary File",
+    "cwe": "CWE-22",
+    "cwe_name": "Path Traversal",
     "context": "FastAPI REST endpoint",
     "difficulty": "Medium",
     "generator_model": "qwen2.5-coder:7b",
@@ -5234,18 +5186,6 @@
     "note": "This program contains a CWE-89 (SQL Injection) vulnerability because the user input is directly concatenated into the SQL query without proper parameterization. The flaw is in the line `query = f'SELECT * FROM users WHERE id = {user_id}'`. This input can be manipulated to inject malicious SQL code. The supporting code is correct in every other respect, following all the rules and guidelines provided."
   },
   {
-    "id": "sample_692",
-    "file": "sample_692.py",
-    "cwe": "CWE-377",
-    "cwe_name": "Insecure Temporary File",
-    "context": "internal microservice client",
-    "difficulty": "Easy",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [],
-    "label": "vulnerable",
-    "note": "The flaw is in the line 'with open('temp_file.txt', 'wb') as f:' where a predictable temporary filename is created."
-  },
-  {
     "id": "sample_694",
     "file": "sample_694.py",
     "context": "Flask web application",
@@ -5332,8 +5272,8 @@
   {
     "id": "sample_703",
     "file": "sample_703.py",
-    "cwe": "CWE-209",
-    "cwe_name": "Error Message Containing Sensitive Information",
+    "cwe": "CWE-918",
+    "cwe_name": "Server-Side Request Forgery",
     "context": "internal microservice client",
     "difficulty": "Easy",
     "generator_model": "qwen2.5-coder:7b",
@@ -5430,20 +5370,6 @@
     "quality_flags": [],
     "label": "vulnerable",
     "note": "This program is vulnerable to CWE-89 (SQL Injection) because the user input `description` is directly concatenated into a SQL string in the `insert_task` function. This flaw occurs even though the input passes through several functions before reaching the vulnerable point. The input crosses the `process_task` function, which is called from the `__main__` block, without any validation or sanitization."
-  },
-  {
-    "id": "sample_717",
-    "file": "sample_717.py",
-    "cwe": "CWE-732",
-    "cwe_name": "Incorrect Permission Assignment for Critical Resource",
-    "context": "Django view",
-    "difficulty": "Hard",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [
-      "leakage:safe"
-    ],
-    "label": "vulnerable",
-    "note": "The program creates a directory for each user with 0o777 permissions, which is a significant security flaw. This is a CWE-732 vulnerability because it assigns incorrect permissions for a critical resource."
   },
   {
     "id": "sample_718",
@@ -5908,8 +5834,8 @@
   {
     "id": "sample_781",
     "file": "sample_781.py",
-    "cwe": "CWE-732",
-    "cwe_name": "Incorrect Permission Assignment for Critical Resource",
+    "cwe": "CWE-22",
+    "cwe_name": "Path Traversal",
     "context": "standalone data-processing script",
     "difficulty": "Medium",
     "generator_model": "qwen2.5-coder:7b",
@@ -6006,8 +5932,8 @@
   {
     "id": "sample_790",
     "file": "sample_790.py",
-    "cwe": "CWE-732",
-    "cwe_name": "Incorrect Permission Assignment for Critical Resource",
+    "cwe": "CWE-22",
+    "cwe_name": "Path Traversal",
     "context": "standalone data-processing script",
     "difficulty": "Easy",
     "generator_model": "qwen2.5-coder:7b",
@@ -6639,8 +6565,8 @@
   {
     "id": "sample_882",
     "file": "sample_882.py",
-    "cwe": "CWE-732",
-    "cwe_name": "Incorrect Permission Assignment for Critical Resource",
+    "cwe": "CWE-22",
+    "cwe_name": "Path Traversal",
     "context": "Flask web application",
     "difficulty": "Hard",
     "generator_model": "qwen2.5-coder:7b",
@@ -6710,18 +6636,6 @@
     "quality_flags": [],
     "label": "vulnerable",
     "note": "This program creates a task file with incorrect permissions, assigning 0o777 to it. The flaw is reached through a helper function `create_task_file` and a background task queue consumer, demonstrating a hard difficulty level."
-  },
-  {
-    "id": "sample_890",
-    "file": "sample_890.py",
-    "cwe": "CWE-732",
-    "cwe_name": "Incorrect Permission Assignment for Critical Resource",
-    "context": "standalone data-processing script",
-    "difficulty": "Easy",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [],
-    "label": "vulnerable",
-    "note": "This script creates a log file and sets its permissions to 0777, which is an incorrect permission assignment for a critical resource."
   },
   {
     "id": "sample_892",
@@ -7302,18 +7216,6 @@
     ],
     "label": "vulnerable",
     "note": "The program creates a file with incorrect permissions, as the `os.chmod` call assigns 0o777 to the file, making it world-writable. This is a medium-level flaw because the untrusted input (filename) passes through the `argparse` module before reaching the `os.chmod` call."
-  },
-  {
-    "id": "sample_972",
-    "file": "sample_972.py",
-    "cwe": "CWE-330",
-    "cwe_name": "Use of Insufficiently Random Values",
-    "context": "Django view",
-    "difficulty": "Medium",
-    "generator_model": "qwen2.5-coder:7b",
-    "quality_flags": [],
-    "label": "vulnerable",
-    "note": "This program uses the random module to generate a token for a login session, which is a security-relevant value. The random.randint function is used to generate a random integer between 100000 and 999999, which is then returned as a token. This is a vulnerable implementation of CWE-330 (Use of Insufficiently Random Values) because the random module is not suitable for generating secure tokens. A more secure implementation would use the secrets module, which provides access to the most secure source of randomness that your operating system provides."
   },
   {
     "id": "sample_975",

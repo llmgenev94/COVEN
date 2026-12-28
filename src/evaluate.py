@@ -2,8 +2,13 @@
 
 Scores every detector against verified ground truth using shared metrics.
 
+Scores the run's whole kept set. A run that was balanced can also be scored
+on that subset alone, into report files of its own, so the two views sit side
+by side instead of one replacing the other.
+
 Run with:
     python src/evaluate.py <run_id>
+    python src/evaluate.py <run_id> --balanced
 """
 
 from __future__ import annotations
@@ -354,10 +359,24 @@ def build_baseline(run) -> dict | None:
     }
 
 
-def build_report(run_id: str) -> dict:
-    """Assemble the complete evaluation for one run as serialisable data."""
+def build_report(run_id: str, balanced: bool = False) -> dict:
+    """Assemble the complete evaluation for one run as serialisable data.
+
+    `balanced` scores the balanced subset instead of the full kept set. It is
+    a second view of the same detector output, not a replacement: predictions
+    are matched by sample id and ones outside the manifest are ignored, so a
+    single detection pass serves both views.
+    """
     run = runstore.load_run(run_id)
-    manifest = run.read_verified_manifest()
+    if balanced:
+        manifest = run.read_balanced_manifest()
+        if manifest is None:
+            raise SystemExit(
+                f"Run {run_id} was never balanced, so there is no subset to "
+                "score. Run 'python src/balance.py' first, or drop --balanced."
+            )
+    else:
+        manifest = run.read_verified_manifest()
     meta = run.metadata()
 
     detection_stale = bool(meta.get("detection_stale_after_judging"))
@@ -394,6 +413,10 @@ def build_report(run_id: str) -> dict:
     dataset = {
         "run_id": run_id,
         "source": meta.get("source", "generated"),
+        # Named in the report itself, because the two views differ only in
+        # their sample count and a reader comparing numbers across runs has
+        # no other way to tell a subset from a full set.
+        "view": "balanced" if balanced else "full",
         "total_samples": len(manifest),
         "labelled_samples": len(labelled),
         "vulnerable": vulnerable,
@@ -510,34 +533,49 @@ def build_report(run_id: str) -> dict:
     }
 
 
-def evaluate_run(run_id: str, on_progress=None) -> dict:
+def evaluate_run(run_id: str, on_progress=None, balanced: bool = False) -> dict:
     """Build the report, write it into the run directory, and return it."""
     run = runstore.load_run(run_id)
     log = get_logger(run_id, on_progress)
 
     log.info("")
     log.info("=== Stage 4: evaluation ===")
+    if balanced:
+        log.info("  scoring the balanced subset; the full set is untouched")
 
-    report = build_report(run_id)
+    report = build_report(run_id, balanced=balanced)
 
-    write_json(run.evaluation_report_file, report)
-    write_json(run.comparison_report_file, {
-        "run_id": run_id,
-        "dataset": report["dataset"],
-        "ranking": report["ranking"],
-        "agreement": report["agreement"],
-    })
-    run.comparison_text_file.write_text(
-        render_report(report), encoding="utf-8"
-    )
+    if balanced:
+        # No comparison_report.json for this view. That file is what the
+        # cross-run page reads, and a subset of one run listed beside the full
+        # set of another would be read as a like-for-like ranking.
+        write_json(run.balanced_evaluation_report_file, report)
+        run.balanced_comparison_text_file.write_text(
+            render_report(report), encoding="utf-8"
+        )
+        written = [run.balanced_evaluation_report_file.name,
+                   run.balanced_comparison_text_file.name]
+    else:
+        write_json(run.evaluation_report_file, report)
+        write_json(run.comparison_report_file, {
+            "run_id": run_id,
+            "dataset": report["dataset"],
+            "ranking": report["ranking"],
+            "agreement": report["agreement"],
+        })
+        run.comparison_text_file.write_text(
+            render_report(report), encoding="utf-8"
+        )
+        # Only the full set decides whether the run counts as evaluated.
+        run.update_metadata(status="evaluated")
+        written = [run.comparison_report_file.name,
+                   run.comparison_text_file.name]
 
-    run.update_metadata(status="evaluated")
     log.info(
         f"Scored {len(report['detectors'])} detector(s) over "
         f"{report['dataset']['labelled_samples']} labelled samples"
     )
-    log.info(f"Wrote {run.comparison_report_file.name} and "
-             f"{run.comparison_text_file.name}")
+    log.info("Wrote " + " and ".join(written))
 
     return report
 
@@ -858,8 +896,12 @@ def render_report(report: dict) -> str:
 
 def main() -> None:
     """Evaluate a run named on the command line, or the most recent one."""
-    if len(sys.argv) > 1:
-        run_id = sys.argv[1]
+    argv = sys.argv[1:]
+    balanced = "--balanced" in argv
+    targets = [a for a in argv if not a.startswith("-")]
+
+    if targets:
+        run_id = targets[0]
     else:
         latest = runstore.latest_run()
         if latest is None:
@@ -867,7 +909,7 @@ def main() -> None:
         run_id = latest.run_id
         print(f"No run id given; using the most recent: {run_id}")
 
-    report = evaluate_run(run_id)
+    report = evaluate_run(run_id, balanced=balanced)
     print(render_report(report))
 
 
