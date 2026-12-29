@@ -1,10 +1,5 @@
 """Toolset 2 -- machine-learning detectors, pretrained elsewhere.
 
-Every model here is trained outside this project and only runs inference: the
-BiLSTM, plus any family registered in models.local.json, which feeds the same
-word2vec -> recurrent -> per-window-score pipeline. Nothing in this toolset
-learns from the run it scores, so its numbers sit on the same protocol as the
-static and LLM toolsets.
 """
 
 from __future__ import annotations
@@ -18,17 +13,15 @@ from detectors.lstm_pipeline import PretrainedDetector, tensorflow_report
 # Built once per process and reused: loading TensorFlow plus the networks takes
 # several seconds, and a run scores every sample against the whole family.
 _FAMILIES = {
-    "ml_farasat": {
-        "detector_key": "ml_farasat",
+    "ml_Bilstm": {
+        "detector_key": "ml_Bilstm",
         "label": "BiLSTM",
         "vulnerabilities": config.BILSTM_VULNERABILITIES,
         "directory": config.BILSTM_DIR,
         "word2vec": "word2vec_withString10-200-300.model",
         "dimensions": 300,
-        "citation": (
-            "T. Farasat and J. Posegga, 'Machine Learning Techniques for "
-            "Python Source Code Vulnerability Detection', ACM CODASPY 2024"
-        ),
+       
+        
     },
 }
 
@@ -120,7 +113,7 @@ def _run_family(detector_key: str, run, manifest: list[dict], log,
     # the setting a reader would actually have to change. A family registered
     # on this installation carries its own list in models.local.json.
     setting = ("config.BILSTM_VULNERABILITIES"
-               if detector_key == "ml_farasat" else "models.local.json")
+               if detector_key == "ml_Bilstm" else "models.local.json")
     log.info(f"    {len(detector.lookup)} word2vec tokens, "
              f"{len(heads)} of {len(config.LSTM_VULNERABILITIES)} "
              f"per-vulnerability model(s): {', '.join(heads)}")
@@ -221,7 +214,7 @@ def _run_family(detector_key: str, run, manifest: list[dict], log,
 
     result = build_result(detector_key, predictions, {
         "model_family": spec["label"],
-        "citation": spec["citation"],
+        "citation": spec.get("citation", ""),
         "pretrained": True,
         "threshold": config.LSTM_THRESHOLD,
         "pooling": "max over context windows (any window >= threshold)",
@@ -245,6 +238,6 @@ def _run_family(detector_key: str, run, manifest: list[dict], log,
 
 # --- The runner entry point ---
 
-def run_farasat(run, manifest: list[dict], log, on_count=None) -> dict:
-    """Score a run with the BiLSTM (Farasat & Posegga, CODASPY 2024)."""
-    return _run_family("ml_farasat", run, manifest, log, on_count=on_count)
+def run_bilstm(run, manifest: list[dict], log, on_count=None) -> dict:
+    
+    return _run_family("ml_Bilstm", run, manifest, log, on_count=on_count)

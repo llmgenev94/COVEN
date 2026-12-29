@@ -18,7 +18,6 @@ env/
 Thumbs.db
 
 logs/
-models/
 tools/
 ingested/
 results/

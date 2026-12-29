@@ -193,12 +193,12 @@ def check_pretrained_models() -> None:
         report(FAIL, "pretrained ML models", f"cannot import detector: {exc}")
         return
 
-    if family_available("ml_farasat"):
+    if family_available("ml_Bilstm"):
         report(OK, "pretrained: BiLSTM",
                str(MODELS_DIR / config.BILSTM_DIR))
     else:
         report(FAIL, "pretrained: BiLSTM",
-               "weights missing -- run: python src/fetch_models.py")
+               f"copy model_sql.h5 and the word2vec table into {MODELS_DIR / config.BILSTM_DIR}")
 
 
 

@@ -44,10 +44,10 @@ gensim>=4.3              # REQUIRED to read the published word2vec table
 # nothing in the output says why -- so it is declared here even though grep
 # for "import gensim" finds nothing.
 # tensorflow-cpu rather than tensorflow: the GPU build buys nothing for
-# inference on seven small recurrent nets and costs a much larger download.
+# inference on a small recurrent net and costs a much larger download.
 
 # The pretrained weights are not installed by pip:
-#     python src/fetch_models.py
+# They are included in models/bilstm/.
 
 # Jev, the hosted typed judge, needs no package -- only a key.
 

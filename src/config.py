@@ -44,27 +44,7 @@ JUDGMENT_MODELS = {
 }
 
 
-# Response budgets for models that reason before answering.
-#
-# A reasoning model spends its output budget on a <think> trace first and only
-# then writes the JSON the caller asked for. At the 4000-token stage default
-# the trace alone can fill the budget, and the backend returns finish_reason
-# "length" with empty content -- no JSON, so the call is recorded as failed and
-# the sample scores as a miss. That is a measurement artefact, not a verdict,
-# and it hit these two models in every run before 28 Dec 2026: 8.8-15.2% of
-# qwen38-27b's calls and 18.6-37.8% of soofi-s-isar-preview's.
-#
-# The numbers come from observed peaks, not from guesswork. Both models sat
-# pegged at peak_useful_tokens 4000 in budgets.local.json while every
-# non-reasoning model stayed far below it (gemma4-31b-it 749,
-# claude-haiku-4-5 1081, gpt-6-luna 2679). qwen-agentworld-35b-a3b, the third
-# reasoning model here, was already given 16000 and peaked at 12948; a replay
-# of previously-failed samples needed up to 14709. So 16000 is the smallest
-# round budget with headroom above the worst case measured.
-#
-# Only models that genuinely need the room belong here. A budget is an upper
-# bound, not a reservation -- a model that answers in 600 tokens still costs
-# 600 -- but an oversized bound also delays the timeout on a model that stalls.
+
 MODEL_RESPONSE_BUDGETS = {
     "qwen38-27b": 16000,
     "soofi-s-isar-preview": 16000,
@@ -584,6 +564,6 @@ LSTM_MAX_LENGTH = 200      # padded sequence length fed to the network
 LSTM_BATCH_SIZE = 64
 
 # Separate weight directories for different embeddings.
-BILSTM_DIR = "farasat-bilstm"
+BILSTM_DIR = "bilstm"
 
 

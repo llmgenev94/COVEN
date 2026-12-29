@@ -17,7 +17,7 @@ import runstore
 from common import get_logger, write_json
 from detectors import DETECTOR_REGISTRY
 from detectors.llm_tools import run_llm_detector
-from detectors.ml_models import run_farasat
+from detectors.ml_models import run_bilstm
 from detectors.lstm_pipeline import ModelUnavailable
 from detectors.static_tools import run_bandit, run_codeql, run_semgrep
 
@@ -26,7 +26,7 @@ RUNNERS = {
     "static_bandit": run_bandit,
     "static_semgrep": run_semgrep,
     "static_codeql": run_codeql,
-    "ml_farasat": run_farasat,
+    "ml_Bilstm": run_bilstm,
     "llm_detector": run_llm_detector,
 }
 
@@ -45,7 +45,7 @@ except Exception as _exc:                                    # noqa: BLE001
 
 DEFAULT_TOOLS = [
     "static_bandit", "static_semgrep", "static_codeql",
-    "ml_farasat", "llm_detector",
+    "ml_Bilstm", "llm_detector",
 ]
 
 
@@ -224,9 +224,9 @@ def available_tools() -> dict[str, bool]:
     # Check pretrained weight files without loading TensorFlow.
     try:
         from detectors.ml_models import family_available
-        status["ml_farasat"] = family_available("ml_farasat")
+        status["ml_Bilstm"] = family_available("ml_Bilstm")
     except Exception:  # noqa: BLE001
-        status["ml_farasat"] = False
+        status["ml_Bilstm"] = False
 
 
     # Check credentials without network probes;

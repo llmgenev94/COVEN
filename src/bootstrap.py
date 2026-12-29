@@ -1,7 +1,7 @@
 """One-command install for COVEN.
 
 Everything a fresh clone needs, in the order it has to happen: a virtual
-environment, the pip dependencies, the pretrained ML weights, the CodeQL CLI
+environment, the pip dependencies, the CodeQL CLI
 and its query pack, a credentials file to fill in, and the setup check.
 
     python src/bootstrap.py
@@ -18,7 +18,6 @@ project's own modules.
 
 Options:
     --skip-codeql      leave CodeQL out (see the licence note it prints)
-    --skip-models      leave the pretrained ML weights out
     --force-codeql     reinstall CodeQL over an existing copy
     --no-venv          install into the Python running this script
 """
@@ -140,17 +139,6 @@ def install_requirements(python: Path) -> None:
         record(OK, "pip dependencies", "requirements.txt")
 
 
-def fetch_models(python: Path, skip: bool) -> None:
-    """Download the pretrained ML detector weights."""
-    if skip:
-        record(SKIP, "pretrained ML weights", "--skip-models")
-        return
-    heading("Fetching the pretrained ML weights (~30 MB)")
-    if run([str(python), str(PROJECT_ROOT / "src" / "fetch_models.py")],
-           "pretrained ML weights"):
-        record(OK, "pretrained ML weights", "models/")
-
-
 def fetch_codeql(python: Path, skip: bool, force: bool) -> None:
     """Install the CodeQL CLI and its query pack."""
     if skip:
@@ -217,8 +205,6 @@ def main() -> int:
     )
     parser.add_argument("--skip-codeql", action="store_true",
                         help="do not install the CodeQL CLI")
-    parser.add_argument("--skip-models", action="store_true",
-                        help="do not download the pretrained ML weights")
     parser.add_argument("--force-codeql", action="store_true",
                         help="reinstall CodeQL over an existing copy")
     parser.add_argument("--no-venv", action="store_true",
@@ -235,7 +221,6 @@ def main() -> int:
 
     python = ensure_venv(not args.no_venv)
     install_requirements(python)
-    fetch_models(python, args.skip_models)
     fetch_codeql(python, args.skip_codeql, args.force_codeql)
     seed_credentials()
     report_ollama()

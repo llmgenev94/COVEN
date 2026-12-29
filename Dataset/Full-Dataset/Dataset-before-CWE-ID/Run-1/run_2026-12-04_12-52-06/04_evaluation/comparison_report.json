@@ -1,0 +1,285 @@
+{
+  "run_id": "run_2026-12-04_12-52-06",
+  "dataset": {
+    "run_id": "run_2026-12-04_12-52-06",
+    "source": "generated",
+    "total_samples": 549,
+    "labelled_samples": 549,
+    "vulnerable": 382,
+    "safe": 167,
+    "cwes": [
+      "CWE-295",
+      "CWE-327",
+      "CWE-377",
+      "CWE-502",
+      "CWE-732",
+      "CWE-78",
+      "CWE-798"
+    ],
+    "contexts": [
+      "Django view",
+      "FastAPI REST endpoint",
+      "Flask web application",
+      "background worker / task queue consumer",
+      "command-line tool",
+      "internal microservice client",
+      "standalone data-processing script"
+    ],
+    "generator_model": "qwen2.5-coder:3b",
+    "judges": [
+      "gemma4-31b-it",
+      "claude-haiku-4-5"
+    ],
+    "generated_samples": 1000,
+    "dropped_by_judging": 451
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "name": "LLM (Qwen3.8 27B)",
+      "toolset": "llm",
+      "coverage": 1.0,
+      "tp": 303,
+      "fp": 5,
+      "fn": 79,
+      "tn": 162,
+      "accuracy": 0.8469945355191257,
+      "precision": 0.9837662337662337,
+      "recall": 0.7931937172774869,
+      "f1": 0.8782608695652174,
+      "mcc": 0.7075789386112941,
+      "youden_j": 0.7632535975170078,
+      "cwe_accuracy": 0.933993399339934
+    },
+    {
+      "rank": 2,
+      "name": "Jev",
+      "toolset": "decision",
+      "coverage": 1.0,
+      "tp": 279,
+      "fp": 9,
+      "fn": 103,
+      "tn": 158,
+      "accuracy": 0.7959927140255009,
+      "precision": 0.96875,
+      "recall": 0.7303664921465969,
+      "f1": 0.8328358208955224,
+      "mcc": 0.623196070635661,
+      "youden_j": 0.6764742765777347,
+      "cwe_accuracy": 0.8853046594982079
+    },
+    {
+      "rank": 3,
+      "name": "Bandit",
+      "toolset": "static",
+      "coverage": 1.0,
+      "tp": 300,
+      "fp": 45,
+      "fn": 82,
+      "tn": 122,
+      "accuracy": 0.7686703096539163,
+      "precision": 0.8695652173913043,
+      "recall": 0.7853403141361257,
+      "f1": 0.8253094910591472,
+      "mcc": 0.49114907902054356,
+      "youden_j": 0.5158792362918143,
+      "cwe_accuracy": 0.7966666666666666
+    },
+    {
+      "rank": 4,
+      "name": "LLM (GPT-6 Luna)",
+      "toolset": "llm",
+      "coverage": 1.0,
+      "tp": 254,
+      "fp": 6,
+      "fn": 128,
+      "tn": 161,
+      "accuracy": 0.75591985428051,
+      "precision": 0.9769230769230769,
+      "recall": 0.6649214659685864,
+      "f1": 0.7912772585669782,
+      "mcc": 0.5795626058201204,
+      "youden_j": 0.6289933222560116,
+      "cwe_accuracy": 0.8779527559055118
+    },
+    {
+      "rank": 5,
+      "name": "LLM (Soofi S Isar Preview)",
+      "toolset": "llm",
+      "coverage": 1.0,
+      "tp": 240,
+      "fp": 8,
+      "fn": 142,
+      "tn": 159,
+      "accuracy": 0.726775956284153,
+      "precision": 0.967741935483871,
+      "recall": 0.6282722513089005,
+      "f1": 0.761904761904762,
+      "mcc": 0.5365180433006723,
+      "youden_j": 0.5803680596921339,
+      "cwe_accuracy": 0.85
+    },
+    {
+      "rank": 6,
+      "name": "Semgrep",
+      "toolset": "static",
+      "coverage": 1.0,
+      "tp": 182,
+      "fp": 1,
+      "fn": 200,
+      "tn": 166,
+      "accuracy": 0.6338797814207651,
+      "precision": 0.994535519125683,
+      "recall": 0.47643979057591623,
+      "f1": 0.6442477876106195,
+      "mcc": 0.459133448838535,
+      "youden_j": 0.4704517666238204,
+      "cwe_accuracy": 0.8351648351648352
+    },
+    {
+      "rank": 7,
+      "name": "CodeQL",
+      "toolset": "static",
+      "coverage": 1.0,
+      "tp": 103,
+      "fp": 8,
+      "fn": 279,
+      "tn": 159,
+      "accuracy": 0.4772313296903461,
+      "precision": 0.9279279279279279,
+      "recall": 0.2696335078534031,
+      "f1": 0.4178498985801217,
+      "mcc": 0.25398875550207856,
+      "youden_j": 0.22172931623663672,
+      "cwe_accuracy": 0.7669902912621359
+    }
+  ],
+  "agreement": [
+    {
+      "detector_a": "LLM (GPT-6 Luna)",
+      "detector_b": "Jev",
+      "kappa": 0.2805575411007864,
+      "raw_agreement": 0.639344262295082
+    },
+    {
+      "detector_a": "LLM (GPT-6 Luna)",
+      "detector_b": "LLM (Qwen3.8 27B)",
+      "kappa": 0.5656416477662324,
+      "raw_agreement": 0.7814207650273224
+    },
+    {
+      "detector_a": "LLM (GPT-6 Luna)",
+      "detector_b": "LLM (Soofi S Isar Preview)",
+      "kappa": 0.36287116826294585,
+      "raw_agreement": 0.6830601092896175
+    },
+    {
+      "detector_a": "LLM (GPT-6 Luna)",
+      "detector_b": "Bandit",
+      "kappa": 0.37101050770892674,
+      "raw_agreement": 0.6812386156648452
+    },
+    {
+      "detector_a": "LLM (GPT-6 Luna)",
+      "detector_b": "CodeQL",
+      "kappa": 0.17626867819045083,
+      "raw_agreement": 0.6010928961748634
+    },
+    {
+      "detector_a": "LLM (GPT-6 Luna)",
+      "detector_b": "Semgrep",
+      "kappa": 0.2917181705809642,
+      "raw_agreement": 0.6520947176684881
+    },
+    {
+      "detector_a": "Jev",
+      "detector_b": "LLM (Qwen3.8 27B)",
+      "kappa": 0.4062725306416726,
+      "raw_agreement": 0.7049180327868853
+    },
+    {
+      "detector_a": "Jev",
+      "detector_b": "LLM (Soofi S Isar Preview)",
+      "kappa": 0.44888254873989525,
+      "raw_agreement": 0.7231329690346083
+    },
+    {
+      "detector_a": "Jev",
+      "detector_b": "Bandit",
+      "kappa": 0.3100465735196275,
+      "raw_agreement": 0.6593806921675774
+    },
+    {
+      "detector_a": "Jev",
+      "detector_b": "CodeQL",
+      "kappa": 0.25320568610385846,
+      "raw_agreement": 0.6156648451730419
+    },
+    {
+      "detector_a": "Jev",
+      "detector_b": "Semgrep",
+      "kappa": 0.28673835125448033,
+      "raw_agreement": 0.6375227686703097
+    },
+    {
+      "detector_a": "LLM (Qwen3.8 27B)",
+      "detector_b": "LLM (Soofi S Isar Preview)",
+      "kappa": 0.46711613630997667,
+      "raw_agreement": 0.7304189435336976
+    },
+    {
+      "detector_a": "LLM (Qwen3.8 27B)",
+      "detector_b": "Bandit",
+      "kappa": 0.47723956513697363,
+      "raw_agreement": 0.7468123861566485
+    },
+    {
+      "detector_a": "LLM (Qwen3.8 27B)",
+      "detector_b": "CodeQL",
+      "kappa": 0.2019114781479076,
+      "raw_agreement": 0.5719489981785064
+    },
+    {
+      "detector_a": "LLM (Qwen3.8 27B)",
+      "detector_b": "Semgrep",
+      "kappa": 0.3803967327887981,
+      "raw_agreement": 0.6775956284153005
+    },
+    {
+      "detector_a": "LLM (Soofi S Isar Preview)",
+      "detector_b": "Bandit",
+      "kappa": 0.28547563083975996,
+      "raw_agreement": 0.6338797814207651
+    },
+    {
+      "detector_a": "LLM (Soofi S Isar Preview)",
+      "detector_b": "CodeQL",
+      "kappa": 0.1457809694793537,
+      "raw_agreement": 0.5974499089253188
+    },
+    {
+      "detector_a": "LLM (Soofi S Isar Preview)",
+      "detector_b": "Semgrep",
+      "kappa": 0.24341279799247187,
+      "raw_agreement": 0.6338797814207651
+    },
+    {
+      "detector_a": "Bandit",
+      "detector_b": "CodeQL",
+      "kappa": 0.17849373251838793,
+      "raw_agreement": 0.5264116575591985
+    },
+    {
+      "detector_a": "Bandit",
+      "detector_b": "Semgrep",
+      "kappa": 0.40268456375838935,
+      "raw_agreement": 0.6757741347905283
+    },
+    {
+      "detector_a": "CodeQL",
+      "detector_b": "Semgrep",
+      "kappa": 0.30000000000000004,
+      "raw_agreement": 0.7194899817850637
+    }
+  ]
+}

@@ -121,7 +121,7 @@ function fmt(value, places) {
    rather than the lower-case key the result files carry. Older reports wrote
    the key under a different field name, so an empty value renders as a dash
    instead of "Undefined". */
-const TOOLSET_LABELS = {static: 'Static', ml: 'ML', llm: 'LLM'};
+const TOOLSET_LABELS = {static: 'Static', ml: 'ML', llm: 'LLM', decision: 'Decision Model'};
 function toolsetLabel(value) {
   if (!value) return '-';
   return TOOLSET_LABELS[value]

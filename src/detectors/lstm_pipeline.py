@@ -3,7 +3,7 @@
 The BiLSTM and any model registered in models.local.json read code the
 same way -- tokenise, embed with a word2vec table, score overlapping windows --
 so that pipeline lives here once and no detector in the family can drift from
-the others. Weights are downloaded by fetch_models.py rather than committed.
+the others. Weights are read from models/.
 """
 
 from __future__ import annotations
@@ -140,7 +140,7 @@ def _load_word_vectors(path: Path) -> dict[str, np.ndarray]:
     """Read a gensim 3.x word2vec model into a plain {token: vector} dict."""
     if not path.exists():
         raise ModelUnavailable(
-            f"word2vec model not found at {path}. Run: python src/fetch_models.py"
+            f"word2vec model not found at {path}. Copy it into that folder (see README)."
         )
 
     with path.open("rb") as handle:
@@ -194,7 +194,7 @@ def _keras_load(path: Path):
     """Load a Keras 2-era `.h5` model for inference only."""
     if not path.exists():
         raise ModelUnavailable(
-            f"model weights not found at {path}. Run: python src/fetch_models.py"
+            f"model weights not found at {path}. Copy it into that folder (see README)."
         )
     tensorflow_report()
     try:

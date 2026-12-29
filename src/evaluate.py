@@ -49,7 +49,17 @@ def detector_display_name(name: str) -> str:
     match = re.fullmatch(r"LLM \((.+)\)", name or "")
     if not match:
         return name
-    return f"LLM ({config.model_display_name(match.group(1))})"
+    label = config.model_display_name(match.group(1))
+    if label in config.SYSTEMONE_MODELS.values():
+        return label
+    return f"LLM ({label})"
+
+
+def display_toolset(result: dict, default: str = "") -> str:
+    """The stored tool set, with older Jev results moved to "decision"."""
+    if result.get("detector_key", "").removeprefix("llm_") in config.SYSTEMONE_MODELS:
+        return "decision"
+    return result.get("detector_type", default)
 
 
 def safe_div(numerator: float, denominator: float) -> float:
@@ -280,7 +290,7 @@ def score_round(manifest: list[dict], results: list[dict]) -> list[dict]:
             "name": detector_display_name(
                 result.get("detector", result.get("detector_key", "?"))),
             "key": result.get("detector_key", ""),
-            "toolset": result.get("detector_type", ""),
+            "toolset": display_toolset(result),
             "tp": metrics["tp"], "fp": metrics["fp"],
             "fn": metrics["fn"], "tn": metrics["tn"],
             "accuracy": metrics["accuracy"],
@@ -529,7 +539,7 @@ def build_report(run_id: str, balanced: bool = False) -> dict:
             "metrics_strict": metrics_strict,
             "name": detector_display_name(result["detector"]),
             "key": result.get("detector_key", ""),
-            "toolset": result.get("detector_type", "unknown"),
+            "toolset": display_toolset(result, "unknown"),
             "model": result.get("model", ""),
             "runtime_seconds": result.get("runtime_seconds"),
             "metrics": metrics,
@@ -854,7 +864,7 @@ def render_report(report: dict) -> str:
     out.append("RESULTS -- all detectors, this round")
     out.append(LINE)
     out.append(
-        f"  {'detector':<36}{'toolset':<8}"
+        f"  {'detector':<36}{'toolset':<16}"
         f"{'TP':>4}{'FP':>4}{'FN':>4}{'TN':>4}"
         f"{'Acc':>8}{'Prec':>7}{'Rec':>7}{'F1':>7}{'MCC':>8}{'CWE':>7}"
     )
@@ -863,7 +873,7 @@ def render_report(report: dict) -> str:
         # a guard against a long name from a detector added later shunting
         # the numeric columns out of alignment.
         prefix = (f"  {row['name'][:35]:<36}"
-                  f"{toolset_label(row['toolset']):<8}")
+                  f"{toolset_label(row['toolset']):<16}")
         if not row.get("scored_samples", 1):
             # Dashes, not zeros. A zero in this table is a measurement; this
             # detector has none, and the two must not look alike in a column

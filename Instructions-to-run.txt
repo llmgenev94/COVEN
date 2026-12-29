@@ -1,0 +1,23 @@
+open cmd 
+1) cd COVEN
+
+2) python src/bootstrap.py
+3) .venv\Scripts\activate
+4) .venv\Scripts\python src\check_setup.py
+5) .venv\Scripts\python web\app.py
+
+ Add credentials API-KEYS
+
+copy api-keys.txt.example api-keys.txt
+One entry per line. judgment.url and judgment.key are required; add anthropic.key, openai.key or typesafe.key to enable those models. Any name carrying both a url and a key becomes a usable provider.
+
+judgment.url = "https://your-endpoint.example.edu"
+judgment.key = "sk-..."
+
+--Sometimes numpy versions create problems:
+
+python -m pip install --force-reinstall "numpy==2.2.6"
+
+5) Optional
+.venv\Scripts\python src\hardware.py         # CPU, GPU and thread counts
+.venv\Scripts\python src\ingest.py <repo>    # benchmark real code instead

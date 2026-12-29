@@ -81,8 +81,8 @@ DETECTOR_REGISTRY: dict[str, dict] = {
         ),
     },
 
-    "ml_farasat": {
-        "key": "ml_farasat",
+    "ml_Bilstm": {
+        "key": "ml_Bilstm",
         "name": "BiLSTM",
         "toolset": "ml",
         "needs": "pretrained-weights",
@@ -148,6 +148,7 @@ TOOLSET_LABELS = {
     "static": "Static",
     "ml": "ML",
     "llm": "LLM",
+    "decision": "Decision Model",
 }
 
 

@@ -438,6 +438,10 @@ def run_llm_detector(run, manifest: list[dict], log,
     # "LLM (GPT-6 Luna)", not "LLM (gpt-6-luna)". Unknown ids fall back to
     # the id itself, so a model added to models.local.json still labels.
     result["detector"] = f"LLM ({config.model_display_name(model)})"
+    # Typed models such as Jev are reported as their own tool set.
+    if model in config.SYSTEMONE_MODELS:
+        result["detector"] = config.SYSTEMONE_MODELS[model]
+        result["detector_type"] = "decision"
     # The result filename derives from this key, so it must carry the model
     # too, or a second LLM detector would overwrite the first one's file.
     result["detector_key"] = f"llm_{model}"
